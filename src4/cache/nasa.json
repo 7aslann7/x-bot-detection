@@ -1,0 +1,294 @@
+{
+  "saved_at": "2025-12-18T22:15:03.910713+00:00",
+  "user": {
+    "id": 11348282,
+    "username": "NASA",
+    "created_at": "2007-12-19 20:20:32+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 87533266,
+      "following_count": 159,
+      "tweet_count": 73188,
+      "listed_count": 96647,
+      "like_count": 16432,
+      "media_count": 27645
+    }
+  },
+  "tweets": [
+    {
+      "text": "Congrats to the Global Winners of this year's NASA @SpaceApps Challenge!\n\nThese 10 winning teams, selected from over 11,000 projects around the world, are using NASA data to address real-world challenges—on Earth and in space: https://t.co/Aez8EUFZfi https://t.co/uTyebN7H2r",
+      "public_metrics": {
+        "retweet_count": 31,
+        "reply_count": 43,
+        "like_count": 206,
+        "quote_count": 3,
+        "bookmark_count": 10,
+        "impression_count": 43073
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 227,
+            "end": 250,
+            "url": "https://t.co/Aez8EUFZfi",
+            "expanded_url": "http://bit.ly/4qewsOy",
+            "display_url": "bit.ly/4qewsOy",
+            "status": 200,
+            "title": "Space Apps Challenge",
+            "description": "The NASA International Space Apps Challenge is a hackathon for coders, scientists, designers, storytellers, makers, builders, technologists, and innovators around the world to come together and use open data from NASA and its Space Agency Partners to create solutions to challenges we face on Earth and in space.",
+            "unwound_url": "https://www.spaceappschallenge.org/2025/meet-the-2025-global-winners/"
+          },
+          {
+            "start": 251,
+            "end": 274,
+            "url": "https://t.co/uTyebN7H2r",
+            "expanded_url": "https://x.com/NASA/status/2001772205135323346/photo/1",
+            "display_url": "pic.x.com/uTyebN7H2r",
+            "media_key": "3_2001772202325159936"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 51,
+            "end": 61,
+            "username": "SpaceApps",
+            "id": "375432180"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 46,
+            "end": 49,
+            "probability": 0.9696,
+            "type": "Organization",
+            "normalized_text": "NASA"
+          },
+          {
+            "start": 161,
+            "end": 164,
+            "probability": 0.9416,
+            "type": "Organization",
+            "normalized_text": "NASA"
+          },
+          {
+            "start": 207,
+            "end": 211,
+            "probability": 0.6531,
+            "type": "Other",
+            "normalized_text": "Earth"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Today, Jared Isaacman (@NASAAdmin) was sworn in as NASA’s 15th Administrator. At a time of intense competition across the last frontier, he will lead the most talented minds in the nation to ignite the orbital economy, usher in world-changing scientific discovery, and return https://t.co/qcL66OyOn1",
+      "public_metrics": {
+        "retweet_count": 179,
+        "reply_count": 100,
+        "like_count": 1155,
+        "quote_count": 20,
+        "bookmark_count": 44,
+        "impression_count": 87836
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/qcL66OyOn1",
+            "expanded_url": "https://x.com/NASA/status/2001765102370836637/photo/1",
+            "display_url": "pic.x.com/qcL66OyOn1",
+            "media_key": "3_2001764793904934912"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 23,
+            "end": 33,
+            "username": "NASAAdmin",
+            "id": "2000593641480605696"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 7,
+            "end": 20,
+            "probability": 0.959,
+            "type": "Person",
+            "normalized_text": "Jared Isaacman"
+          },
+          {
+            "start": 51,
+            "end": 54,
+            "probability": 0.9561,
+            "type": "Organization",
+            "normalized_text": "NASA"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "What's it like to float through the International Space Station?\n\nCome take a guided tour with us: https://t.co/zGK4uoCHT1 https://t.co/eleOiVlVsY",
+      "public_metrics": {
+        "retweet_count": 1387,
+        "reply_count": 415,
+        "like_count": 7530,
+        "quote_count": 40,
+        "bookmark_count": 1349,
+        "impression_count": 3907650
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 99,
+            "end": 122,
+            "url": "https://t.co/zGK4uoCHT1",
+            "expanded_url": "https://youtu.be/nmBbcNTUkOg",
+            "display_url": "youtu.be/nmBbcNTUkOg",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001331544204759040/N8X3ENpe?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001331544204759040/N8X3ENpe?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Step Inside the International Space Station (POV Tour)",
+            "description": "What's it like to float through the International Space Station?Come along with us for a guided tour! Our astronauts in low Earth orbit recorded this tour on...",
+            "unwound_url": "https://www.youtube.com/watch?v=nmBbcNTUkOg&feature=youtu.be"
+          },
+          {
+            "start": 123,
+            "end": 146,
+            "url": "https://t.co/eleOiVlVsY",
+            "expanded_url": "https://x.com/NASA/status/2001331807124332572/video/1",
+            "display_url": "pic.x.com/eleOiVlVsY",
+            "media_key": "13_2001331680204722176"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 36,
+            "end": 62,
+            "probability": 0.6025,
+            "type": "Other",
+            "normalized_text": "International Space Station"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "This year, we made progress toward the @NASAArtemis II test flight around the Moon, celebrated 25 years of continuous presence on the @Space_Station, and flew the X-59 for the first time. That's just a sample of what we’re doing to lead in exploration and innovation: https://t.co/I19XwPpAIw",
+      "public_metrics": {
+        "retweet_count": 1672,
+        "reply_count": 321,
+        "like_count": 6890,
+        "quote_count": 32,
+        "bookmark_count": 1501,
+        "impression_count": 453534
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 268,
+            "end": 291,
+            "url": "https://t.co/I19XwPpAIw",
+            "expanded_url": "https://x.com/NASA/status/2001019151406555187/photo/1",
+            "display_url": "pic.x.com/I19XwPpAIw",
+            "media_key": "3_2001019146969010177"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 39,
+            "end": 51,
+            "username": "NASAArtemis",
+            "id": "632344577"
+          },
+          {
+            "start": 134,
+            "end": 148,
+            "username": "Space_Station",
+            "id": "1451773004"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 163,
+            "end": 166,
+            "probability": 0.5647,
+            "type": "Product",
+            "normalized_text": "X-59"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The search for life out there begins right here.\n \nIn the fourth episode of our documentary series Our Alien Earth, NASA astrobiologists explore beneath the volcanoes of Hawai’i to advance our search for life on other worlds. Watch today: https://t.co/IqcPbH8i8w https://t.co/QWzuMtoFbh",
+      "public_metrics": {
+        "retweet_count": 1817,
+        "reply_count": 395,
+        "like_count": 7655,
+        "quote_count": 42,
+        "bookmark_count": 1522,
+        "impression_count": 472536
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 239,
+            "end": 262,
+            "url": "https://t.co/IqcPbH8i8w",
+            "expanded_url": "https://go.nasa.gov/3N19bkN",
+            "display_url": "go.nasa.gov/3N19bkN",
+            "status": 200,
+            "title": "Our Alien Earth: The Lava Tubes of Mauna Loa, Hawai’i - NASA+",
+            "description": "Delve deep beneath the volcanoes of Hawai’i with four teams of NASA astrobiologists as they investigate how life might survive in the subsurface of other",
+            "unwound_url": "https://plus.nasa.gov/video/our-alien-earth-the-lava-tubes-of-mauna-loa-hawaii/?utm_source=TWITTER&utm_medium=NASA&utm_campaign=NASASocial&linkId=889014491"
+          },
+          {
+            "start": 263,
+            "end": 286,
+            "url": "https://t.co/QWzuMtoFbh",
+            "expanded_url": "https://x.com/NASA/status/2000659466413310196/video/1",
+            "display_url": "pic.x.com/QWzuMtoFbh",
+            "media_key": "13_2000659325707046916"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 99,
+            "end": 113,
+            "probability": 0.652,
+            "type": "Other",
+            "normalized_text": "Our Alien Earth"
+          },
+          {
+            "start": 116,
+            "end": 119,
+            "probability": 0.9677,
+            "type": "Organization",
+            "normalized_text": "NASA"
+          },
+          {
+            "start": 170,
+            "end": 174,
+            "probability": 0.3742,
+            "type": "Place",
+            "normalized_text": "Hawai"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

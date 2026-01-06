@@ -1,0 +1,138 @@
+{
+  "saved_at": "2025-12-21T06:55:06.773263+00:00",
+  "user": {
+    "id": 88741673,
+    "username": "Hitch_Haiku",
+    "created_at": "2009-11-09 19:40:13+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 37,
+      "following_count": 6,
+      "tweet_count": 42711,
+      "listed_count": 8,
+      "like_count": 6,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "Arthur stared, frowning\nBetween the stars,' said Arthur\nGreat things are afoot",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 17
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.8046,
+            "type": "Person",
+            "normalized_text": "Arthur"
+          },
+          {
+            "start": 49,
+            "end": 54,
+            "probability": 0.7241,
+            "type": "Person",
+            "normalized_text": "Arthur"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Nice chap, Number One\nHow do you know about that\nJust have to go there",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 17
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 11,
+            "end": 16,
+            "probability": 0.5272,
+            "type": "Other",
+            "normalized_text": "Number"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "He was breathing well\nIt was in the ticket queue\nYou seem ill at ease",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 31
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "do you hear questions\nbut he did it anyway\nFenchurch leant down",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 12
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 43,
+            "end": 51,
+            "probability": 0.5898,
+            "type": "Person",
+            "normalized_text": "Fenchurch"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "shouted Arthur back\nOh yes, said Zarniwoop\nThey munched for a bit",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 8,
+            "end": 13,
+            "probability": 0.5581,
+            "type": "Other",
+            "normalized_text": "Arthur"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "probability": 0.725,
+            "type": "Other",
+            "normalized_text": "Zarniwoop"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

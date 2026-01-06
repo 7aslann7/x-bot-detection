@@ -1,0 +1,171 @@
+{
+  "saved_at": "2025-12-21T08:15:05.265661+00:00",
+  "user": {
+    "id": 3020652335,
+    "username": "KeplerBot",
+    "created_at": "2015-02-05 22:52:27+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 160,
+      "following_count": 43,
+      "tweet_count": 18081,
+      "listed_count": 23,
+      "like_count": 11,
+      "media_count": 18067
+    }
+  },
+  "tweets": [
+    {
+      "text": "...and here is the quicklook lightcurve: https://t.co/59T0ztIBLi",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 41,
+            "end": 64,
+            "url": "https://t.co/59T0ztIBLi",
+            "expanded_url": "https://x.com/KeplerBot/status/1051991176495161344/photo/1",
+            "display_url": "pic.x.com/59T0ztIBLi",
+            "media_key": "3_1051991168286908416"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "New Kepler data were recently released!\n🔎 EPIC 251622360\n🗓 2018-03-05 (C17)\n🔆 Kp 13.5\n🔗 https://t.co/h1RX8eA26L https://t.co/CtWu3qIULL",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 4,
+            "end": 9,
+            "probability": 0.5425,
+            "type": "Other",
+            "normalized_text": "Kepler"
+          }
+        ],
+        "urls": [
+          {
+            "start": 88,
+            "end": 111,
+            "url": "https://t.co/h1RX8eA26L",
+            "expanded_url": "https://archive.stsci.edu/k2/data_search/search.php?ktc_k2_id=251622360&action=Search",
+            "display_url": "archive.stsci.edu/k2/data_search…"
+          },
+          {
+            "start": 112,
+            "end": 135,
+            "url": "https://t.co/CtWu3qIULL",
+            "expanded_url": "https://x.com/KeplerBot/status/1051991170002358272/photo/1",
+            "display_url": "pic.x.com/CtWu3qIULL",
+            "media_key": "16_1051991163778080768"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "...and here is the quicklook lightcurve: https://t.co/EGdu90PXec",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 41,
+            "end": 64,
+            "url": "https://t.co/EGdu90PXec",
+            "expanded_url": "https://x.com/KeplerBot/status/1051960980673097728/photo/1",
+            "display_url": "pic.x.com/EGdu90PXec",
+            "media_key": "3_1051960972460453888"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "New Kepler data were recently released!\n🔎 EPIC 212552938\n🗓 2018-03-04 (C17)\n🔆 Kp 12.3\n🔗 https://t.co/3q0PgE9WLg https://t.co/tNQ56E7fWn",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 4,
+            "end": 9,
+            "probability": 0.5384,
+            "type": "Other",
+            "normalized_text": "Kepler"
+          }
+        ],
+        "urls": [
+          {
+            "start": 88,
+            "end": 111,
+            "url": "https://t.co/3q0PgE9WLg",
+            "expanded_url": "https://archive.stsci.edu/k2/data_search/search.php?ktc_k2_id=212552938&action=Search",
+            "display_url": "archive.stsci.edu/k2/data_search…"
+          },
+          {
+            "start": 112,
+            "end": 135,
+            "url": "https://t.co/tNQ56E7fWn",
+            "expanded_url": "https://x.com/KeplerBot/status/1051960974503276545/photo/1",
+            "display_url": "pic.x.com/tNQ56E7fWn",
+            "media_key": "16_1051960968563945472"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "...and here is the quicklook lightcurve: https://t.co/MvjA9YPQdv",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 41,
+            "end": 64,
+            "url": "https://t.co/MvjA9YPQdv",
+            "expanded_url": "https://x.com/KeplerBot/status/1051930773404684288/photo/1",
+            "display_url": "pic.x.com/MvjA9YPQdv",
+            "media_key": "3_1051930768296042500"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

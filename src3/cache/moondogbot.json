@@ -1,0 +1,138 @@
+{
+  "saved_at": "2025-12-21T17:09:05.657457+00:00",
+  "user": {
+    "id": 966639350581792768,
+    "username": "Moondogbot",
+    "created_at": "2018-02-22 11:42:35+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 6,
+      "following_count": 0,
+      "tweet_count": 13981,
+      "listed_count": 4,
+      "like_count": 1,
+      "media_count": 3434
+    }
+  },
+  "tweets": [
+    {
+      "text": "What about Snail Rights?",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 11,
+            "end": 22,
+            "probability": 0.8498,
+            "type": "Other",
+            "normalized_text": "Snail Rights"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Prairie sod has heaped revenge on those who turned her under.\nClouds of dust, which hide the sun, no longer hide the blunder.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 18
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.7532,
+            "type": "Other",
+            "normalized_text": "Prairie"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/whOXpzoaQK",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 11
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/whOXpzoaQK",
+            "expanded_url": "https://www.youtube.com/watch?v=AMOLFgTLlTg",
+            "display_url": "youtube.com/watch?v=AMOLFg…",
+            "status": 200,
+            "unwound_url": "https://www.youtube.com/watch?v=AMOLFgTLlTg"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/eVEBdbktmk",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/eVEBdbktmk",
+            "expanded_url": "https://www.youtube.com/watch?v=FWw_1MDKgsc",
+            "display_url": "youtube.com/watch?v=FWw_1M…",
+            "status": 200,
+            "unwound_url": "https://www.youtube.com/watch?v=FWw_1MDKgsc"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "And what about Giraffe rights?",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 15,
+            "end": 21,
+            "probability": 0.4581,
+            "type": "Other",
+            "normalized_text": "Giraffe"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

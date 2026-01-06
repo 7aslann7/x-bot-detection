@@ -1,0 +1,139 @@
+{
+  "saved_at": "2025-12-21T18:13:04.544782+00:00",
+  "user": {
+    "id": 333923305,
+    "username": "PepitoTheCat",
+    "created_at": "2011-07-12 09:06:50+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 860034,
+      "following_count": 35,
+      "tweet_count": 29457,
+      "listed_count": 676,
+      "like_count": 34343,
+      "media_count": 27860
+    }
+  },
+  "tweets": [
+    {
+      "text": "Pépito is back home (07:18:00) https://t.co/EmlaU30b3f",
+      "public_metrics": {
+        "retweet_count": 5,
+        "reply_count": 0,
+        "like_count": 121,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8323
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 31,
+            "end": 54,
+            "url": "https://t.co/EmlaU30b3f",
+            "expanded_url": "https://x.com/PepitoTheCat/status/2002625088881852923/video/1",
+            "display_url": "pic.x.com/EmlaU30b3f",
+            "media_key": "7_2002625071152566273"
+          }
+        ]
+      },
+      "lang": "fr"
+    },
+    {
+      "text": "Pépito is back home (07:18:00) https://t.co/jDrulh0ihE",
+      "public_metrics": {
+        "retweet_count": 10,
+        "reply_count": 2,
+        "like_count": 255,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9798
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 31,
+            "end": 54,
+            "url": "https://t.co/jDrulh0ihE",
+            "expanded_url": "https://x.com/PepitoTheCat/status/2002624590950846843/photo/1",
+            "display_url": "pic.x.com/jDrulh0ihE",
+            "media_key": "3_2002624588258164736"
+          }
+        ]
+      },
+      "lang": "fr"
+    },
+    {
+      "text": "Pépito is out (06:58:25) https://t.co/MvWAfDKESS",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 1,
+        "like_count": 91,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7710
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 25,
+            "end": 48,
+            "url": "https://t.co/MvWAfDKESS",
+            "expanded_url": "https://x.com/PepitoTheCat/status/2002621043219767729/video/1",
+            "display_url": "pic.x.com/MvWAfDKESS",
+            "media_key": "7_2002621012081360896"
+          }
+        ]
+      },
+      "lang": "fr"
+    },
+    {
+      "text": "Pépito is out (06:58:25) https://t.co/kBDsDHqk1W",
+      "public_metrics": {
+        "retweet_count": 8,
+        "reply_count": 2,
+        "like_count": 172,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 9354
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 25,
+            "end": 48,
+            "url": "https://t.co/kBDsDHqk1W",
+            "expanded_url": "https://x.com/PepitoTheCat/status/2002619655660130637/photo/1",
+            "display_url": "pic.x.com/kBDsDHqk1W",
+            "media_key": "3_2002619652413771776"
+          }
+        ]
+      },
+      "lang": "fr"
+    },
+    {
+      "text": "Pépito is back home (02:35:39) https://t.co/ta6LcqecVs",
+      "public_metrics": {
+        "retweet_count": 6,
+        "reply_count": 0,
+        "like_count": 150,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9192
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 31,
+            "end": 54,
+            "url": "https://t.co/ta6LcqecVs",
+            "expanded_url": "https://x.com/PepitoTheCat/status/2002554039855181837/video/1",
+            "display_url": "pic.x.com/ta6LcqecVs",
+            "media_key": "7_2002554022734004229"
+          }
+        ]
+      },
+      "lang": "fr"
+    }
+  ]
+}

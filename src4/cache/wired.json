@@ -1,0 +1,264 @@
+{
+  "saved_at": "2025-12-19T00:15:56.260569+00:00",
+  "user": {
+    "id": 1344951,
+    "username": "WIRED",
+    "created_at": "2007-03-17 09:57:25+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 9040280,
+      "following_count": 441,
+      "tweet_count": 186131,
+      "listed_count": 80622,
+      "like_count": 6891,
+      "media_count": 38720
+    }
+  },
+  "tweets": [
+    {
+      "text": "The latest photo dump from Democrats in the House Oversight Committee includes more famous men and upsetting \"Lolita\" quotes written on a woman's body. https://t.co/mS4i9kRFtt",
+      "public_metrics": {
+        "retweet_count": 6,
+        "reply_count": 0,
+        "like_count": 7,
+        "quote_count": 0,
+        "bookmark_count": 5,
+        "impression_count": 6846
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 27,
+            "end": 35,
+            "probability": 0.5285,
+            "type": "Organization",
+            "normalized_text": "Democrats"
+          },
+          {
+            "start": 44,
+            "end": 68,
+            "probability": 0.4826,
+            "type": "Other",
+            "normalized_text": "House Oversight Committee"
+          },
+          {
+            "start": 110,
+            "end": 115,
+            "probability": 0.4521,
+            "type": "Other",
+            "normalized_text": "Lolita"
+          }
+        ],
+        "urls": [
+          {
+            "start": 152,
+            "end": 175,
+            "url": "https://t.co/mS4i9kRFtt",
+            "expanded_url": "https://www.wired.com/story/house-oversight-jeffrey-epstein-photos-december-18-2025/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev",
+            "display_url": "wired.com/story/house-ov…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001781162285699072/yZx3sHvO?format=jpg&name=orig",
+                "width": 1280,
+                "height": 670
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001781162285699072/yZx3sHvO?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Terrifying New Photos Emerge From the Jeffrey Epstein Estate",
+            "description": "The photo dump from Democrats in the House Oversight Committee include more famous men and upsetting Lolita quotes written on a woman's body.",
+            "unwound_url": "https://www.wired.com/story/house-oversight-jeffrey-epstein-photos-december-18-2025/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "This fashionable bed frame eliminates the need for tools during setup, instead using a Tetris-like stacking process. https://t.co/xTTp5PaBVG",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 2,
+        "quote_count": 1,
+        "bookmark_count": 3,
+        "impression_count": 6549
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 87,
+            "end": 92,
+            "probability": 0.5408,
+            "type": "Other",
+            "normalized_text": "Tetris"
+          }
+        ],
+        "urls": [
+          {
+            "start": 117,
+            "end": 140,
+            "url": "https://t.co/xTTp5PaBVG",
+            "expanded_url": "https://www.wired.com/review/thuma-classic-bed-frame/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev",
+            "display_url": "wired.com/review/thuma-c…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001684974194622464/NWYYoFqt?format=jpg&name=orig",
+                "width": 1146,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001684974194622464/NWYYoFqt?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Thuma's Classic Bed Frame Stacks Up to the Hype",
+            "description": "This fashionable favorite bed frame eliminates the need for tools during setup, instead using a Tetris-like stacking process",
+            "unwound_url": "https://www.wired.com/review/thuma-classic-bed-frame/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "This fashionable favorite bed frame eliminates the need for tools during setup, instead using a Tetris-like stacking process https://t.co/xTTp5PaBVG",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 7992
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 96,
+            "end": 101,
+            "probability": 0.5506,
+            "type": "Other",
+            "normalized_text": "Tetris"
+          }
+        ],
+        "urls": [
+          {
+            "start": 125,
+            "end": 148,
+            "url": "https://t.co/xTTp5PaBVG",
+            "expanded_url": "https://www.wired.com/review/thuma-classic-bed-frame/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev",
+            "display_url": "wired.com/review/thuma-c…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001684974194622464/NWYYoFqt?format=jpg&name=orig",
+                "width": 1146,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001684974194622464/NWYYoFqt?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Thuma's Classic Bed Frame Stacks Up to the Hype",
+            "description": "This fashionable favorite bed frame eliminates the need for tools during setup, instead using a Tetris-like stacking process",
+            "unwound_url": "https://www.wired.com/review/thuma-classic-bed-frame/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "If your favorite reader is the one left on your Christmas list, good news: Several Kindles and Kindle accessories are on sale right now for your last-minute shopping. https://t.co/YW3sy5Ff5H",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 7312
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 95,
+            "end": 100,
+            "probability": 0.7504,
+            "type": "Product",
+            "normalized_text": "Kindle"
+          }
+        ],
+        "urls": [
+          {
+            "start": 167,
+            "end": 190,
+            "url": "https://t.co/YW3sy5Ff5H",
+            "expanded_url": "https://www.wired.com/story/last-minute-christmas-kindle-sales/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev",
+            "display_url": "wired.com/story/last-min…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001740645073850368/qNIGw96k?format=jpg&name=orig",
+                "width": 1146,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001740645073850368/qNIGw96k?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Still Need a Christmas Gift? These Kindles Are on Sale",
+            "description": "If your favorite reader is the one left on your Christmas list, good news: Several Kindles and Kindle accessories are on sale right now for your last-minute shopping.",
+            "unwound_url": "https://www.wired.com/story/last-minute-christmas-kindle-sales/"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We found the best protein powders that won’t make your shake taste like drywall. https://t.co/MHPo7ulqY3",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 8317
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 81,
+            "end": 104,
+            "url": "https://t.co/MHPo7ulqY3",
+            "expanded_url": "https://www.wired.com/gallery/best-protein-powders/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev",
+            "display_url": "wired.com/gallery/best-p…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001625129667657728/87fVShe7?format=jpg&name=orig",
+                "width": 1146,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001625129667657728/87fVShe7?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "A Ranking of the Top 10 Protein Powders, According to My Stomach",
+            "description": "We found the best protein powders that won’t make your shake taste like drywall.",
+            "unwound_url": "https://www.wired.com/gallery/best-protein-powders/?utm_brand=wired&utm_social-type=owned&utm_source=twitter&utm_medium=social&utm_campaign=aud-dev"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

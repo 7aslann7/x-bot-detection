@@ -1,0 +1,450 @@
+{
+  "saved_at": "2025-12-18T17:11:52.801682+00:00",
+  "user": {
+    "id": 158487331,
+    "username": "neymarjr",
+    "created_at": "2010-06-22 20:59:27+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 58125531,
+      "following_count": 602,
+      "tweet_count": 42667,
+      "listed_count": 43768,
+      "like_count": 1427,
+      "media_count": 32242
+    }
+  },
+  "tweets": [
+    {
+      "text": "Você sabia que a Blaze tem um blog com conteúdo novo todos os dias?\nLá você encontra dicas, explicações dos jogos e informações para apostar com mais consciência — tudo pensado para te ajudar a se divertir melhor e sempre com responsabilidade!\n\n⚠️ Apenas para maiores de 18 anos. https://t.co/Tr2rjRN8VA",
+      "public_metrics": {
+        "retweet_count": 79,
+        "reply_count": 77,
+        "like_count": 1199,
+        "quote_count": 1,
+        "bookmark_count": 9,
+        "impression_count": 80834
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 17,
+            "end": 21,
+            "probability": 0.5905,
+            "type": "Other",
+            "normalized_text": "Blaze"
+          }
+        ],
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/Tr2rjRN8VA",
+            "expanded_url": "https://x.com/neymarjr/status/2001051869578203241/video/1",
+            "display_url": "pic.x.com/Tr2rjRN8VA",
+            "media_key": "13_2001051788053549064"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "🔥 Já conhece a seção de Cassino Ao Vivo da @blazebetbr?\nEla é cheia de mesas emocionantes e traz a experiência completa de um cassino, tudo ao vivo, com segurança e muita interação.\n\nNa Blaze, você encontra clássicos como roleta, blackjack e bacará, além de jogos que parecem https://t.co/DIECMdpeA0",
+      "public_metrics": {
+        "retweet_count": 90,
+        "reply_count": 101,
+        "like_count": 1432,
+        "quote_count": 9,
+        "bookmark_count": 9,
+        "impression_count": 105994
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 43,
+            "end": 54,
+            "username": "blazebetbr",
+            "id": "1056394392775340032"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 24,
+            "end": 30,
+            "probability": 0.4214,
+            "type": "Person",
+            "normalized_text": "Cassino"
+          },
+          {
+            "start": 186,
+            "end": 190,
+            "probability": 0.5792,
+            "type": "Other",
+            "normalized_text": "Blaze"
+          },
+          {
+            "start": 230,
+            "end": 238,
+            "probability": 0.3866,
+            "type": "Other",
+            "normalized_text": "blackjack"
+          },
+          {
+            "start": 242,
+            "end": 247,
+            "probability": 0.5723,
+            "type": "Person",
+            "normalized_text": "bacará"
+          }
+        ],
+        "urls": [
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/DIECMdpeA0",
+            "expanded_url": "https://x.com/neymarjr/status/1999952998655733979/video/1",
+            "display_url": "pic.x.com/DIECMdpeA0",
+            "media_key": "13_1999952898751434752"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Já sei o que vou dar de presente para os meus amigos de Natal.\nUma surpresa saborooosa e cheia de Canção. 🤝 \n#CançãoAlimentos #DicadeAmigo https://t.co/VdqAzUyYAN",
+      "public_metrics": {
+        "retweet_count": 142,
+        "reply_count": 124,
+        "like_count": 1881,
+        "quote_count": 19,
+        "bookmark_count": 19,
+        "impression_count": 162879
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 56,
+            "end": 60,
+            "probability": 0.7318,
+            "type": "Other",
+            "normalized_text": "Natal"
+          }
+        ],
+        "urls": [
+          {
+            "start": 139,
+            "end": 162,
+            "url": "https://t.co/VdqAzUyYAN",
+            "expanded_url": "https://x.com/neymarjr/status/1998491491602161718/photo/1",
+            "display_url": "pic.x.com/VdqAzUyYAN",
+            "media_key": "3_1998491484954275840"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 109,
+            "end": 125,
+            "tag": "CançãoAlimentos"
+          },
+          {
+            "start": 126,
+            "end": 138,
+            "tag": "DicadeAmigo"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Confesso que no limite, foi na raça … mas foi por você SANTOS ! \n🤍🖤 https://t.co/hBV7zomV2g",
+      "public_metrics": {
+        "retweet_count": 5413,
+        "reply_count": 1070,
+        "like_count": 75529,
+        "quote_count": 309,
+        "bookmark_count": 554,
+        "impression_count": 1204398
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 68,
+            "end": 91,
+            "url": "https://t.co/hBV7zomV2g",
+            "expanded_url": "https://x.com/neymarjr/status/1998039117284925867/photo/1",
+            "display_url": "pic.x.com/hBV7zomV2g",
+            "media_key": "3_1998039106819928064"
+          },
+          {
+            "start": 68,
+            "end": 91,
+            "url": "https://t.co/hBV7zomV2g",
+            "expanded_url": "https://x.com/neymarjr/status/1998039117284925867/photo/1",
+            "display_url": "pic.x.com/hBV7zomV2g",
+            "media_key": "3_1998039106828267520"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Deus, OBRIGADO!🙏 https://t.co/VM1qXiFui4",
+      "public_metrics": {
+        "retweet_count": 5726,
+        "reply_count": 767,
+        "like_count": 66664,
+        "quote_count": 225,
+        "bookmark_count": 487,
+        "impression_count": 895258
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.7234,
+            "type": "Other",
+            "normalized_text": "Deus"
+          }
+        ],
+        "urls": [
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/VM1qXiFui4",
+            "expanded_url": "https://x.com/neymarjr/status/1997858138931024155/photo/1",
+            "display_url": "pic.x.com/VM1qXiFui4",
+            "media_key": "3_1997858132865716224"
+          },
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/VM1qXiFui4",
+            "expanded_url": "https://x.com/neymarjr/status/1997858138931024155/photo/1",
+            "display_url": "pic.x.com/VM1qXiFui4",
+            "media_key": "3_1997858132865740800"
+          },
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/VM1qXiFui4",
+            "expanded_url": "https://x.com/neymarjr/status/1997858138931024155/photo/1",
+            "display_url": "pic.x.com/VM1qXiFui4",
+            "media_key": "3_1997858132878299136"
+          },
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/VM1qXiFui4",
+            "expanded_url": "https://x.com/neymarjr/status/1997858138931024155/photo/1",
+            "display_url": "pic.x.com/VM1qXiFui4",
+            "media_key": "3_1997858132895080448"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Aê galera!\nAvisa o João Fonseca que se ele precisar de ajuda pra cumprir a promessa e mudar o visual, é só chamar, tá?\nTa aí essa relíquia pra não me deixar mentir.\n#NossoMelhorTáChegando https://t.co/BpBM9R4VAj",
+      "public_metrics": {
+        "retweet_count": 804,
+        "reply_count": 377,
+        "like_count": 24296,
+        "quote_count": 65,
+        "bookmark_count": 285,
+        "impression_count": 1195667
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 19,
+            "end": 30,
+            "probability": 0.9434,
+            "type": "Person",
+            "normalized_text": "João Fonseca"
+          },
+          {
+            "start": 166,
+            "end": 186,
+            "probability": 0.543,
+            "type": "Other",
+            "normalized_text": "NossoMelhorTáChegando"
+          }
+        ],
+        "urls": [
+          {
+            "start": 188,
+            "end": 211,
+            "url": "https://t.co/BpBM9R4VAj",
+            "expanded_url": "https://x.com/neymarjr/status/1996645245220778429/photo/1",
+            "display_url": "pic.x.com/BpBM9R4VAj",
+            "media_key": "3_1996645239025528832"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 165,
+            "end": 187,
+            "tag": "NossoMelhorTáChegando"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Dentro e fora de campo, tem que ter jogo limpo. A @blazebetbr segue todas as regras, opera dentro da lei e respeita a integridade esportiva — jogadores, clubes e todo mundo que vive do esporte. Transparência e responsabilidade fazem parte do compromisso da Blaze. E claro, apenas https://t.co/K0oDvO3nl0",
+      "public_metrics": {
+        "retweet_count": 90,
+        "reply_count": 141,
+        "like_count": 1718,
+        "quote_count": 12,
+        "bookmark_count": 29,
+        "impression_count": 207414
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 50,
+            "end": 61,
+            "username": "blazebetbr",
+            "id": "1056394392775340032"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 257,
+            "end": 261,
+            "probability": 0.4179,
+            "type": "Organization",
+            "normalized_text": "Blaze"
+          }
+        ],
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/K0oDvO3nl0",
+            "expanded_url": "https://x.com/neymarjr/status/1995253042371867076/video/1",
+            "display_url": "pic.x.com/K0oDvO3nl0",
+            "media_key": "13_1995252927313715200"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Nós somos grato a ti Deus 🙌🏽🙏 https://t.co/d1IQsWzvF5",
+      "public_metrics": {
+        "retweet_count": 2940,
+        "reply_count": 353,
+        "like_count": 53709,
+        "quote_count": 78,
+        "bookmark_count": 403,
+        "impression_count": 987853
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 21,
+            "end": 24,
+            "probability": 0.803,
+            "type": "Other",
+            "normalized_text": "Deus"
+          }
+        ],
+        "urls": [
+          {
+            "start": 30,
+            "end": 53,
+            "url": "https://t.co/d1IQsWzvF5",
+            "expanded_url": "https://x.com/neymarjr/status/1994847584800969091/photo/1",
+            "display_url": "pic.x.com/d1IQsWzvF5",
+            "media_key": "3_1994847577376747520"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "Atenção pra dica: Se a grana tá curta… nem abre o app. Aposta é diversão, não investimento. Só faz sentido quando não te atrapalha. Use apenas o dinheiro que não vai fazer falta, como lazer.\nA aposta é imprevisível, e é isso que emociona… mas o jogo responsável deve estar https://t.co/iEzuKyJQt5",
+      "public_metrics": {
+        "retweet_count": 298,
+        "reply_count": 2486,
+        "like_count": 5675,
+        "quote_count": 1563,
+        "bookmark_count": 382,
+        "impression_count": 3680145
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/iEzuKyJQt5",
+            "expanded_url": "https://x.com/neymarjr/status/1993441795594658274/video/1",
+            "display_url": "pic.x.com/iEzuKyJQt5",
+            "media_key": "13_1993441608168091649"
+          }
+        ]
+      },
+      "lang": "pt"
+    },
+    {
+      "text": "A galera foi fominha e não deixou sobrar nenhum snack da Canção para mim!\n\n#MinhaResenhaCanção #CançãoAlimentos #MomentoCanção https://t.co/J7JRoMMJdy",
+      "public_metrics": {
+        "retweet_count": 255,
+        "reply_count": 219,
+        "like_count": 6745,
+        "quote_count": 51,
+        "bookmark_count": 163,
+        "impression_count": 673308
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 76,
+            "end": 93,
+            "probability": 0.651,
+            "type": "Other",
+            "normalized_text": "MinhaResenhaCanção"
+          },
+          {
+            "start": 113,
+            "end": 125,
+            "probability": 0.5391,
+            "type": "Other",
+            "normalized_text": "MomentoCanção"
+          }
+        ],
+        "urls": [
+          {
+            "start": 127,
+            "end": 150,
+            "url": "https://t.co/J7JRoMMJdy",
+            "expanded_url": "https://x.com/neymarjr/status/1991885931247448376/video/1",
+            "display_url": "pic.x.com/J7JRoMMJdy",
+            "media_key": "13_1991885806496030720"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 75,
+            "end": 94,
+            "tag": "MinhaResenhaCanção"
+          },
+          {
+            "start": 95,
+            "end": 111,
+            "tag": "CançãoAlimentos"
+          },
+          {
+            "start": 112,
+            "end": 126,
+            "tag": "MomentoCanção"
+          }
+        ]
+      },
+      "lang": "pt"
+    }
+  ]
+}

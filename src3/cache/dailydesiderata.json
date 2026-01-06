@@ -1,0 +1,134 @@
+{
+  "saved_at": "2025-12-21T04:15:11.412918+00:00",
+  "user": {
+    "id": 873611080639160320,
+    "username": "DailyDesiderata",
+    "created_at": "2017-06-10 18:41:27+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 24,
+      "following_count": 17,
+      "tweet_count": 1792,
+      "listed_count": 3,
+      "like_count": 35,
+      "media_count": 2
+    }
+  },
+  "tweets": [
+    {
+      "text": "Be yourself. Especially, do not feign affection, Calie",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 11
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 49,
+            "end": 53,
+            "probability": 0.7121,
+            "type": "Other",
+            "normalized_text": "Calie"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Go placidly amid the noise and the haste, and remember what peace there may be in silence, Diton",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 11
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 91,
+            "end": 95,
+            "probability": 0.4813,
+            "type": "Other",
+            "normalized_text": "Diton"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Take kindly the counsel of the years, gracefully surrendering the things of youth, Emmitt",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 11
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 83,
+            "end": 88,
+            "probability": 0.5888,
+            "type": "Person",
+            "normalized_text": "Emmitt"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "for always there will be greater and lesser persons than yourself, Sabrinia",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 67,
+            "end": 74,
+            "probability": 0.489,
+            "type": "Person",
+            "normalized_text": "Sabrinia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "If you compare yourself with others, you may become vain or bitter, Leisa",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 68,
+            "end": 72,
+            "probability": 0.5122,
+            "type": "Other",
+            "normalized_text": "Leisa"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

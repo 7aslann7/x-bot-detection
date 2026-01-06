@@ -1,0 +1,387 @@
+{
+  "saved_at": "2025-12-18T23:03:13.057249+00:00",
+  "user": {
+    "id": 104237736,
+    "username": "Bloomberg",
+    "created_at": "2010-01-12 18:39:13+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 855502,
+      "following_count": 46,
+      "tweet_count": 24785,
+      "listed_count": 13855,
+      "like_count": 1102,
+      "media_count": 1623
+    }
+  },
+  "tweets": [
+    {
+      "text": "This #InternationalVolunteerDay, we’re proud to share that Bloomberg employees around the world have already contributed more than 150,000 volunteer hours this year. 🤝\n\nFrom San Francisco to Shanghai, employees are coming together to support their local communities this holiday https://t.co/aP54UrCNUE",
+      "public_metrics": {
+        "retweet_count": 26,
+        "reply_count": 6,
+        "like_count": 17,
+        "quote_count": 0,
+        "bookmark_count": 3,
+        "impression_count": 10765
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 59,
+            "end": 67,
+            "probability": 0.981,
+            "type": "Organization",
+            "normalized_text": "Bloomberg"
+          },
+          {
+            "start": 174,
+            "end": 186,
+            "probability": 0.9743,
+            "type": "Place",
+            "normalized_text": "San Francisco"
+          },
+          {
+            "start": 191,
+            "end": 198,
+            "probability": 0.9911,
+            "type": "Place",
+            "normalized_text": "Shanghai"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 5,
+            "end": 31,
+            "tag": "InternationalVolunteerDay"
+          }
+        ],
+        "urls": [
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/aP54UrCNUE",
+            "expanded_url": "https://x.com/Bloomberg/status/1997026502618083781/photo/1",
+            "display_url": "pic.x.com/aP54UrCNUE",
+            "media_key": "3_1997026479616483328"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/aP54UrCNUE",
+            "expanded_url": "https://x.com/Bloomberg/status/1997026502618083781/photo/1",
+            "display_url": "pic.x.com/aP54UrCNUE",
+            "media_key": "3_1997026486742581248"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/aP54UrCNUE",
+            "expanded_url": "https://x.com/Bloomberg/status/1997026502618083781/photo/1",
+            "display_url": "pic.x.com/aP54UrCNUE",
+            "media_key": "3_1997026491339624448"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/aP54UrCNUE",
+            "expanded_url": "https://x.com/Bloomberg/status/1997026502618083781/photo/1",
+            "display_url": "pic.x.com/aP54UrCNUE",
+            "media_key": "3_1997026497513635840"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "5️⃣ Federal Reserve officials lowered their benchmark interest rate by a quarter percentage point and penciled in two more reductions this year.\n\n📖: https://t.co/v0KHrLXZEQ\n\n#FederalReserve #InterestRates https://t.co/H5vkzhByqq",
+      "public_metrics": {
+        "retweet_count": 20,
+        "reply_count": 13,
+        "like_count": 44,
+        "quote_count": 2,
+        "bookmark_count": 5,
+        "impression_count": 21871
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 12,
+            "end": 18,
+            "probability": 0.4579,
+            "type": "Organization",
+            "normalized_text": "Reserve"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 174,
+            "end": 189,
+            "tag": "FederalReserve"
+          },
+          {
+            "start": 190,
+            "end": 204,
+            "tag": "InterestRates"
+          }
+        ],
+        "urls": [
+          {
+            "start": 149,
+            "end": 172,
+            "url": "https://t.co/v0KHrLXZEQ",
+            "expanded_url": "https://bloom.bg/3KOzwlh",
+            "display_url": "bloom.bg/3KOzwlh",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1990637042800472066/nbntPTdx?format=jpg&name=orig",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1990637042800472066/nbntPTdx?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "After Fed Rate Cut, Powell Says Jobs Market No Longer Very Solid",
+            "description": "Federal Reserve officials lowered their benchmark interest rate by a quarter percentage point and penciled in two more reductions this year following months of intense pressure from the White House to slash borrowing costs.",
+            "unwound_url": "https://www.bloomberg.com/news/articles/2025-09-17/fed-cuts-rates-quarter-point-signals-labor-market-concerns?linkId=869034119"
+          },
+          {
+            "start": 205,
+            "end": 228,
+            "url": "https://t.co/H5vkzhByqq",
+            "expanded_url": "https://x.com/Bloomberg/status/1978094806136934622/photo/1",
+            "display_url": "pic.x.com/H5vkzhByqq",
+            "media_key": "3_1978094801472901121"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "4️⃣A US judge ruled against the government's proposals to break up Google, including a forced sale of its Chrome browser, in the biggest antitrust case in three decades.\n\n📖: https://t.co/LocksuLaha\n\n#Google #BigTech https://t.co/s2XJKX2rOV",
+      "public_metrics": {
+        "retweet_count": 22,
+        "reply_count": 20,
+        "like_count": 53,
+        "quote_count": 2,
+        "bookmark_count": 3,
+        "impression_count": 34988
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 5,
+            "end": 6,
+            "probability": 0.9596,
+            "type": "Place",
+            "normalized_text": "US"
+          },
+          {
+            "start": 67,
+            "end": 72,
+            "probability": 0.8167,
+            "type": "Organization",
+            "normalized_text": "Google"
+          },
+          {
+            "start": 106,
+            "end": 119,
+            "probability": 0.8134,
+            "type": "Other",
+            "normalized_text": "Chrome browser"
+          },
+          {
+            "start": 200,
+            "end": 205,
+            "probability": 0.9301,
+            "type": "Organization",
+            "normalized_text": "Google"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 199,
+            "end": 206,
+            "tag": "Google"
+          },
+          {
+            "start": 207,
+            "end": 215,
+            "tag": "BigTech"
+          }
+        ],
+        "urls": [
+          {
+            "start": 174,
+            "end": 197,
+            "url": "https://t.co/LocksuLaha",
+            "expanded_url": "https://bloom.bg/3KOAgH5",
+            "display_url": "bloom.bg/3KOAgH5",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1989507322373402624/1OVc4GFw?format=jpg&name=orig",
+                "width": 1200,
+                "height": 902
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1989507322373402624/1OVc4GFw?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Google Dodges Chrome Sale in Antitrust Case Ruling; Shares Soar",
+            "description": "Google avoided a breakup after a US judge ruled against the government’s most onerous proposals, including a forced sale of its Chrome browser, another court victory for Big Tech in the biggest antitrust case in three decades. The shares jumped.",
+            "unwound_url": "https://www.bloomberg.com/news/articles/2025-09-02/google-not-required-to-sell-chrome-in-court-antitrust-ruling?linkId=869034118"
+          },
+          {
+            "start": 216,
+            "end": 239,
+            "url": "https://t.co/s2XJKX2rOV",
+            "expanded_url": "https://x.com/Bloomberg/status/1978094796511031725/photo/1",
+            "display_url": "pic.x.com/s2XJKX2rOV",
+            "media_key": "3_1978094793222758400"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "3️⃣ Congress blew past a midnight funding deadline, triggering the US government's first shutdown in nearly seven years, shuttering the government aside from essential duties.\n\n📖: https://t.co/JReTquz9ov\n\n#GovShutdown #GovernmentShutdown https://t.co/Mov5lQY7hK",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 1,
+        "like_count": 4,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 1042
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 67,
+            "end": 68,
+            "probability": 0.8187,
+            "type": "Place",
+            "normalized_text": "US"
+          },
+          {
+            "start": 219,
+            "end": 236,
+            "probability": 0.4876,
+            "type": "Other",
+            "normalized_text": "GovernmentShutdown"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 205,
+            "end": 217,
+            "tag": "GovShutdown"
+          },
+          {
+            "start": 218,
+            "end": 237,
+            "tag": "GovernmentShutdown"
+          }
+        ],
+        "urls": [
+          {
+            "start": 180,
+            "end": 203,
+            "url": "https://t.co/JReTquz9ov",
+            "expanded_url": "https://bloom.bg/3KOzvhd",
+            "display_url": "bloom.bg/3KOzvhd",
+            "status": 200,
+            "title": "US Begins Government Shutdown With Trump, Democrats at Impasse",
+            "description": "Congress blew past a midnight funding deadline, triggering the US government’s first shutdown in nearly seven years — and the third under President Donald Trump.",
+            "unwound_url": "https://www.bloomberg.com/news/articles/2025-10-01/us-begins-government-shutdown-with-trump-democrats-at-impasse?linkId=869034117"
+          },
+          {
+            "start": 238,
+            "end": 261,
+            "url": "https://t.co/Mov5lQY7hK",
+            "expanded_url": "https://x.com/Bloomberg/status/1978094788323750378/photo/1",
+            "display_url": "pic.x.com/Mov5lQY7hK",
+            "media_key": "3_1978094784368513024"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "2️⃣ Kraft Heinz Co. plans to split into two separate companies, one selling Heinz ketchup and other iconic condiments, and the other including slower-growing grocery products.\n\n📖: https://t.co/60rqAmG6oz\n\n#Kraft #Heinz https://t.co/cvSqo0dJeQ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 4,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 934
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 4,
+            "end": 17,
+            "probability": 0.6103,
+            "type": "Other",
+            "normalized_text": "Kraft Heinz Co"
+          },
+          {
+            "start": 76,
+            "end": 80,
+            "probability": 0.4022,
+            "type": "Organization",
+            "normalized_text": "Heinz"
+          },
+          {
+            "start": 213,
+            "end": 217,
+            "probability": 0.4722,
+            "type": "Other",
+            "normalized_text": "Heinz"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 205,
+            "end": 211,
+            "tag": "Kraft"
+          },
+          {
+            "start": 212,
+            "end": 218,
+            "tag": "Heinz"
+          }
+        ],
+        "urls": [
+          {
+            "start": 180,
+            "end": 203,
+            "url": "https://t.co/60rqAmG6oz",
+            "expanded_url": "https://bloom.bg/4n0n2Ej",
+            "display_url": "bloom.bg/4n0n2Ej",
+            "status": 200,
+            "title": "Kraft Heinz to Separate Into Two Publicly Traded Companies",
+            "description": "Kraft Heinz Co. said Tuesday it plans to split into two separate companies, undoing a mega-deal ushered in a decade ago that turned the maker of Kraft Mac & Cheese into one of the largest packaged food sellers in the world.",
+            "unwound_url": "https://www.bloomberg.com/news/articles/2025-09-02/kraft-heinz-to-separate-into-two-publicly-traded-companies?linkId=869034115"
+          },
+          {
+            "start": 219,
+            "end": 242,
+            "url": "https://t.co/cvSqo0dJeQ",
+            "expanded_url": "https://x.com/Bloomberg/status/1978094779507376319/photo/1",
+            "display_url": "pic.x.com/cvSqo0dJeQ",
+            "media_key": "3_1978094776193777664"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

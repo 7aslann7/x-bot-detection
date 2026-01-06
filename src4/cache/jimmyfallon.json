@@ -1,0 +1,264 @@
+{
+  "saved_at": "2025-12-19T02:08:07.077058+00:00",
+  "user": {
+    "id": 15485441,
+    "username": "jimmyfallon",
+    "created_at": "2008-07-18 19:46:50+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 43294231,
+      "following_count": 10365,
+      "tweet_count": 15271,
+      "listed_count": 54308,
+      "like_count": 6648,
+      "media_count": 2607
+    }
+  },
+  "tweets": [
+    {
+      "text": "Watch @TheAcademy Award-winning WAR IS OVER! on YouTube now: https://t.co/BLVs88pZAx\n\nProceeds go to @WarChildUSA, supporting children affected by conflict worldwide - thanks @seanonolennon!\n\nMore info: https://t.co/hwjokbZ8Ee https://t.co/aT9MSgvvlY",
+      "public_metrics": {
+        "retweet_count": 74,
+        "reply_count": 46,
+        "like_count": 361,
+        "quote_count": 7,
+        "bookmark_count": 17,
+        "impression_count": 77118
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 61,
+            "end": 84,
+            "url": "https://t.co/BLVs88pZAx",
+            "expanded_url": "https://youtu.be/W68-XaFepOg",
+            "display_url": "youtu.be/W68-XaFepOg",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000353349800210434/YZ8N9yiI?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000353349800210434/YZ8N9yiI?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Film: WAR IS OVER! Inspired by the Music of John & Yoko - The Academy Award® winning Animated Short",
+            "description": "*Donate to War Child* → https://www.warchild.org.uk/donate-war-is-over-film. *Sean Ono Lennon* says: In 2023, I worked with Dave Mullins and Brad Booker on ...",
+            "unwound_url": "https://www.youtube.com/watch?v=W68-XaFepOg&feature=youtu.be"
+          },
+          {
+            "start": 203,
+            "end": 226,
+            "url": "https://t.co/hwjokbZ8Ee",
+            "expanded_url": "http://JohnLennon.com",
+            "display_url": "JohnLennon.com",
+            "status": 200,
+            "title": "JOHN LENNON.",
+            "description": "Official website for artist, musician, poet, peace activist & philosopher John Lennon.",
+            "unwound_url": "https://www.johnlennon.com/"
+          },
+          {
+            "start": 227,
+            "end": 250,
+            "url": "https://t.co/aT9MSgvvlY",
+            "expanded_url": "https://x.com/jimmyfallon/status/2001050565770412063/video/1",
+            "display_url": "pic.x.com/aT9MSgvvlY",
+            "media_key": "13_2001050184080338946"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 32,
+            "end": 42,
+            "probability": 0.8494,
+            "type": "Other",
+            "normalized_text": "WAR IS OVER"
+          },
+          {
+            "start": 48,
+            "end": 54,
+            "probability": 0.9659,
+            "type": "Other",
+            "normalized_text": "YouTube"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 6,
+            "end": 17,
+            "username": "TheAcademy",
+            "id": "200163448"
+          },
+          {
+            "start": 101,
+            "end": 113,
+            "username": "WarChildUSA",
+            "id": "2813504040"
+          },
+          {
+            "start": 175,
+            "end": 189,
+            "username": "seanonolennon",
+            "id": "17427779"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "You meet someone at 12 years old, you watch their career grow, and they become famous and a massive part of pop culture… that is the gift.\n\nBut to receive something from their rise to fame is indescribable. I’m at a loss for words.\n\nThank you, Millie Bobby Brown! It’s been an https://t.co/C39i9PYUIX",
+      "public_metrics": {
+        "retweet_count": 2702,
+        "reply_count": 362,
+        "like_count": 67606,
+        "quote_count": 134,
+        "bookmark_count": 4698,
+        "impression_count": 2608600
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/C39i9PYUIX",
+            "expanded_url": "https://x.com/jimmyfallon/status/1999577680803692631/video/1",
+            "display_url": "pic.x.com/C39i9PYUIX",
+            "media_key": "13_1999574514670219265"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 244,
+            "end": 261,
+            "probability": 0.6997,
+            "type": "Person",
+            "normalized_text": "Millie Bobby Brown"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": ".@jtimberlake &amp; I need a bro day.\n\nTune in tonight for a special airing of Jimmy Fallon’s Holiday Seasoning Spectacular on @nbc at 10/9c. #HolidaySeasoning https://t.co/Z3v13NhvGe",
+      "public_metrics": {
+        "retweet_count": 281,
+        "reply_count": 111,
+        "like_count": 2905,
+        "quote_count": 19,
+        "bookmark_count": 196,
+        "impression_count": 222086
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 160,
+            "end": 183,
+            "url": "https://t.co/Z3v13NhvGe",
+            "expanded_url": "https://x.com/jimmyfallon/status/1999193507207029097/video/1",
+            "display_url": "pic.x.com/Z3v13NhvGe",
+            "media_key": "13_1999183736915513344"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 142,
+            "end": 159,
+            "tag": "HolidaySeasoning"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 79,
+            "end": 90,
+            "probability": 0.839,
+            "type": "Person",
+            "normalized_text": "Jimmy Fallon"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 1,
+            "end": 13,
+            "username": "jtimberlake",
+            "id": "26565946"
+          },
+          {
+            "start": 127,
+            "end": 131,
+            "username": "nbc",
+            "id": "26585095"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "How many booms do @Meghan_Trainor and I get for this challenge? 🎁 https://t.co/lePdu5RFY8",
+      "public_metrics": {
+        "retweet_count": 69,
+        "reply_count": 45,
+        "like_count": 572,
+        "quote_count": 4,
+        "bookmark_count": 44,
+        "impression_count": 263522
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 66,
+            "end": 89,
+            "url": "https://t.co/lePdu5RFY8",
+            "expanded_url": "https://x.com/jimmyfallon/status/1997036630037725269/video/1",
+            "display_url": "pic.x.com/lePdu5RFY8",
+            "media_key": "13_1997034998063316992"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 18,
+            "end": 33,
+            "username": "Meghan_Trainor",
+            "id": "254830969"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "...and there Will B. spoilers! https://t.co/TyhZLVrWIN",
+      "public_metrics": {
+        "retweet_count": 533,
+        "reply_count": 139,
+        "like_count": 15325,
+        "quote_count": 68,
+        "bookmark_count": 492,
+        "impression_count": 1791374
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 31,
+            "end": 54,
+            "url": "https://t.co/TyhZLVrWIN",
+            "expanded_url": "https://twitter.com/FallonTonight/status/1996278509245772123",
+            "display_url": "x.com/FallonTonight/…"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 13,
+            "end": 19,
+            "probability": 0.7443,
+            "type": "Person",
+            "normalized_text": "Will B."
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

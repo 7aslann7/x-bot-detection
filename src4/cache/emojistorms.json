@@ -1,0 +1,94 @@
+{
+  "saved_at": "2025-12-21T04:47:12.173128+00:00",
+  "user": {
+    "id": 1133574984301981698,
+    "username": "EmojiStorms",
+    "created_at": "2019-05-29 03:25:11+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 33,
+      "following_count": 3,
+      "tweet_count": 11195,
+      "listed_count": 4,
+      "like_count": 5,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "like tears in rain...",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 35
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "looks like that's it for this bot. thanks for following 💙💧 https://t.co/olsZnsLnyO",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 66
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 59,
+            "end": 82,
+            "url": "https://t.co/olsZnsLnyO",
+            "expanded_url": "https://t.co/olsZnsLnyO",
+            "display_url": "t.co/olsZnsLnyO"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🌬️⛈️🌧️⛈️🌩️🌧️🌧️⛈️\n🌟🛸🛸💧🌟🌟✨🎆\n💦🌟🎆💧💦🛸🎆🎆\n💦👾💧💦💦✨🎆✨\n🌌🌌🌌🌌🌌🌌🌌🌌",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 26
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "☁️☁️🌩️🌩️☁️🌩️🌩️☁️\n🌫️🌫️🌫️🌫️🌫️🌫️🌫️🌫️\n🚁🌫️🌫️🌫️🌫️🌫️🌫️🚁\n🌫️🌫️🌫️🌫️🌫️🌫️🌫️🌫️\n🔥⛺🔥🔥🌳🔥🌳🔥",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 26
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "🌬️🌧️⛈️🌧️🌧️🌧️⛈️⛈️\n💦💦💦💦⚡💦💧💦\n💦💧💧⚡⚡💧💧💦\n💧💧💦💧⚡💦💦💦\n🌳🌴🌳🐒🐒🐅🌴🌳",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 23
+      },
+      "entities": null,
+      "lang": "art"
+    }
+  ]
+}

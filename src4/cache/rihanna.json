@@ -1,0 +1,443 @@
+{
+  "saved_at": "2025-12-18T16:55:53.363405+00:00",
+  "user": {
+    "id": 79293791,
+    "username": "rihanna",
+    "created_at": "2009-10-02 21:37:33+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 96199081,
+      "following_count": 953,
+      "tweet_count": 10846,
+      "listed_count": 84080,
+      "like_count": 952,
+      "media_count": 2332
+    }
+  },
+  "tweets": [
+    {
+      "text": "Holiday essentials!! \nThe scent of Paris now fits in your purse! \n\n#JadoreDior https://t.co/njgiaRIlUG",
+      "public_metrics": {
+        "retweet_count": 12909,
+        "reply_count": 4149,
+        "like_count": 150738,
+        "quote_count": 469,
+        "bookmark_count": 4816,
+        "impression_count": 2661206
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 35,
+            "end": 39,
+            "probability": 0.9901,
+            "type": "Place",
+            "normalized_text": "Paris"
+          },
+          {
+            "start": 68,
+            "end": 77,
+            "probability": 0.562,
+            "type": "Other",
+            "normalized_text": "JadoreDior"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 67,
+            "end": 78,
+            "tag": "JadoreDior"
+          }
+        ],
+        "urls": [
+          {
+            "start": 79,
+            "end": 102,
+            "url": "https://t.co/njgiaRIlUG",
+            "expanded_url": "https://x.com/rihanna/status/2001062181744369869/video/1",
+            "display_url": "pic.x.com/njgiaRIlUG",
+            "media_key": "13_2001062032314183681"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "God ain’t forget bout me! https://t.co/naDXmwlK0X",
+      "public_metrics": {
+        "retweet_count": 81709,
+        "reply_count": 12934,
+        "like_count": 1143420,
+        "quote_count": 7326,
+        "bookmark_count": 26034,
+        "impression_count": 53794343
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 26,
+            "end": 49,
+            "url": "https://t.co/naDXmwlK0X",
+            "expanded_url": "https://twitter.com/chartdata/status/1995332029697659353",
+            "display_url": "x.com/chartdata/stat…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/ac6ZFELrkk",
+      "public_metrics": {
+        "retweet_count": 458,
+        "reply_count": 111,
+        "like_count": 9033,
+        "quote_count": 7,
+        "bookmark_count": 127,
+        "impression_count": 452447
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/ac6ZFELrkk",
+            "expanded_url": "https://x.com/rihanna/status/1995347737420902620/photo/1",
+            "display_url": "pic.x.com/ac6ZFELrkk",
+            "media_key": "3_1995347731951575040"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/ac6ZFELrkk",
+            "expanded_url": "https://x.com/rihanna/status/1995347737420902620/photo/1",
+            "display_url": "pic.x.com/ac6ZFELrkk",
+            "media_key": "3_1995347731968405504"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/ac6ZFELrkk",
+            "expanded_url": "https://x.com/rihanna/status/1995347737420902620/photo/1",
+            "display_url": "pic.x.com/ac6ZFELrkk",
+            "media_key": "3_1995347731976683520"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/GO5dqbGcWn",
+      "public_metrics": {
+        "retweet_count": 739,
+        "reply_count": 142,
+        "like_count": 10897,
+        "quote_count": 73,
+        "bookmark_count": 192,
+        "impression_count": 566371
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/GO5dqbGcWn",
+            "expanded_url": "https://x.com/rihanna/status/1995347728302501997/photo/1",
+            "display_url": "pic.x.com/GO5dqbGcWn",
+            "media_key": "3_1995347719909752832"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/GO5dqbGcWn",
+            "expanded_url": "https://x.com/rihanna/status/1995347728302501997/photo/1",
+            "display_url": "pic.x.com/GO5dqbGcWn",
+            "media_key": "3_1995347719897120768"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/GO5dqbGcWn",
+            "expanded_url": "https://x.com/rihanna/status/1995347728302501997/photo/1",
+            "display_url": "pic.x.com/GO5dqbGcWn",
+            "media_key": "3_1995347719901396993"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/GO5dqbGcWn",
+            "expanded_url": "https://x.com/rihanna/status/1995347728302501997/photo/1",
+            "display_url": "pic.x.com/GO5dqbGcWn",
+            "media_key": "3_1995347719901396992"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/EQ1lqHuRhY",
+      "public_metrics": {
+        "retweet_count": 355,
+        "reply_count": 35,
+        "like_count": 6873,
+        "quote_count": 13,
+        "bookmark_count": 112,
+        "impression_count": 236911
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/EQ1lqHuRhY",
+            "expanded_url": "https://x.com/rihanna/status/1995347716369739923/photo/1",
+            "display_url": "pic.x.com/EQ1lqHuRhY",
+            "media_key": "3_1995347706672553984"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/EQ1lqHuRhY",
+            "expanded_url": "https://x.com/rihanna/status/1995347716369739923/photo/1",
+            "display_url": "pic.x.com/EQ1lqHuRhY",
+            "media_key": "3_1995347706672488448"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/EQ1lqHuRhY",
+            "expanded_url": "https://x.com/rihanna/status/1995347716369739923/photo/1",
+            "display_url": "pic.x.com/EQ1lqHuRhY",
+            "media_key": "3_1995347706672488449"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/EQ1lqHuRhY",
+            "expanded_url": "https://x.com/rihanna/status/1995347716369739923/photo/1",
+            "display_url": "pic.x.com/EQ1lqHuRhY",
+            "media_key": "3_1995347706693517312"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/F2bnp8Myf1",
+      "public_metrics": {
+        "retweet_count": 374,
+        "reply_count": 39,
+        "like_count": 7768,
+        "quote_count": 4,
+        "bookmark_count": 91,
+        "impression_count": 455234
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/F2bnp8Myf1",
+            "expanded_url": "https://x.com/rihanna/status/1995347693770805705/photo/1",
+            "display_url": "pic.x.com/F2bnp8Myf1",
+            "media_key": "3_1995347686342676480"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/F2bnp8Myf1",
+            "expanded_url": "https://x.com/rihanna/status/1995347693770805705/photo/1",
+            "display_url": "pic.x.com/F2bnp8Myf1",
+            "media_key": "3_1995347686342754304"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/F2bnp8Myf1",
+            "expanded_url": "https://x.com/rihanna/status/1995347693770805705/photo/1",
+            "display_url": "pic.x.com/F2bnp8Myf1",
+            "media_key": "3_1995347686346854400"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/F2bnp8Myf1",
+            "expanded_url": "https://x.com/rihanna/status/1995347693770805705/photo/1",
+            "display_url": "pic.x.com/F2bnp8Myf1",
+            "media_key": "3_1995347686351138816"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "Congratulations to Barbados, MY HOME, on our 59th year of Independence and our 4th year as a Republic! \nToday also marks the installation of our 2nd President, His Excellency Lieutenant Colonel The Most Honorable Jeffrey Bostic, who alongside our Honorable Prime Minister Mia https://t.co/0mzPLdFGDm",
+      "public_metrics": {
+        "retweet_count": 22201,
+        "reply_count": 3899,
+        "like_count": 345070,
+        "quote_count": 692,
+        "bookmark_count": 7286,
+        "impression_count": 14949629
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 19,
+            "end": 26,
+            "probability": 0.9465,
+            "type": "Place",
+            "normalized_text": "Barbados"
+          },
+          {
+            "start": 213,
+            "end": 226,
+            "probability": 0.5566,
+            "type": "Other",
+            "normalized_text": "Jeffrey Bostic"
+          },
+          {
+            "start": 272,
+            "end": 274,
+            "probability": 0.6594,
+            "type": "Person",
+            "normalized_text": "Mia"
+          }
+        ],
+        "urls": [
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/0mzPLdFGDm",
+            "expanded_url": "https://x.com/rihanna/status/1995347680655278546/photo/1",
+            "display_url": "pic.x.com/0mzPLdFGDm",
+            "media_key": "3_1995347667636162560"
+          },
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/0mzPLdFGDm",
+            "expanded_url": "https://x.com/rihanna/status/1995347680655278546/photo/1",
+            "display_url": "pic.x.com/0mzPLdFGDm",
+            "media_key": "3_1995347667640303616"
+          },
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/0mzPLdFGDm",
+            "expanded_url": "https://x.com/rihanna/status/1995347680655278546/photo/1",
+            "display_url": "pic.x.com/0mzPLdFGDm",
+            "media_key": "3_1995347667636137984"
+          },
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/0mzPLdFGDm",
+            "expanded_url": "https://x.com/rihanna/status/1995347680655278546/photo/1",
+            "display_url": "pic.x.com/0mzPLdFGDm",
+            "media_key": "3_1995347667636076544"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/MPjUP6efFE",
+      "public_metrics": {
+        "retweet_count": 101,
+        "reply_count": 265,
+        "like_count": 1345,
+        "quote_count": 5,
+        "bookmark_count": 46,
+        "impression_count": 1307857
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/MPjUP6efFE",
+            "expanded_url": "http://Rihanna.lnk.to/fentybeauty",
+            "display_url": "Rihanna.lnk.to/fentybeauty",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001066178090033153/SPlEnBNx?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001066178090033153/SPlEnBNx?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Rihanna - Fenty Beauty",
+            "description": "Go to Rihanna - Fenty Beauty.",
+            "unwound_url": "https://rihanna.lnk.to/fentybeauty"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "gloss boss all cyber week tho https://t.co/jDXPXxVIq7",
+      "public_metrics": {
+        "retweet_count": 17893,
+        "reply_count": 4765,
+        "like_count": 239084,
+        "quote_count": 1606,
+        "bookmark_count": 8850,
+        "impression_count": 26182038
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 4,
+            "probability": 0.4078,
+            "type": "Other",
+            "normalized_text": "gloss"
+          }
+        ],
+        "urls": [
+          {
+            "start": 30,
+            "end": 53,
+            "url": "https://t.co/jDXPXxVIq7",
+            "expanded_url": "https://x.com/rihanna/status/1993729464749236275/video/1",
+            "display_url": "pic.x.com/jDXPXxVIq7",
+            "media_key": "13_1993729237996769280"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/c1Sx1C0hsK",
+      "public_metrics": {
+        "retweet_count": 172,
+        "reply_count": 149,
+        "like_count": 916,
+        "quote_count": 4,
+        "bookmark_count": 57,
+        "impression_count": 500427
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/c1Sx1C0hsK",
+            "expanded_url": "http://Rihanna.lnk.to/savagex",
+            "display_url": "Rihanna.lnk.to/savagex",
+            "status": 200,
+            "title": "Rihanna Savage X",
+            "description": "Go to Rihanna Savage X.",
+            "unwound_url": "https://rihanna.lnk.to/savagex"
+          }
+        ]
+      },
+      "lang": "zxx"
+    }
+  ]
+}

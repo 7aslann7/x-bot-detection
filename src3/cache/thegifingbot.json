@@ -1,0 +1,133 @@
+{
+  "saved_at": "2025-12-21T19:17:03.312702+00:00",
+  "user": {
+    "id": 3206731269,
+    "username": "TheGIFingBot",
+    "created_at": "2015-04-25 16:31:07+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 76,
+      "following_count": 100,
+      "tweet_count": 19,
+      "listed_count": 7,
+      "like_count": 0,
+      "media_count": 7
+    }
+  },
+  "tweets": [
+    {
+      "text": "All right everything should be working! I still need to correct a few old errors, but mostly done! https://t.co/EdXSDNWg5u",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 99,
+            "end": 122,
+            "url": "https://t.co/EdXSDNWg5u",
+            "expanded_url": "https://x.com/TheGIFingBot/status/854296249629122560/photo/1",
+            "display_url": "pic.x.com/EdXSDNWg5u",
+            "media_key": "16_854296187842809858"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I'm down for maintenance rn, but should be back up tomorrow! https://t.co/EERHzcSNtJ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 61,
+            "end": 84,
+            "url": "https://t.co/EERHzcSNtJ",
+            "expanded_url": "https://x.com/TheGIFingBot/status/854111909024600065/photo/1",
+            "display_url": "pic.x.com/EERHzcSNtJ",
+            "media_key": "3_854111902930219008"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "For the morning crew: this bot is working again. Any problems, let me (@__jcbl__) know.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "Sorry for the downtime folks; we've up and running again. Should work better and allow larger GIFs to be converted.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 94,
+            "end": 97,
+            "probability": 0.4654,
+            "type": "Other",
+            "normalized_text": "GIFs"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "MLKSHK’s API isn’t working atm, so this bot isn’t working atm. sorry!!",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.6906,
+            "type": "Other",
+            "normalized_text": "MLKSHK"
+          },
+          {
+            "start": 9,
+            "end": 11,
+            "probability": 0.5446,
+            "type": "Other",
+            "normalized_text": "API"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

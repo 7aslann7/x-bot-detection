@@ -1,0 +1,238 @@
+{
+  "saved_at": "2025-12-18T21:59:01.045251+00:00",
+  "user": {
+    "id": 612473,
+    "username": "BBCNews",
+    "created_at": "2007-01-08 08:05:57+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 15020290,
+      "following_count": 85,
+      "tweet_count": 608201,
+      "listed_count": 50009,
+      "like_count": 2,
+      "media_count": 49008
+    }
+  },
+  "tweets": [
+    {
+      "text": "Unacceptable waits for adult gender clinic appointments, review says https://t.co/dZ0Lfj5VMJ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1002
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 69,
+            "end": 92,
+            "url": "https://t.co/dZ0Lfj5VMJ",
+            "expanded_url": "https://bbc.in/4s3IXhP",
+            "display_url": "bbc.in/4s3IXhP",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001773879681757185/3iQlkjcl?format=jpg&name=orig",
+                "width": 1024,
+                "height": 576
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001773879681757185/3iQlkjcl?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Unacceptable waits for adult gender clinic appointments, report finds",
+            "description": "Some patients will wait up to 15 years for an appointment, unless improvements are made, the report says.",
+            "unwound_url": "https://www.bbc.com/news/articles/cy8j27nm9pro?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_origin=BBCNews&at_medium=social&at_link_type=web_link&at_campaign_type=owned&at_link_id=C3B9199E-DC4C-11F0-AA60-BE9BF8DF285E&at_campaign=Social_Flow&at_bbc_team=editorial&at_format=link&at_ptr_name=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "HR exec in viral Coldplay clip speaks of abuse, threats and trying to find a new job https://t.co/SO8Y9g0BYI",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 9,
+        "like_count": 10,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 10268
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 17,
+            "end": 24,
+            "probability": 0.9522,
+            "type": "Organization",
+            "normalized_text": "Coldplay"
+          }
+        ],
+        "urls": [
+          {
+            "start": 85,
+            "end": 108,
+            "url": "https://t.co/SO8Y9g0BYI",
+            "expanded_url": "https://bbc.in/4q9AY0W",
+            "display_url": "bbc.in/4q9AY0W",
+            "status": 200,
+            "title": "Kristin Cabot: HR exec in viral Coldplay clip speaks of abuse, threats and trying to find a new job",
+            "description": "Kristin Cabot says she was bombarded with abusive and threatening messages after being filmed with her boss on the 'kiss-cam'.",
+            "unwound_url": "https://www.bbc.com/news/articles/cg7vp937jyxo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_campaign=Social_Flow&at_campaign_type=owned&at_link_id=38D2AE28-DC4F-11F0-98E2-D0FA1E387F1B&at_bbc_team=editorial&at_format=link&at_ptr_name=twitter&at_link_origin=BBCNews&at_medium=social&at_link_type=web_link"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Farage will not face police inquiry into spending https://t.co/EH1K3ibHfq",
+      "public_metrics": {
+        "retweet_count": 6,
+        "reply_count": 38,
+        "like_count": 34,
+        "quote_count": 9,
+        "bookmark_count": 2,
+        "impression_count": 16847
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.3533,
+            "type": "Other",
+            "normalized_text": "Farage"
+          }
+        ],
+        "urls": [
+          {
+            "start": 50,
+            "end": 73,
+            "url": "https://t.co/EH1K3ibHfq",
+            "expanded_url": "https://bbc.in/3MKQ7r5",
+            "display_url": "bbc.in/3MKQ7r5",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001763564978126849/NTOo86_E?format=jpg&name=orig",
+                "width": 1024,
+                "height": 576
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001763564978126849/NTOo86_E?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Nigel Farage avoids police investigation into election spending",
+            "description": "It comes despite a former aide claiming Reform UK overspent on Farage's election campaign.",
+            "unwound_url": "https://www.bbc.com/news/articles/cwyx2g9ek08o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_campaign_type=owned&at_link_origin=BBCNews&at_medium=social&at_bbc_team=editorial&at_format=link&at_link_type=web_link&at_ptr_name=twitter&at_link_id=D9D8A534-DC45-11F0-8B20-8F9A1B1AA2D6&at_campaign=Social_Flow"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Police to give update on Brown University shooting suspect https://t.co/WHeEOowdXS",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 11,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 16286
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 25,
+            "end": 40,
+            "probability": 0.9725,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          }
+        ],
+        "urls": [
+          {
+            "start": 59,
+            "end": 82,
+            "url": "https://t.co/WHeEOowdXS",
+            "expanded_url": "https://bbc.in/3YGC6x7",
+            "display_url": "bbc.in/3YGC6x7",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001762550992498688/GxeQbjy1?format=png&name=orig",
+                "width": 1024,
+                "height": 576
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001762550992498688/GxeQbjy1?format=png&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Watch live: Police to give update on Brown University shooting suspect",
+            "description": "Police have identified a suspect they think carried out the mass shooting at Brown University, CBS reports",
+            "unwound_url": "https://www.bbc.com/news/live/crk71krz5mvt?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_type=web_link&at_campaign_type=owned&at_link_origin=BBCNews&at_medium=social&at_link_id=3F9D8386-DC54-11F0-B468-FFEA14DA9614&at_bbc_team=editorial&at_ptr_name=twitter&at_campaign=Social_Flow&at_format=link"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Democrats release latest batch of Epstein photos as justice department deadline looms https://t.co/yMLQphS9MQ",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 7,
+        "like_count": 10,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13926
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 34,
+            "end": 40,
+            "probability": 0.9303,
+            "type": "Person",
+            "normalized_text": "Epstein"
+          }
+        ],
+        "urls": [
+          {
+            "start": 86,
+            "end": 109,
+            "url": "https://t.co/yMLQphS9MQ",
+            "expanded_url": "https://bbc.in/3L5OROK",
+            "display_url": "bbc.in/3L5OROK",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001759068780654593/Q_uQw-Dc?format=jpg&name=orig",
+                "width": 1024,
+                "height": 576
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001759068780654593/Q_uQw-Dc?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Democrats release latest batch of photos as Epstein deadline looms",
+            "description": "The materials include photos of women's passports, and Lolita quotes written across a woman's body.",
+            "unwound_url": "https://www.bbc.com/news/articles/cy472pygwljo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_type=web_link&at_ptr_name=twitter&at_medium=social&at_format=link&at_campaign_type=owned&at_link_id=6AF5AE80-DC51-11F0-943F-87AFF1296882&at_campaign=Social_Flow&at_link_origin=BBCNews&at_bbc_team=editorial"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

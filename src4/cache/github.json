@@ -1,0 +1,226 @@
+{
+  "saved_at": "2025-12-18T22:47:09.478674+00:00",
+  "user": {
+    "id": 13334762,
+    "username": "github",
+    "created_at": "2008-02-11 04:41:50+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 2594805,
+      "following_count": 329,
+      "tweet_count": 10198,
+      "listed_count": 18250,
+      "like_count": 8461,
+      "media_count": 2854
+    }
+  },
+  "tweets": [
+    {
+      "text": "GitHub Community Discussion: https://t.co/U49FuFBaRa",
+      "public_metrics": {
+        "retweet_count": 9,
+        "reply_count": 2,
+        "like_count": 122,
+        "quote_count": 0,
+        "bookmark_count": 16,
+        "impression_count": 71074
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.949,
+            "type": "Other",
+            "normalized_text": "GitHub"
+          }
+        ],
+        "urls": [
+          {
+            "start": 29,
+            "end": 52,
+            "url": "https://t.co/U49FuFBaRa",
+            "expanded_url": "https://github.com/orgs/community/discussions/182186",
+            "display_url": "github.com/orgs/community…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001373043386650624/cyhQHlWH?format=jpg&name=orig",
+                "width": 1200,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001373043386650624/cyhQHlWH?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Coming Soon.... · community · Discussion #182186",
+            "description": "Coming Soon....",
+            "unwound_url": "https://github.com/orgs/community/discussions/182186"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We’ve read your posts and heard your feedback. \n\n1. We’re postponing the announced billing change for self-hosted GitHub Actions to take time to re-evaluate our approach. \n\n2. We are continuing to reduce hosted-runners prices by up to 39% on January 1, 2026. \n\nWe have real costs",
+      "public_metrics": {
+        "retweet_count": 194,
+        "reply_count": 131,
+        "like_count": 2517,
+        "quote_count": 147,
+        "bookmark_count": 318,
+        "impression_count": 886917
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 114,
+            "end": 127,
+            "probability": 0.6864,
+            "type": "Other",
+            "normalized_text": "GitHub Actions"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Gemini 3 Flash is now rolling out in public preview in GitHub Copilot.\n\nThis model is ideal for tasks where speed is crucial. Try it out in @code 👇\nhttps://t.co/UNMXQvQ635",
+      "public_metrics": {
+        "retweet_count": 42,
+        "reply_count": 18,
+        "like_count": 389,
+        "quote_count": 3,
+        "bookmark_count": 30,
+        "impression_count": 74060
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.9609,
+            "type": "Other",
+            "normalized_text": "Gemini 3 Flash"
+          },
+          {
+            "start": 55,
+            "end": 68,
+            "probability": 0.9324,
+            "type": "Other",
+            "normalized_text": "GitHub Copilot"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 140,
+            "end": 145,
+            "username": "code",
+            "id": "3167734591"
+          }
+        ],
+        "urls": [
+          {
+            "start": 148,
+            "end": 171,
+            "url": "https://t.co/UNMXQvQ635",
+            "expanded_url": "https://github.blog/changelog/2025-12-17-gemini-3-flash-is-now-in-public-preview-for-github-copilot/",
+            "display_url": "github.blog/changelog/2025…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001327061483630592/qCDjCb3O?format=jpg&name=orig",
+                "width": 2400,
+                "height": 1260
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001327061483630592/qCDjCb3O?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Gemini 3 Flash is now in public preview for GitHub Copilot - GitHub Changelog",
+            "description": "Gemini 3 Flash, ideal for tasks where speed is crucial, is now rolling out in public preview in GitHub Copilot. Availability in GitHub Copilot Gemini 3 Flash is now rolling…",
+            "unwound_url": "https://github.blog/changelog/2025-12-17-gemini-3-flash-is-now-in-public-preview-for-github-copilot/"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "What’s one “obvious in hindsight” security process you wish you’d learned earlier?\n\nSometimes security isn’t about more tools, it’s about learning what you didn’t know you didn’t know. Listen to our latest GitHub Podcast episode with a group of maintainers talking all things open https://t.co/qIEurONrBL",
+      "public_metrics": {
+        "retweet_count": 5,
+        "reply_count": 6,
+        "like_count": 48,
+        "quote_count": 0,
+        "bookmark_count": 6,
+        "impression_count": 15896
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 206,
+            "end": 211,
+            "probability": 0.9501,
+            "type": "Other",
+            "normalized_text": "GitHub"
+          }
+        ],
+        "urls": [
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/qIEurONrBL",
+            "expanded_url": "https://x.com/github/status/2001016869034074345/video/1",
+            "display_url": "pic.x.com/qIEurONrBL",
+            "media_key": "13_2001016742122819586"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Have an app idea but don't know where to start? Stop staring at a blank screen. 💻\n\nWe put together a guide on vibe coding with GitHub Copilot.\n\nIt’s more than just \"vibes.\" It’s about clearly articulating what you want so Copilot can handle the how of implementation.\n\nCheck out https://t.co/ERiovTU3hE",
+      "public_metrics": {
+        "retweet_count": 58,
+        "reply_count": 8,
+        "like_count": 415,
+        "quote_count": 4,
+        "bookmark_count": 319,
+        "impression_count": 53112
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 127,
+            "end": 140,
+            "probability": 0.8284,
+            "type": "Other",
+            "normalized_text": "GitHub Copilot"
+          },
+          {
+            "start": 222,
+            "end": 228,
+            "probability": 0.7165,
+            "type": "Other",
+            "normalized_text": "Copilot"
+          }
+        ],
+        "urls": [
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/ERiovTU3hE",
+            "expanded_url": "https://x.com/github/status/2000960397524750632/photo/1",
+            "display_url": "pic.x.com/ERiovTU3hE",
+            "media_key": "3_2000960376498733056"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

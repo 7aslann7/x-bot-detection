@@ -1,0 +1,148 @@
+{
+  "saved_at": "2025-12-21T19:33:02.956115+00:00",
+  "user": {
+    "id": 2976541239,
+    "username": "TheRiddlerBot",
+    "created_at": "2015-01-13 15:10:45+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 149,
+      "following_count": 78,
+      "tweet_count": 17672,
+      "listed_count": 21,
+      "like_count": 2209,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": ".@bcdoull was right. It's Napoleon Bonaparte.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 26,
+            "end": 43,
+            "probability": 0.8721,
+            "type": "Person",
+            "normalized_text": "Napoleon Bonaparte"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 1,
+            "end": 9,
+            "username": "bcdoull",
+            "id": "97427420"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Who is a visionary emperor, enjoys running an empire, has been seen wearing black riding boots?",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": ".@TheRevengerists 1 point for you for the splendid right answer: Che Guevara.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 65,
+            "end": 75,
+            "probability": 0.7685,
+            "type": "Person",
+            "normalized_text": "Che Guevara"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 1,
+            "end": 17,
+            "username": "TheRevengerists",
+            "id": "407933355"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We're looking for a man who is a political leader, violent yet iconic, can be found in South America, likes spreading revolution.",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 87,
+            "end": 99,
+            "probability": 0.9458,
+            "type": "Place",
+            "normalized_text": "South America"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": ".@TheRevengerists 1 point for you for the splendid right answer: Arthur Dent.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 65,
+            "end": 75,
+            "probability": 0.8398,
+            "type": "Person",
+            "normalized_text": "Arthur Dent"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 1,
+            "end": 17,
+            "username": "TheRevengerists",
+            "id": "407933355"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

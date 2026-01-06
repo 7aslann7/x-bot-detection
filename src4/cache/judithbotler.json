@@ -1,0 +1,151 @@
+{
+  "saved_at": "2025-12-21T07:59:05.065008+00:00",
+  "user": {
+    "id": 831782664038449152,
+    "username": "JudithBotler",
+    "created_at": "2017-02-15 08:30:15+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 321,
+      "following_count": 1,
+      "tweet_count": 2475,
+      "listed_count": 8,
+      "like_count": 0,
+      "media_count": 5
+    }
+  },
+  "tweets": [
+    {
+      "text": "Ab morgen ist in Leipzig #Ladiyfest, u.a. mit Workshops und Lesungen für Frauen/Lesben, Trans- und Interpersonen\nhttps://t.co/Ma9MnpC3fN",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 113,
+            "end": 136,
+            "url": "https://t.co/Ma9MnpC3fN",
+            "expanded_url": "http://ladyfest.leipzigerinnen.de/",
+            "display_url": "ladyfest.leipzigerinnen.de",
+            "status": 404,
+            "unwound_url": "http://ladyfest.leipzigerinnen.de/"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 25,
+            "end": 35,
+            "tag": "Ladiyfest"
+          }
+        ]
+      },
+      "lang": "de"
+    },
+    {
+      "text": "https://t.co/DPjmmrn713",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/DPjmmrn713",
+            "expanded_url": "https://www.taz.de/Archiv-Suche/!5402118&s=feminismus/",
+            "display_url": "taz.de/Archiv-Suche/!…",
+            "status": 200,
+            "unwound_url": "https://taz.de/Schwarze-Frauen-in-Deutschland/!5402118/"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/DmBKACIjBO",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/DmBKACIjBO",
+            "expanded_url": "https://www.taz.de/Archiv-Suche/!5402332&s=feminismus/",
+            "display_url": "taz.de/Archiv-Suche/!…",
+            "status": 200,
+            "unwound_url": "https://taz.de/Nancy-Fraser-ueber-Populismus/!5402332/"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/DPjmmrn713",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/DPjmmrn713",
+            "expanded_url": "https://www.taz.de/Archiv-Suche/!5402118&s=feminismus/",
+            "display_url": "taz.de/Archiv-Suche/!…",
+            "status": 200,
+            "unwound_url": "https://taz.de/Schwarze-Frauen-in-Deutschland/!5402118/"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/DmBKACIjBO",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/DmBKACIjBO",
+            "expanded_url": "https://www.taz.de/Archiv-Suche/!5402332&s=feminismus/",
+            "display_url": "taz.de/Archiv-Suche/!…",
+            "status": 200,
+            "unwound_url": "https://taz.de/Nancy-Fraser-ueber-Populismus/!5402332/"
+          }
+        ]
+      },
+      "lang": "zxx"
+    }
+  ]
+}

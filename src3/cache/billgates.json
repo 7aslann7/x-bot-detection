@@ -1,0 +1,159 @@
+{
+  "saved_at": "2025-12-19T01:04:03.327781+00:00",
+  "user": {
+    "id": 50393960,
+    "username": "BillGates",
+    "created_at": "2009-06-24 18:44:10+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 62439846,
+      "following_count": 572,
+      "tweet_count": 4515,
+      "listed_count": 116142,
+      "like_count": 549,
+      "media_count": 1530
+    }
+  },
+  "tweets": [
+    {
+      "text": ".@fervoenergy is creating energy that’s clean, affordable, reliable, and American-made. https://t.co/9eEKdZszvP",
+      "public_metrics": {
+        "retweet_count": 1866,
+        "reply_count": 0,
+        "like_count": 4970,
+        "quote_count": 305,
+        "bookmark_count": 343,
+        "impression_count": 1138588
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 88,
+            "end": 111,
+            "url": "https://t.co/9eEKdZszvP",
+            "expanded_url": "https://x.com/BillGates/status/1964422434767224969/video/1",
+            "display_url": "pic.x.com/9eEKdZszvP",
+            "media_key": "13_1964422279556915200"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 1,
+            "end": 13,
+            "username": "fervoenergy",
+            "id": "867214898438086656"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Learning how many kids were dying from diarrhea back in 1997—when I never worried about it with my own kids—led me to get involved in global health. https://t.co/NYitqiRY38",
+      "public_metrics": {
+        "retweet_count": 3320,
+        "reply_count": 0,
+        "like_count": 6277,
+        "quote_count": 434,
+        "bookmark_count": 270,
+        "impression_count": 2177958
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 149,
+            "end": 172,
+            "url": "https://t.co/NYitqiRY38",
+            "expanded_url": "https://gatesnot.es/46lTfBz",
+            "display_url": "gatesnot.es/46lTfBz",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1970534736599883777/p31_wuEh?format=jpg&name=orig",
+                "width": 1200,
+                "height": 630
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1970534736599883777/p31_wuEh?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Diarrheal diseases and global health | Bill Gates",
+            "description": "Bill Gates writes about the amazing progress made over the last two decades to reduce childhood diarrheal deaths",
+            "unwound_url": "https://www.gatesnotes.com/work/save-lives/reader/a-gut-wrenching-problem-we-can-solve?WT.mc_id=20250723160000_a-global-success-story_BG-TW"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 39,
+            "end": 46,
+            "probability": 0.3732,
+            "type": "Other",
+            "normalized_text": "diarrhea"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Thanks to vaccines, fewer children are dying from preventable diseases around the world. Cutting funding for them would reverse that progress and put millions of children in danger. https://t.co/UF7IaASepq",
+      "public_metrics": {
+        "retweet_count": 1514,
+        "reply_count": 0,
+        "like_count": 4668,
+        "quote_count": 410,
+        "bookmark_count": 245,
+        "impression_count": 886796
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 182,
+            "end": 205,
+            "url": "https://t.co/UF7IaASepq",
+            "expanded_url": "https://x.com/BillGates/status/1943794047988249030/video/1",
+            "display_url": "pic.x.com/UF7IaASepq",
+            "media_key": "13_1943793777359171589"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The devastating effects of these cuts are entirely preventable—and it’s not too late to reverse them. https://t.co/wWBjW842gR",
+      "public_metrics": {
+        "retweet_count": 1499,
+        "reply_count": 1019,
+        "like_count": 5005,
+        "quote_count": 487,
+        "bookmark_count": 335,
+        "impression_count": 1684076
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 102,
+            "end": 125,
+            "url": "https://t.co/wWBjW842gR",
+            "expanded_url": "https://twitter.com/samstein/status/1943309399251980491",
+            "display_url": "x.com/samstein/statu…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "To me, this is the most remarkable thing about global health: With a relatively small amount of money, you can do a great deal of good for a great many people. This is money well spent, and we should go back to spending it—now.",
+      "public_metrics": {
+        "retweet_count": 1008,
+        "reply_count": 0,
+        "like_count": 4904,
+        "quote_count": 222,
+        "bookmark_count": 139,
+        "impression_count": 657898
+      },
+      "entities": null,
+      "lang": "en"
+    }
+  ]
+}

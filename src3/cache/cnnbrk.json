@@ -1,0 +1,276 @@
+{
+  "saved_at": "2025-12-19T00:31:58.401383+00:00",
+  "user": {
+    "id": 428333,
+    "username": "cnnbrk",
+    "created_at": "2007-01-02 01:48:14+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 59071981,
+      "following_count": 119,
+      "tweet_count": 84576,
+      "listed_count": 183606,
+      "like_count": 23,
+      "media_count": 17444
+    }
+  },
+  "tweets": [
+    {
+      "text": "TikTok signs deal backed by President Trump to sell its US assets to a group of American investors\nhttps://t.co/81M3U82NS4",
+      "public_metrics": {
+        "retweet_count": 39,
+        "reply_count": 48,
+        "like_count": 107,
+        "quote_count": 5,
+        "bookmark_count": 11,
+        "impression_count": 75593
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.9836,
+            "type": "Other",
+            "normalized_text": "TikTok"
+          },
+          {
+            "start": 38,
+            "end": 42,
+            "probability": 0.7998,
+            "type": "Person",
+            "normalized_text": "Trump"
+          },
+          {
+            "start": 56,
+            "end": 57,
+            "probability": 0.8676,
+            "type": "Place",
+            "normalized_text": "US"
+          }
+        ],
+        "urls": [
+          {
+            "start": 99,
+            "end": 122,
+            "url": "https://t.co/81M3U82NS4",
+            "expanded_url": "https://cnn.it/4aqrF8k",
+            "display_url": "cnn.it/4aqrF8k",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001787701071060992/k1YlaQKn?format=jpg&name=orig",
+                "width": 800,
+                "height": 450
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001787701071060992/k1YlaQKn?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "TikTok has signed onto deal to sell its US entity to American investor group | CNN Business",
+            "description": "TikTok has signed the deal backed by President Donald Trump to sell its US assets to a group of American investors, CEO Shou Chew told employees in a memo Thursday.",
+            "unwound_url": "https://www.cnn.com/2025/12/18/tech/tiktok-signs-us-sale-deal?Date=20251218&Profile=cnnbrk&utm_content=1766098344&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Former NASCAR driver and 6 others dead after private jet crashes in North Carolina \nhttps://t.co/QsiBru3BGr https://t.co/aJkCxgQnuQ",
+      "public_metrics": {
+        "retweet_count": 46,
+        "reply_count": 31,
+        "like_count": 253,
+        "quote_count": 7,
+        "bookmark_count": 9,
+        "impression_count": 117098
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 7,
+            "end": 12,
+            "probability": 0.9655,
+            "type": "Organization",
+            "normalized_text": "NASCAR"
+          },
+          {
+            "start": 68,
+            "end": 81,
+            "probability": 0.963,
+            "type": "Place",
+            "normalized_text": "North Carolina"
+          }
+        ],
+        "urls": [
+          {
+            "start": 84,
+            "end": 107,
+            "url": "https://t.co/QsiBru3BGr",
+            "expanded_url": "https://cnn.it/48Zll59",
+            "display_url": "cnn.it/48Zll59",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001708717058768897/_DMItrGw?format=jpg&name=orig",
+                "width": 800,
+                "height": 450
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001708717058768897/_DMItrGw?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Fatalities reported in private jet crash in North Carolina | CNN",
+            "description": "Several people are dead after a small private jet crashed shortly after takeoff in Statesville, North Carolina, according to a local sheriff’s office official.",
+            "unwound_url": "https://www.cnn.com/2025/12/18/us/north-carolina-private-jet-crash?Date=20251218&Profile=cnnbrk&utm_content=1766095903&utm_medium=social&utm_source=twitter"
+          },
+          {
+            "start": 108,
+            "end": 131,
+            "url": "https://t.co/aJkCxgQnuQ",
+            "expanded_url": "https://x.com/cnnbrk/status/2001778478182433023/photo/1",
+            "display_url": "pic.x.com/aJkCxgQnuQ",
+            "media_key": "3_2001778457378729984"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Investigators believe they have identified a suspect in the Brown University shooting, two law enforcement officials said. \n\nFollow live updates: https://t.co/xahBoqyYqy https://t.co/SYnsgeoWtE",
+      "public_metrics": {
+        "retweet_count": 40,
+        "reply_count": 45,
+        "like_count": 171,
+        "quote_count": 2,
+        "bookmark_count": 7,
+        "impression_count": 104136
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 60,
+            "end": 75,
+            "probability": 0.9373,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          }
+        ],
+        "urls": [
+          {
+            "start": 146,
+            "end": 169,
+            "url": "https://t.co/xahBoqyYqy",
+            "expanded_url": "https://cnn.it/4j5gZxT",
+            "display_url": "cnn.it/4j5gZxT",
+            "unwound_url": "https://www.cnn.com/us/live-news/brown-university-shooting-suspect-12-18-25?post-id=cmjbuinju00003b6qk43cff5p&Date=20251218&Profile=cnnbrk&utm_content=1766094239&utm_medium=social&utm_source=twitter"
+          },
+          {
+            "start": 170,
+            "end": 193,
+            "url": "https://t.co/SYnsgeoWtE",
+            "expanded_url": "https://x.com/cnnbrk/status/2001773039571075355/photo/1",
+            "display_url": "pic.x.com/SYnsgeoWtE",
+            "media_key": "3_2001773018683502595"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Police are investigating potential ties between the Brown University shooting and the killing of an MIT professor. Follow live updates. https://t.co/mAKbLFIVUG https://t.co/z7oVyeet73",
+      "public_metrics": {
+        "retweet_count": 193,
+        "reply_count": 73,
+        "like_count": 807,
+        "quote_count": 30,
+        "bookmark_count": 86,
+        "impression_count": 204326
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 52,
+            "end": 67,
+            "probability": 0.9602,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          },
+          {
+            "start": 100,
+            "end": 102,
+            "probability": 0.7799,
+            "type": "Organization",
+            "normalized_text": "MIT"
+          }
+        ],
+        "urls": [
+          {
+            "start": 136,
+            "end": 159,
+            "url": "https://t.co/mAKbLFIVUG",
+            "expanded_url": "https://cnn.it/4j8qLj0",
+            "display_url": "cnn.it/4j8qLj0",
+            "unwound_url": "https://www.cnn.com/us/live-news/brown-university-shooting-suspect-12-18-25?post-id=cmjbrze4d00003b6qnal1uwy2"
+          },
+          {
+            "start": 160,
+            "end": 183,
+            "url": "https://t.co/z7oVyeet73",
+            "expanded_url": "https://x.com/cnnbrk/status/2001737146172842288/photo/1",
+            "display_url": "pic.x.com/z7oVyeet73",
+            "media_key": "3_2001737125448867841"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Kennedy Center board votes to rename the longtime performing arts venue the \"Trump Kennedy Center.\" https://t.co/U6V4Dq7MYa",
+      "public_metrics": {
+        "retweet_count": 80,
+        "reply_count": 567,
+        "like_count": 202,
+        "quote_count": 166,
+        "bookmark_count": 47,
+        "impression_count": 234134
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.8476,
+            "type": "Place",
+            "normalized_text": "Kennedy Center"
+          },
+          {
+            "start": 77,
+            "end": 96,
+            "probability": 0.5689,
+            "type": "Place",
+            "normalized_text": "Trump Kennedy Center"
+          }
+        ],
+        "urls": [
+          {
+            "start": 100,
+            "end": 123,
+            "url": "https://t.co/U6V4Dq7MYa",
+            "expanded_url": "https://cnn.it/44uYope",
+            "display_url": "cnn.it/44uYope",
+            "status": 200,
+            "title": "Kennedy Center board votes to rename it ‘Trump Kennedy Center’ | CNN Politics",
+            "description": "The board of trustees of the John F. Kennedy Center for the Performing Arts voted Thursday to rename the facility after both the former president and President Donald Trump.",
+            "unwound_url": "https://www.cnn.com/2025/12/18/politics/trump-kennedy-center-name?Date=20251218&Profile=cnnbrk&utm_content=1766083535&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

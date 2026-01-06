@@ -1,0 +1,253 @@
+{
+  "saved_at": "2025-12-19T03:12:11.163540+00:00",
+  "user": {
+    "id": 23375688,
+    "username": "selenagomez",
+    "created_at": "2009-03-09 00:16:45+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 58191617,
+      "following_count": 1042,
+      "tweet_count": 5617,
+      "listed_count": 109913,
+      "like_count": 2272,
+      "media_count": 1192
+    }
+  },
+  "tweets": [
+    {
+      "text": "Celebrate the holidays with a new gift for you or a loved one ❤️ Shop the new holiday collection, available now on my store now \n\nhttps://t.co/YhPkCKn3Qt https://t.co/NlmNDVFhaY",
+      "public_metrics": {
+        "retweet_count": 611,
+        "reply_count": 345,
+        "like_count": 5492,
+        "quote_count": 78,
+        "bookmark_count": 114,
+        "impression_count": 339772
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 130,
+            "end": 153,
+            "url": "https://t.co/YhPkCKn3Qt",
+            "expanded_url": "http://SelenaGomez.lnk.to/Shop",
+            "display_url": "SelenaGomez.lnk.to/Shop",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999235084965076993/27sCJuTp?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999235084965076993/27sCJuTp?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Selena Gomez - Shop",
+            "description": "Listen to content by Selena Gomez.",
+            "unwound_url": "https://selenagomez.lnk.to/Shop"
+          },
+          {
+            "start": 154,
+            "end": 177,
+            "url": "https://t.co/NlmNDVFhaY",
+            "expanded_url": "https://x.com/selenagomez/status/1990844056684085384/photo/1",
+            "display_url": "pic.x.com/NlmNDVFhaY",
+            "media_key": "3_1990844053454520320"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "You're so beautiful in the dark\n\nhttps://t.co/JuGbzRKpfc https://t.co/KNUB0xDnra",
+      "public_metrics": {
+        "retweet_count": 1388,
+        "reply_count": 403,
+        "like_count": 6178,
+        "quote_count": 61,
+        "bookmark_count": 176,
+        "impression_count": 361091
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 33,
+            "end": 56,
+            "url": "https://t.co/JuGbzRKpfc",
+            "expanded_url": "https://SelenaGomez.lnk.to/InTheDarkVideo",
+            "display_url": "SelenaGomez.lnk.to/InTheDarkVideo",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000372874973212672/ZlHOFgJw?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000372874973212672/ZlHOFgJw?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Selena Gomez - \"In The Dark\" Official Video",
+            "description": "Go to Selena Gomez - \"In The Dark\" Official Video.",
+            "unwound_url": "https://SelenaGomez.lnk.to/InTheDarkVideo"
+          },
+          {
+            "start": 57,
+            "end": 80,
+            "url": "https://t.co/KNUB0xDnra",
+            "expanded_url": "https://x.com/selenagomez/status/1981758510338908587/video/1",
+            "display_url": "pic.x.com/KNUB0xDnra",
+            "media_key": "3_1981758443435282432"
+          },
+          {
+            "start": 57,
+            "end": 80,
+            "url": "https://t.co/KNUB0xDnra",
+            "expanded_url": "https://x.com/selenagomez/status/1981758510338908587/video/1",
+            "display_url": "pic.x.com/KNUB0xDnra",
+            "media_key": "13_1981758443435216896"
+          },
+          {
+            "start": 57,
+            "end": 80,
+            "url": "https://t.co/KNUB0xDnra",
+            "expanded_url": "https://x.com/selenagomez/status/1981758510338908587/video/1",
+            "display_url": "pic.x.com/KNUB0xDnra",
+            "media_key": "3_1981758443443605504"
+          },
+          {
+            "start": 57,
+            "end": 80,
+            "url": "https://t.co/KNUB0xDnra",
+            "expanded_url": "https://x.com/selenagomez/status/1981758510338908587/video/1",
+            "display_url": "pic.x.com/KNUB0xDnra",
+            "media_key": "3_1981758443384885251"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "‘In The Dark’ is out now. This is just a little nostalgia droplet and I hope you love it. 🖤 @nwtnetflix \n\nhttps://t.co/JuGbzRKpfc https://t.co/flqki7bdbH",
+      "public_metrics": {
+        "retweet_count": 7626,
+        "reply_count": 1586,
+        "like_count": 39539,
+        "quote_count": 1272,
+        "bookmark_count": 1669,
+        "impression_count": 2420342
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 1,
+            "end": 11,
+            "probability": 0.9683,
+            "type": "Other",
+            "normalized_text": "In The Dark"
+          }
+        ],
+        "urls": [
+          {
+            "start": 106,
+            "end": 129,
+            "url": "https://t.co/JuGbzRKpfc",
+            "expanded_url": "https://SelenaGomez.lnk.to/InTheDarkVideo",
+            "display_url": "SelenaGomez.lnk.to/InTheDarkVideo",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000372874973212672/ZlHOFgJw?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000372874973212672/ZlHOFgJw?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Selena Gomez - \"In The Dark\" Official Video",
+            "description": "Go to Selena Gomez - \"In The Dark\" Official Video.",
+            "unwound_url": "https://SelenaGomez.lnk.to/InTheDarkVideo"
+          },
+          {
+            "start": 130,
+            "end": 153,
+            "url": "https://t.co/flqki7bdbH",
+            "expanded_url": "https://x.com/selenagomez/status/1981211386731778149/video/1",
+            "display_url": "pic.x.com/flqki7bdbH",
+            "media_key": "13_1981211297074069504"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 92,
+            "end": 103,
+            "username": "nwtnetflix",
+            "id": "1869870201980030976"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "My new song “In The Dark” from @nwtnetflix  Season 2: The Soundtrack, out tomorrow night at 9PM PT 🖤\n\nhttps://t.co/Mjkh4mI8aH https://t.co/xpKdfA4YEV",
+      "public_metrics": {
+        "retweet_count": 4240,
+        "reply_count": 988,
+        "like_count": 33912,
+        "quote_count": 571,
+        "bookmark_count": 739,
+        "impression_count": 3176702
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 13,
+            "end": 23,
+            "probability": 0.977,
+            "type": "Other",
+            "normalized_text": "In The Dark"
+          }
+        ],
+        "urls": [
+          {
+            "start": 102,
+            "end": 125,
+            "url": "https://t.co/Mjkh4mI8aH",
+            "expanded_url": "https://nobodywantsthis.lnk.to/OfficialSoundtrackPresave",
+            "display_url": "nobodywantsthis.lnk.to/OfficialSoundt…",
+            "status": 200,
+            "title": "Pre-Save/Pre-Add 'Nobody Wants This Season 2: The Soundtrack'",
+            "description": "Go to Pre-Save/Pre-Add 'Nobody Wants This Season 2: The Soundtrack'.",
+            "unwound_url": "https://nobodywantsthis.lnk.to/OfficialSoundtrackPresave"
+          },
+          {
+            "start": 126,
+            "end": 149,
+            "url": "https://t.co/xpKdfA4YEV",
+            "expanded_url": "https://x.com/selenagomez/status/1980809018152218727/photo/1",
+            "display_url": "pic.x.com/xpKdfA4YEV",
+            "media_key": "3_1980808239911419904"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 31,
+            "end": 42,
+            "username": "nwtnetflix",
+            "id": "1869870201980030976"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "saved_at": "2025-12-19T00:48:00.011878+00:00",
+  "user": {
+    "id": 14173315,
+    "username": "NBCNews",
+    "created_at": "2008-03-18 23:19:17+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 9260461,
+      "following_count": 1328,
+      "tweet_count": 437241,
+      "listed_count": 51774,
+      "like_count": 714,
+      "media_count": 96264
+    }
+  },
+  "tweets": [
+    {
+      "text": "The Democratic National Committee won't release its completed postmortem of the 2024 election, a DNC official confirms. https://t.co/MN9Sf0XMdf",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 6,
+        "like_count": 5,
+        "quote_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 2792
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 4,
+            "end": 32,
+            "probability": 0.7695,
+            "type": "Organization",
+            "normalized_text": "Democratic National Committee"
+          },
+          {
+            "start": 97,
+            "end": 99,
+            "probability": 0.554,
+            "type": "Organization",
+            "normalized_text": "DNC"
+          }
+        ],
+        "urls": [
+          {
+            "start": 120,
+            "end": 143,
+            "url": "https://t.co/MN9Sf0XMdf",
+            "expanded_url": "https://www.nbcnews.com/politics/elections/dnc-will-not-release-report-went-wrong-democrats-2024-rcna249925?cid=sm_npd_nn_tw_ma&taid=69449eed2c00c100016d9717&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "nbcnews.com/politics/elect…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001814796014882816/MSyQcQvs?format=jpg&name=orig",
+                "width": 1024,
+                "height": 512
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001814796014882816/MSyQcQvs?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "DNC will not release its report on what went wrong for Democrats in 2024",
+            "description": "DNC Chair Ken Martin ordered a postmortem report after assuming his post and said it would help the party learn from mistakes. Now he says releasing it would be a distraction.",
+            "unwound_url": "https://www.nbcnews.com/politics/elections/dnc-will-not-release-report-went-wrong-democrats-2024-rcna249925?cid=sm_npd_nn_tw_ma&taid=69449eed2c00c100016d9717&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "NEW: Trump administration announces that it would begin to take steps aimed at ending transition-related care for minors nationwide. https://t.co/kvzXXUK7An",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 15,
+        "like_count": 16,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5962
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 5,
+            "end": 9,
+            "probability": 0.9206,
+            "type": "Person",
+            "normalized_text": "Trump"
+          }
+        ],
+        "urls": [
+          {
+            "start": 133,
+            "end": 156,
+            "url": "https://t.co/kvzXXUK7An",
+            "expanded_url": "https://www.nbcnews.com/health/health-news/hhs-slash-funding-prohibit-access-trans-care-minors-rcna249874?cid=sm_npd_nn_tw_ma&taid=69449a3cf971c500019ad6df&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "nbcnews.com/health/health-…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001809759557545985/Z4QezzZn?format=jpg&name=orig",
+                "width": 1024,
+                "height": 512
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001809759557545985/Z4QezzZn?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "HHS moves to slash funding and access to care for transgender minors",
+            "description": "The proposals announced Thursday would bar hospitals that receive federal funding from providing transition-related care to minors.",
+            "unwound_url": "https://www.nbcnews.com/health/health-news/hhs-slash-funding-prohibit-access-trans-care-minors-rcna249874?cid=sm_npd_nn_tw_ma&taid=69449a3cf971c500019ad6df&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "A former manager of the Harvard Medical School morgue in Boston is sentenced to eight years in prison for stealing and selling body parts \"as if they were baubles.\" https://t.co/8apGgY03sA",
+      "public_metrics": {
+        "retweet_count": 10,
+        "reply_count": 3,
+        "like_count": 13,
+        "quote_count": 2,
+        "bookmark_count": 4,
+        "impression_count": 7490
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 24,
+            "end": 45,
+            "probability": 0.9696,
+            "type": "Organization",
+            "normalized_text": "Harvard Medical School"
+          },
+          {
+            "start": 57,
+            "end": 62,
+            "probability": 0.9534,
+            "type": "Place",
+            "normalized_text": "Boston"
+          }
+        ],
+        "urls": [
+          {
+            "start": 165,
+            "end": 188,
+            "url": "https://t.co/8apGgY03sA",
+            "expanded_url": "https://www.nbcnews.com/news/us-news/harvard-morgue-manager-sold-body-parts-baubles-gets-8-year-prison-term-rcna249830?cid=sm_npd_nn_tw_ma&taid=694495912ede0f0001353ec9&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "nbcnews.com/news/us-news/h…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001804787503841280/758FETQA?format=jpg&name=orig",
+                "width": 1024,
+                "height": 512
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001804787503841280/758FETQA?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Harvard morgue manager who sold body parts like 'baubles' gets 8-year prison term",
+            "description": "In one example, Cedric Lodge provided skin to a buyer so it could be tanned into leather and bound into a book, prosecutors said in a court filing.",
+            "unwound_url": "https://www.nbcnews.com/news/us-news/harvard-morgue-manager-sold-body-parts-baubles-gets-8-year-prison-term-rcna249830?cid=sm_npd_nn_tw_ma&taid=694495912ede0f0001353ec9&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "How a top-tier surrogacy agency became an FBI target.  https://t.co/5jOSjAMdAW",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 0,
+        "like_count": 12,
+        "quote_count": 1,
+        "bookmark_count": 3,
+        "impression_count": 8362
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 42,
+            "end": 44,
+            "probability": 0.9814,
+            "type": "Organization",
+            "normalized_text": "FBI"
+          }
+        ],
+        "urls": [
+          {
+            "start": 55,
+            "end": 78,
+            "url": "https://t.co/5jOSjAMdAW",
+            "expanded_url": "https://www.nbcnews.com/news/investigations/surrogacy-agency-washington-became-fbi-target-rcna248883?cid=sm_npd_nn_tw_ma&taid=694490dbc16f3f0001644593&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "nbcnews.com/news/investiga…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001799730838261760/sNRTztcz?format=jpg&name=orig",
+                "width": 1024,
+                "height": 512
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001799730838261760/sNRTztcz?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "How a top-tier surrogacy agency became an FBI target",
+            "description": "Dozens of clients and surrogates were left panicked and in the dark after the agency’s owner seemingly disappeared. One intended parent, Mariana Klaveno, is missing $66,000.",
+            "unwound_url": "https://www.nbcnews.com/news/investigations/surrogacy-agency-washington-became-fbi-target-rcna248883?cid=sm_npd_nn_tw_ma&taid=694490dbc16f3f0001644593&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "TikTok CEO Shou Chew tells employees of the social media app that its owner, China’s ByteDance, has signed binding agreements to create a new joint venture for the app in the U.S., as previously agreed in a deal with the Trump administration. https://t.co/8cN6B0H2ky",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 6,
+        "like_count": 11,
+        "quote_count": 1,
+        "bookmark_count": 3,
+        "impression_count": 9270
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.9745,
+            "type": "Other",
+            "normalized_text": "TikTok"
+          },
+          {
+            "start": 11,
+            "end": 19,
+            "probability": 0.7967,
+            "type": "Other",
+            "normalized_text": "Shou Chew"
+          },
+          {
+            "start": 77,
+            "end": 81,
+            "probability": 0.8999,
+            "type": "Place",
+            "normalized_text": "China"
+          },
+          {
+            "start": 85,
+            "end": 93,
+            "probability": 0.6505,
+            "type": "Other",
+            "normalized_text": "ByteDance"
+          },
+          {
+            "start": 175,
+            "end": 178,
+            "probability": 0.8788,
+            "type": "Place",
+            "normalized_text": "U.S."
+          },
+          {
+            "start": 221,
+            "end": 225,
+            "probability": 0.6225,
+            "type": "Person",
+            "normalized_text": "Trump"
+          }
+        ],
+        "urls": [
+          {
+            "start": 243,
+            "end": 266,
+            "url": "https://t.co/8cN6B0H2ky",
+            "expanded_url": "https://www.nbcnews.com/business/corporations/tiktok-bytedance-venture-trump-deal-rcna249989?cid=sm_npd_nn_tw_ma&taid=69448c2d5982ae000133d36d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "nbcnews.com/business/corpo…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001794665025028097/vNsXZeW4?format=jpg&name=orig",
+                "width": 1024,
+                "height": 512
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001794665025028097/vNsXZeW4?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "TikTok owner ByteDance signs binding deal to create new U.S. joint venture",
+            "description": "The deal will lead to the U.S. version of TikTok being owned by a majority-American group of investors.",
+            "unwound_url": "https://www.nbcnews.com/business/corporations/tiktok-bytedance-venture-trump-deal-rcna249989?cid=sm_npd_nn_tw_ma&taid=69448c2d5982ae000133d36d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

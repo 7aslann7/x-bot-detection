@@ -1,0 +1,139 @@
+{
+  "saved_at": "2025-12-21T07:43:06.009720+00:00",
+  "user": {
+    "id": 737053872007434240,
+    "username": "JoyOfBotRoss",
+    "created_at": "2016-05-29 22:51:51+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 746,
+      "following_count": 2,
+      "tweet_count": 10810,
+      "listed_count": 60,
+      "like_count": 106,
+      "media_count": 10806
+    }
+  },
+  "tweets": [
+    {
+      "text": "Happy Little Painting 899223161-9 https://t.co/MLX5QkWWdN",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 110
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 34,
+            "end": 57,
+            "url": "https://t.co/MLX5QkWWdN",
+            "expanded_url": "https://x.com/JoyOfBotRoss/status/1659650579789131776/photo/1",
+            "display_url": "pic.x.com/MLX5QkWWdN",
+            "media_key": "16_1659650577943662592"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Happy Little Painting 884792149-9 https://t.co/AkbWMZfXQ5",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 63
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 34,
+            "end": 57,
+            "url": "https://t.co/AkbWMZfXQ5",
+            "expanded_url": "https://x.com/JoyOfBotRoss/status/1659591587029225472/photo/1",
+            "display_url": "pic.x.com/AkbWMZfXQ5",
+            "media_key": "16_1659591584718131200"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Happy Little Painting 870422302-9 https://t.co/IwO8OrSl6K",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 71
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 34,
+            "end": 57,
+            "url": "https://t.co/IwO8OrSl6K",
+            "expanded_url": "https://x.com/JoyOfBotRoss/status/1659529495542644737/photo/1",
+            "display_url": "pic.x.com/IwO8OrSl6K",
+            "media_key": "16_1659529493365821441"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Happy Little Painting 856022212-9 https://t.co/eBet3L3Uwp",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 54
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 34,
+            "end": 57,
+            "url": "https://t.co/eBet3L3Uwp",
+            "expanded_url": "https://x.com/JoyOfBotRoss/status/1659469133740900352/photo/1",
+            "display_url": "pic.x.com/eBet3L3Uwp",
+            "media_key": "16_1659469131945738240"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Happy Little Painting 841622193-9 https://t.co/xSF9jVTPee",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 49
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 34,
+            "end": 57,
+            "url": "https://t.co/xSF9jVTPee",
+            "expanded_url": "https://x.com/JoyOfBotRoss/status/1659409188974624768/photo/1",
+            "display_url": "pic.x.com/xSF9jVTPee",
+            "media_key": "16_1659409186751655939"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

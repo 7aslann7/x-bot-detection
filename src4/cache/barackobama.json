@@ -1,0 +1,396 @@
+{
+  "saved_at": "2025-12-18T16:55:52.297155+00:00",
+  "user": {
+    "id": 813286,
+    "username": "BarackObama",
+    "created_at": "2007-03-05 22:08:25+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 118783877,
+      "following_count": 507892,
+      "tweet_count": 17385,
+      "listed_count": 201643,
+      "like_count": 34,
+      "media_count": 2784
+    }
+  },
+  "tweets": [
+    {
+      "text": "Michelle and I are heartbroken by the tragic passing of Rob Reiner and his beloved wife, Michele. Rob’s achievements in film and television gave us some of our most cherished stories on screen. But beneath all of the stories he produced was a deep belief in the goodness of",
+      "public_metrics": {
+        "retweet_count": 26871,
+        "reply_count": 7162,
+        "like_count": 387844,
+        "quote_count": 1350,
+        "bookmark_count": 11190,
+        "impression_count": 48010502
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 7,
+            "probability": 0.5781,
+            "type": "Person",
+            "normalized_text": "Michelle"
+          },
+          {
+            "start": 56,
+            "end": 65,
+            "probability": 0.8933,
+            "type": "Person",
+            "normalized_text": "Rob Reiner"
+          },
+          {
+            "start": 89,
+            "end": 95,
+            "probability": 0.6826,
+            "type": "Person",
+            "normalized_text": "Michele"
+          },
+          {
+            "start": 98,
+            "end": 100,
+            "probability": 0.5908,
+            "type": "Person",
+            "normalized_text": "Rob"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "On this first night of Hanukkah, Michelle and I are praying for the families mourning a loved one after the horrific terrorist attack against Jewish people in Australia. For everyone lighting a candle tonight, may the glow of the menorah brighten your darkest moments. Chag",
+      "public_metrics": {
+        "retweet_count": 16979,
+        "reply_count": 8308,
+        "like_count": 207229,
+        "quote_count": 875,
+        "bookmark_count": 5498,
+        "impression_count": 35016070
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 23,
+            "end": 30,
+            "probability": 0.439,
+            "type": "Other",
+            "normalized_text": "Hanukkah"
+          },
+          {
+            "start": 33,
+            "end": 40,
+            "probability": 0.5923,
+            "type": "Person",
+            "normalized_text": "Michelle"
+          },
+          {
+            "start": 159,
+            "end": 167,
+            "probability": 0.9832,
+            "type": "Place",
+            "normalized_text": "Australia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I’m always inspired by the young people I meet through our @ObamaFoundation Voyagers and Scholars programs. Together, they’re creating change and tackling some of the world’s most pressing challenges. https://t.co/IRV3Rjr1El",
+      "public_metrics": {
+        "retweet_count": 14038,
+        "reply_count": 6005,
+        "like_count": 112926,
+        "quote_count": 254,
+        "bookmark_count": 3867,
+        "impression_count": 18230565
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 59,
+            "end": 75,
+            "username": "ObamaFoundation",
+            "id": "2293315159"
+          }
+        ],
+        "urls": [
+          {
+            "start": 201,
+            "end": 224,
+            "url": "https://t.co/IRV3Rjr1El",
+            "expanded_url": "https://x.com/BarackObama/status/1999896886208282878/photo/1",
+            "display_url": "pic.x.com/IRV3Rjr1El",
+            "media_key": "3_1999896880684425216"
+          },
+          {
+            "start": 201,
+            "end": 224,
+            "url": "https://t.co/IRV3Rjr1El",
+            "expanded_url": "https://x.com/BarackObama/status/1999896886208282878/photo/1",
+            "display_url": "pic.x.com/IRV3Rjr1El",
+            "media_key": "3_1999896880755752961"
+          },
+          {
+            "start": 201,
+            "end": 224,
+            "url": "https://t.co/IRV3Rjr1El",
+            "expanded_url": "https://x.com/BarackObama/status/1999896886208282878/photo/1",
+            "display_url": "pic.x.com/IRV3Rjr1El",
+            "media_key": "3_1999896880680161280"
+          },
+          {
+            "start": 201,
+            "end": 224,
+            "url": "https://t.co/IRV3Rjr1El",
+            "expanded_url": "https://x.com/BarackObama/status/1999896886208282878/photo/1",
+            "display_url": "pic.x.com/IRV3Rjr1El",
+            "media_key": "3_1999896880776613888"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 76,
+            "end": 83,
+            "probability": 0.579,
+            "type": "Other",
+            "normalized_text": "Voyagers"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I’m so proud of the talented Leo High School Choir and all they are doing to represent the South Side of Chicago! https://t.co/GDe4T8oj6J",
+      "public_metrics": {
+        "retweet_count": 25537,
+        "reply_count": 8957,
+        "like_count": 260095,
+        "quote_count": 938,
+        "bookmark_count": 11544,
+        "impression_count": 10453987
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 114,
+            "end": 137,
+            "url": "https://t.co/GDe4T8oj6J",
+            "expanded_url": "https://x.com/BarackObama/status/1999495179871617353/video/1",
+            "display_url": "pic.x.com/GDe4T8oj6J",
+            "media_key": "13_1999494692761714688"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 29,
+            "end": 43,
+            "probability": 0.9655,
+            "type": "Organization",
+            "normalized_text": "Leo High School"
+          },
+          {
+            "start": 105,
+            "end": 111,
+            "probability": 0.8713,
+            "type": "Place",
+            "normalized_text": "Chicago"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I couldn’t leave Chicago without getting a cut from my old barber, Zariff! https://t.co/ou4BmXRYOT",
+      "public_metrics": {
+        "retweet_count": 38216,
+        "reply_count": 12097,
+        "like_count": 535565,
+        "quote_count": 2618,
+        "bookmark_count": 25446,
+        "impression_count": 24463722
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 75,
+            "end": 98,
+            "url": "https://t.co/ou4BmXRYOT",
+            "expanded_url": "https://x.com/BarackObama/status/1999132505878765704/video/1",
+            "display_url": "pic.x.com/ou4BmXRYOT",
+            "media_key": "13_1998915733732970497"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 17,
+            "end": 23,
+            "probability": 0.9786,
+            "type": "Place",
+            "normalized_text": "Chicago"
+          },
+          {
+            "start": 67,
+            "end": 72,
+            "probability": 0.459,
+            "type": "Other",
+            "normalized_text": "Zariff"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Chicago is where Michelle was raised, where I got my start as an organizer, and where we built a family together. When the Obama Presidential Center opens next June, it will be our way to give back to a city that has given us so much. https://t.co/DpIUDtyMpP",
+      "public_metrics": {
+        "retweet_count": 20336,
+        "reply_count": 15938,
+        "like_count": 167056,
+        "quote_count": 1052,
+        "bookmark_count": 6667,
+        "impression_count": 25685707
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 235,
+            "end": 258,
+            "url": "https://t.co/DpIUDtyMpP",
+            "expanded_url": "https://x.com/BarackObama/status/1998873786368643308/video/1",
+            "display_url": "pic.x.com/DpIUDtyMpP",
+            "media_key": "13_1998872056004276224"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.9817,
+            "type": "Place",
+            "normalized_text": "Chicago"
+          },
+          {
+            "start": 17,
+            "end": 24,
+            "probability": 0.4884,
+            "type": "Other",
+            "normalized_text": "Michelle"
+          },
+          {
+            "start": 123,
+            "end": 147,
+            "probability": 0.6897,
+            "type": "Other",
+            "normalized_text": "Obama Presidential Center"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I had fun reading to some Burke Elementary students at the Chicago Public Library today. When the Obama Presidential Center opens next year, we’ll have a new branch of the library for the community to enjoy. https://t.co/IQVJSXRglt",
+      "public_metrics": {
+        "retweet_count": 25295,
+        "reply_count": 10525,
+        "like_count": 201076,
+        "quote_count": 1270,
+        "bookmark_count": 8144,
+        "impression_count": 9159583
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 208,
+            "end": 231,
+            "url": "https://t.co/IQVJSXRglt",
+            "expanded_url": "https://x.com/BarackObama/status/1998551449677214194/video/1",
+            "display_url": "pic.x.com/IQVJSXRglt",
+            "media_key": "13_1998549423245213696"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 26,
+            "end": 41,
+            "probability": 0.4695,
+            "type": "Other",
+            "normalized_text": "Burke Elementary"
+          },
+          {
+            "start": 59,
+            "end": 80,
+            "probability": 0.6795,
+            "type": "Organization",
+            "normalized_text": "Chicago Public Library"
+          },
+          {
+            "start": 98,
+            "end": 122,
+            "probability": 0.671,
+            "type": "Other",
+            "normalized_text": "Obama Presidential Center"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "During this season of giving, let’s do what we can to give back to the communities that have given us so much. From our family to yours, have a wonderful Thanksgiving!",
+      "public_metrics": {
+        "retweet_count": 15862,
+        "reply_count": 9221,
+        "like_count": 199038,
+        "quote_count": 689,
+        "bookmark_count": 4086,
+        "impression_count": 35007534
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "Violence has no place in America. Michelle and I are praying for the servicemembers shot in Washington, DC today, and send our love to their families as they enter this holiday season under the most tragic of circumstances.",
+      "public_metrics": {
+        "retweet_count": 20111,
+        "reply_count": 19049,
+        "like_count": 281842,
+        "quote_count": 2231,
+        "bookmark_count": 7274,
+        "impression_count": 44652148
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 25,
+            "end": 31,
+            "probability": 0.9556,
+            "type": "Place",
+            "normalized_text": "America"
+          },
+          {
+            "start": 34,
+            "end": 41,
+            "probability": 0.4726,
+            "type": "Other",
+            "normalized_text": "Michelle"
+          },
+          {
+            "start": 92,
+            "end": 101,
+            "probability": 0.6236,
+            "type": "Place",
+            "normalized_text": "Washington"
+          },
+          {
+            "start": 104,
+            "end": 105,
+            "probability": 0.9283,
+            "type": "Place",
+            "normalized_text": "DC"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

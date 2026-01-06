@@ -1,0 +1,441 @@
+{
+  "saved_at": "2025-12-18T17:11:51.751060+00:00",
+  "user": {
+    "id": 14230524,
+    "username": "ladygaga",
+    "created_at": "2008-03-26 22:37:48+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 70297045,
+      "following_count": 109012,
+      "tweet_count": 10051,
+      "listed_count": 181157,
+      "like_count": 2861,
+      "media_count": 2110
+    }
+  },
+  "tweets": [
+    {
+      "text": "“The Dead Dance” music video directed by Tim Burton out now! https://t.co/efrvtHCfQJ https://t.co/m1kjJWD6Tx",
+      "public_metrics": {
+        "retweet_count": 20504,
+        "reply_count": 2324,
+        "like_count": 91291,
+        "quote_count": 4070,
+        "bookmark_count": 4711,
+        "impression_count": 15814703
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 1,
+            "end": 14,
+            "probability": 0.9688,
+            "type": "Other",
+            "normalized_text": "The Dead Dance"
+          },
+          {
+            "start": 41,
+            "end": 50,
+            "probability": 0.9758,
+            "type": "Person",
+            "normalized_text": "Tim Burton"
+          }
+        ],
+        "urls": [
+          {
+            "start": 61,
+            "end": 84,
+            "url": "https://t.co/efrvtHCfQJ",
+            "expanded_url": "https://www.youtube.com/watch?v=xGaZBfJOyAc",
+            "display_url": "youtube.com/watch?v=xGaZBf…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999748406785572864/cn3ommVN?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999748406785572864/cn3ommVN?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Lady Gaga - The Dead Dance (Official Music Video)",
+            "description": "DO THE DEAD DANCE https://LadyGaga.lnk.to/TheDeadDanceDirected by: Tim BurtonExecutive Produced by: Lady Gaga, Michael PolanskyProduced by: Tim Burton, Natal...",
+            "unwound_url": "https://www.youtube.com/watch?v=xGaZBfJOyAc"
+          },
+          {
+            "start": 85,
+            "end": 108,
+            "url": "https://t.co/m1kjJWD6Tx",
+            "expanded_url": "https://x.com/ladygaga/status/1963271962618208711/video/1",
+            "display_url": "pic.x.com/m1kjJWD6Tx",
+            "media_key": "13_1963271549630439424"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "“THE DEAD DANCE” OUT NOW! 💀⚰️🖤💜 https://t.co/tP5dpnLZbg https://t.co/ro5v16I4T7",
+      "public_metrics": {
+        "retweet_count": 11309,
+        "reply_count": 1366,
+        "like_count": 45867,
+        "quote_count": 866,
+        "bookmark_count": 894,
+        "impression_count": 1545298
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 1,
+            "end": 14,
+            "probability": 0.9389,
+            "type": "Other",
+            "normalized_text": "THE DEAD DANCE"
+          }
+        ],
+        "urls": [
+          {
+            "start": 32,
+            "end": 55,
+            "url": "https://t.co/tP5dpnLZbg",
+            "expanded_url": "https://ladygaga.lnk.to/TheDeadDance",
+            "display_url": "ladygaga.lnk.to/TheDeadDance",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001501093755584512/c7wxev41?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001501093755584512/c7wxev41?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Lady Gaga - The Dead Dance",
+            "description": "Go to Lady Gaga - The Dead Dance .",
+            "unwound_url": "https://ladygaga.lnk.to/TheDeadDance"
+          },
+          {
+            "start": 56,
+            "end": 79,
+            "url": "https://t.co/ro5v16I4T7",
+            "expanded_url": "https://x.com/ladygaga/status/1963135691103015129/photo/1",
+            "display_url": "pic.x.com/ro5v16I4T7",
+            "media_key": "3_1963135680894148608"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "DO THE DEAD DANCE! Sept 3 https://t.co/rp6RnIKxLu",
+      "public_metrics": {
+        "retweet_count": 12153,
+        "reply_count": 2079,
+        "like_count": 68997,
+        "quote_count": 979,
+        "bookmark_count": 1339,
+        "impression_count": 2516997
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 7,
+            "end": 16,
+            "probability": 0.81,
+            "type": "Other",
+            "normalized_text": "DEAD DANCE"
+          }
+        ],
+        "urls": [
+          {
+            "start": 26,
+            "end": 49,
+            "url": "https://t.co/rp6RnIKxLu",
+            "expanded_url": "https://twitter.com/gagasourcelgs/status/1961246647238672811",
+            "display_url": "x.com/gagasourcelgs/…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I will never survive how cute this is! 🖤 a must watch! https://t.co/GM6qzmFP8a",
+      "public_metrics": {
+        "retweet_count": 3144,
+        "reply_count": 1374,
+        "like_count": 22700,
+        "quote_count": 279,
+        "bookmark_count": 657,
+        "impression_count": 2082959
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 55,
+            "end": 78,
+            "url": "https://t.co/GM6qzmFP8a",
+            "expanded_url": "https://youtu.be/llY8tnSiVOI",
+            "display_url": "youtu.be/llY8tnSiVOI",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999263016534368256/i41Zvk_a?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999263016534368256/i41Zvk_a?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "4 Year Old Angelica Nero recreates Lady Gaga's music video \"Abracadabra\"",
+            "description": "She's 4 years old. She is a Little Monster. And she's ready.After months of dancing in the living room, watching every Gaga performance, and dreaming big — A...",
+            "unwound_url": "https://www.youtube.com/watch?v=llY8tnSiVOI&feature=youtu.be"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "ONE WEEK https://t.co/7zrIvWV72E",
+      "public_metrics": {
+        "retweet_count": 9765,
+        "reply_count": 2599,
+        "like_count": 51272,
+        "quote_count": 2380,
+        "bookmark_count": 888,
+        "impression_count": 2935764
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 9,
+            "end": 32,
+            "url": "https://t.co/7zrIvWV72E",
+            "expanded_url": "https://x.com/ladygaga/status/1942977131514057011/photo/1",
+            "display_url": "pic.x.com/7zrIvWV72E",
+            "media_key": "3_1942977128305426432"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "⚰️#DEAD Jenna Ortega love u lady https://t.co/mptNzjOyrh",
+      "public_metrics": {
+        "retweet_count": 22582,
+        "reply_count": 1637,
+        "like_count": 256415,
+        "quote_count": 1112,
+        "bookmark_count": 3656,
+        "impression_count": 5027027
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 8,
+            "end": 19,
+            "probability": 0.914,
+            "type": "Person",
+            "normalized_text": "Jenna Ortega"
+          }
+        ],
+        "urls": [
+          {
+            "start": 33,
+            "end": 56,
+            "url": "https://t.co/mptNzjOyrh",
+            "expanded_url": "https://x.com/ladygaga/status/1929065810393186777/photo/1",
+            "display_url": "pic.x.com/mptNzjOyrh",
+            "media_key": "3_1929065797949009920"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 2,
+            "end": 7,
+            "tag": "DEAD"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Nothing could prepare me for the feeling I had during last night’s show—the absolute pride and joy I felt singing for the people of Brazil. The sight of the crowd during my opening songs took my breath away. Your heart shines so bright, your culture is so vibrant and special, I https://t.co/KCXvMxakZx",
+      "public_metrics": {
+        "retweet_count": 63918,
+        "reply_count": 6758,
+        "like_count": 349330,
+        "quote_count": 5230,
+        "bookmark_count": 9008,
+        "impression_count": 10231054
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 132,
+            "end": 137,
+            "probability": 0.96,
+            "type": "Place",
+            "normalized_text": "Brazil"
+          }
+        ],
+        "urls": [
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/KCXvMxakZx",
+            "expanded_url": "https://x.com/ladygaga/status/1919080186047533107/video/1",
+            "display_url": "pic.x.com/KCXvMxakZx",
+            "media_key": "3_1919080113045676032"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/KCXvMxakZx",
+            "expanded_url": "https://x.com/ladygaga/status/1919080186047533107/video/1",
+            "display_url": "pic.x.com/KCXvMxakZx",
+            "media_key": "3_1919080113054121984"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/KCXvMxakZx",
+            "expanded_url": "https://x.com/ladygaga/status/1919080186047533107/video/1",
+            "display_url": "pic.x.com/KCXvMxakZx",
+            "media_key": "3_1919080113045729281"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/KCXvMxakZx",
+            "expanded_url": "https://x.com/ladygaga/status/1919080186047533107/video/1",
+            "display_url": "pic.x.com/KCXvMxakZx",
+            "media_key": "13_1919080113234403328"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Australia, I am so excited to bring The MAYHEM Ball to you this December! 🇦🇺 https://t.co/DvRoI3ALXj",
+      "public_metrics": {
+        "retweet_count": 3168,
+        "reply_count": 1458,
+        "like_count": 28768,
+        "quote_count": 1175,
+        "bookmark_count": 441,
+        "impression_count": 2331629
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 8,
+            "probability": 0.9818,
+            "type": "Place",
+            "normalized_text": "Australia"
+          },
+          {
+            "start": 40,
+            "end": 50,
+            "probability": 0.7099,
+            "type": "Other",
+            "normalized_text": "MAYHEM Ball"
+          }
+        ],
+        "urls": [
+          {
+            "start": 77,
+            "end": 100,
+            "url": "https://t.co/DvRoI3ALXj",
+            "expanded_url": "https://x.com/ladygaga/status/1909697888424472762/photo/1",
+            "display_url": "pic.x.com/DvRoI3ALXj",
+            "media_key": "3_1909697885354311683"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I wasn’t planning to tour this year after my shows in Singapore but the incredible response to the new album inspired me to keep things going. It came together super quickly thanks to Arthur Fogel and the amazing team at Live Nation, who planned a global tour in just a few weeks. https://t.co/jqpPWLBOWi",
+      "public_metrics": {
+        "retweet_count": 14258,
+        "reply_count": 3623,
+        "like_count": 109306,
+        "quote_count": 7055,
+        "bookmark_count": 2766,
+        "impression_count": 10329507
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 54,
+            "end": 62,
+            "probability": 0.9664,
+            "type": "Place",
+            "normalized_text": "Singapore"
+          },
+          {
+            "start": 184,
+            "end": 195,
+            "probability": 0.8881,
+            "type": "Person",
+            "normalized_text": "Arthur Fogel"
+          },
+          {
+            "start": 221,
+            "end": 231,
+            "probability": 0.8251,
+            "type": "Other",
+            "normalized_text": "Live Nation"
+          }
+        ],
+        "urls": [
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/jqpPWLBOWi",
+            "expanded_url": "https://x.com/ladygaga/status/1904866076099567891/photo/1",
+            "display_url": "pic.x.com/jqpPWLBOWi",
+            "media_key": "3_1904866073201278976"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "MAYHEM Singapura! Singapore. National Stadium. May 18, 19, 21, 24. https://t.co/ErBha94hUT",
+      "public_metrics": {
+        "retweet_count": 6061,
+        "reply_count": 1397,
+        "like_count": 51979,
+        "quote_count": 3149,
+        "bookmark_count": 963,
+        "impression_count": 3063263
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 67,
+            "end": 90,
+            "url": "https://t.co/ErBha94hUT",
+            "expanded_url": "https://x.com/ladygaga/status/1898938540014137755/photo/1",
+            "display_url": "pic.x.com/ErBha94hUT",
+            "media_key": "3_1898938536310530048"
+          }
+        ]
+      },
+      "lang": "tl"
+    }
+  ]
+}

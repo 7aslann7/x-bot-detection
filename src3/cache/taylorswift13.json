@@ -1,0 +1,512 @@
+{
+  "saved_at": "2025-12-18T16:55:53.897016+00:00",
+  "user": {
+    "id": 17919972,
+    "username": "taylorswift13",
+    "created_at": "2008-12-06 10:10:54+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 78795471,
+      "following_count": 0,
+      "tweet_count": 881,
+      "listed_count": 105788,
+      "like_count": 1564,
+      "media_count": 538
+    }
+  },
+  "tweets": [
+    {
+      "text": "There truly was magic in the *eras*✨ I can’t wait for you guys to see the first two episodes of The End of an Era and relive The Eras Tour | The Final Show TOMORROW on @DisneyPlus starting 12am PT / 3am ET https://t.co/ngT3dZerCE",
+      "public_metrics": {
+        "retweet_count": 20725,
+        "reply_count": 2985,
+        "like_count": 122137,
+        "quote_count": 1641,
+        "bookmark_count": 2717,
+        "impression_count": 3677963
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 96,
+            "end": 112,
+            "probability": 0.9383,
+            "type": "Other",
+            "normalized_text": "The End of an Era"
+          },
+          {
+            "start": 125,
+            "end": 137,
+            "probability": 0.9388,
+            "type": "Other",
+            "normalized_text": "The Eras Tour"
+          },
+          {
+            "start": 141,
+            "end": 154,
+            "probability": 0.9221,
+            "type": "Other",
+            "normalized_text": "The Final Show"
+          }
+        ],
+        "urls": [
+          {
+            "start": 206,
+            "end": 229,
+            "url": "https://t.co/ngT3dZerCE",
+            "expanded_url": "https://x.com/taylorswift13/status/1999140460724433334/video/1",
+            "display_url": "pic.x.com/ngT3dZerCE",
+            "media_key": "13_1999140330860318721"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 168,
+            "end": 179,
+            "username": "DisneyPlus",
+            "id": "985916593065476096"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Just 11 days until the final show of The Eras Tour is all yours. The Final Show now featuring THE TORTURED POETS DEPARTMENT on @DisneyPlus beginning December 12 ✨🎂 https://t.co/6CDkxLVX6o",
+      "public_metrics": {
+        "retweet_count": 20422,
+        "reply_count": 2874,
+        "like_count": 113463,
+        "quote_count": 1953,
+        "bookmark_count": 2427,
+        "impression_count": 4004873
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 37,
+            "end": 49,
+            "probability": 0.9326,
+            "type": "Other",
+            "normalized_text": "The Eras Tour"
+          },
+          {
+            "start": 65,
+            "end": 78,
+            "probability": 0.735,
+            "type": "Other",
+            "normalized_text": "The Final Show"
+          },
+          {
+            "start": 94,
+            "end": 122,
+            "probability": 0.8968,
+            "type": "Other",
+            "normalized_text": "THE TORTURED POETS DEPARTMENT"
+          }
+        ],
+        "urls": [
+          {
+            "start": 164,
+            "end": 187,
+            "url": "https://t.co/6CDkxLVX6o",
+            "expanded_url": "https://x.com/taylorswift13/status/1995669169329582465/video/1",
+            "display_url": "pic.x.com/6CDkxLVX6o",
+            "media_key": "13_1995669042263146496"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 127,
+            "end": 138,
+            "username": "DisneyPlus",
+            "id": "985916593065476096"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Honestly can’t think of a better way to celebrate my (almost) birthday than to relive the Eras Tour with you! This time we’re going backstage. \"The End of an Era\", a 6-episode behind-the-scenes docuseries, streams on @DisneyPlus beginning Dec 12 🫶 https://t.co/VkJHLgjSFn",
+      "public_metrics": {
+        "retweet_count": 44465,
+        "reply_count": 4935,
+        "like_count": 221265,
+        "quote_count": 8031,
+        "bookmark_count": 9355,
+        "impression_count": 11657827
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 90,
+            "end": 98,
+            "probability": 0.8903,
+            "type": "Other",
+            "normalized_text": "Eras Tour"
+          },
+          {
+            "start": 144,
+            "end": 160,
+            "probability": 0.985,
+            "type": "Other",
+            "normalized_text": "The End of an Era"
+          }
+        ],
+        "urls": [
+          {
+            "start": 248,
+            "end": 271,
+            "url": "https://t.co/VkJHLgjSFn",
+            "expanded_url": "https://x.com/taylorswift13/status/1988959175435800745/video/1",
+            "display_url": "pic.x.com/VkJHLgjSFn",
+            "media_key": "13_1988959025300467712"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 217,
+            "end": 228,
+            "username": "DisneyPlus",
+            "id": "985916593065476096"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "It was the End of an Era and we knew it. We wanted to remember every moment leading up to the culmination of the most important and intense chapter of our lives, so we allowed filmmakers to capture this tour and all the stories woven throughout it as it wound down. And to film https://t.co/RGZ6zVQnjb",
+      "public_metrics": {
+        "retweet_count": 82299,
+        "reply_count": 43992,
+        "like_count": 364646,
+        "quote_count": 21673,
+        "bookmark_count": 15411,
+        "impression_count": 20696883
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 18,
+            "end": 23,
+            "probability": 0.5892,
+            "type": "Other",
+            "normalized_text": "an Era"
+          }
+        ],
+        "urls": [
+          {
+            "start": 278,
+            "end": 301,
+            "url": "https://t.co/RGZ6zVQnjb",
+            "expanded_url": "https://x.com/taylorswift13/status/1977711372298248439/video/1",
+            "display_url": "pic.x.com/RGZ6zVQnjb",
+            "media_key": "13_1977711252664193024"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Being in the studio and creating these songs was an unforgettable experience, but luckily I don’t ever have to forget it because I was recording while we were writing - and now it’s a way to look back on the process and give you guys a glimpse into how we wrote these songs, and https://t.co/VSYQTFX3Gl",
+      "public_metrics": {
+        "retweet_count": 34972,
+        "reply_count": 4678,
+        "like_count": 266175,
+        "quote_count": 5333,
+        "bookmark_count": 7634,
+        "impression_count": 21293804
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/VSYQTFX3Gl",
+            "expanded_url": "https://x.com/taylorswift13/status/1975261306409394576/photo/1",
+            "display_url": "pic.x.com/VSYQTFX3Gl",
+            "media_key": "3_1975261262872211457"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/VSYQTFX3Gl",
+            "expanded_url": "https://x.com/taylorswift13/status/1975261306409394576/photo/1",
+            "display_url": "pic.x.com/VSYQTFX3Gl",
+            "media_key": "3_1975261262868017152"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/VSYQTFX3Gl",
+            "expanded_url": "https://x.com/taylorswift13/status/1975261306409394576/photo/1",
+            "display_url": "pic.x.com/VSYQTFX3Gl",
+            "media_key": "3_1975261262826065920"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/VSYQTFX3Gl",
+            "expanded_url": "https://x.com/taylorswift13/status/1975261306409394576/photo/1",
+            "display_url": "pic.x.com/VSYQTFX3Gl",
+            "media_key": "3_1975261262880628737"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Writing, rehearsing, directing and shooting the music video for “The Fate of Ophelia” was the thrill of a lifetime because I got to be reunited with my Eras Tour family!! I wanted each one-take scene to feel like a live performance and remind us all of how it felt to be at those https://t.co/g7RAtXeK7U",
+      "public_metrics": {
+        "retweet_count": 50538,
+        "reply_count": 5438,
+        "like_count": 290058,
+        "quote_count": 4094,
+        "bookmark_count": 7075,
+        "impression_count": 8561617
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 65,
+            "end": 83,
+            "probability": 0.98,
+            "type": "Other",
+            "normalized_text": "The Fate of Ophelia"
+          },
+          {
+            "start": 152,
+            "end": 160,
+            "probability": 0.7156,
+            "type": "Other",
+            "normalized_text": "Eras Tour"
+          }
+        ],
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/g7RAtXeK7U",
+            "expanded_url": "https://x.com/taylorswift13/status/1974974882283725029/photo/1",
+            "display_url": "pic.x.com/g7RAtXeK7U",
+            "media_key": "3_1974974861794570240"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/g7RAtXeK7U",
+            "expanded_url": "https://x.com/taylorswift13/status/1974974882283725029/photo/1",
+            "display_url": "pic.x.com/g7RAtXeK7U",
+            "media_key": "3_1974974861802946560"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/g7RAtXeK7U",
+            "expanded_url": "https://x.com/taylorswift13/status/1974974882283725029/photo/1",
+            "display_url": "pic.x.com/g7RAtXeK7U",
+            "media_key": "3_1974974861786206208"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/g7RAtXeK7U",
+            "expanded_url": "https://x.com/taylorswift13/status/1974974882283725029/photo/1",
+            "display_url": "pic.x.com/g7RAtXeK7U",
+            "media_key": "3_1974974861786099712"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "File this under “save your best for the finale”… I think my favorite moments from the tour were the acoustic surprises. So I went back into the studio with Max and Shellback to record acoustic/unplugged versions of a few of the Showgirl songs with brand new vocals and https://t.co/HyzpYnvSmz",
+      "public_metrics": {
+        "retweet_count": 35989,
+        "reply_count": 5292,
+        "like_count": 257068,
+        "quote_count": 9608,
+        "bookmark_count": 9569,
+        "impression_count": 23021969
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 156,
+            "end": 158,
+            "probability": 0.71,
+            "type": "Person",
+            "normalized_text": "Max"
+          },
+          {
+            "start": 164,
+            "end": 172,
+            "probability": 0.3776,
+            "type": "Other",
+            "normalized_text": "Shellback"
+          },
+          {
+            "start": 228,
+            "end": 235,
+            "probability": 0.4959,
+            "type": "Other",
+            "normalized_text": "Showgirl"
+          }
+        ],
+        "urls": [
+          {
+            "start": 269,
+            "end": 292,
+            "url": "https://t.co/HyzpYnvSmz",
+            "expanded_url": "https://x.com/taylorswift13/status/1974611900039155916/photo/1",
+            "display_url": "pic.x.com/HyzpYnvSmz",
+            "media_key": "3_1974611876962029568"
+          },
+          {
+            "start": 269,
+            "end": 292,
+            "url": "https://t.co/HyzpYnvSmz",
+            "expanded_url": "https://x.com/taylorswift13/status/1974611900039155916/photo/1",
+            "display_url": "pic.x.com/HyzpYnvSmz",
+            "media_key": "3_1974611876957872128"
+          },
+          {
+            "start": 269,
+            "end": 292,
+            "url": "https://t.co/HyzpYnvSmz",
+            "expanded_url": "https://x.com/taylorswift13/status/1974611900039155916/photo/1",
+            "display_url": "pic.x.com/HyzpYnvSmz",
+            "media_key": "3_1974611876949495808"
+          },
+          {
+            "start": 269,
+            "end": 292,
+            "url": "https://t.co/HyzpYnvSmz",
+            "expanded_url": "https://x.com/taylorswift13/status/1974611900039155916/photo/1",
+            "display_url": "pic.x.com/HyzpYnvSmz",
+            "media_key": "3_1974611876982964224"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🧡🧡🧡🧡🧡 https://t.co/dKiLQbTOvb",
+      "public_metrics": {
+        "retweet_count": 32870,
+        "reply_count": 6799,
+        "like_count": 272699,
+        "quote_count": 1549,
+        "bookmark_count": 3037,
+        "impression_count": 12124123
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 6,
+            "end": 29,
+            "url": "https://t.co/dKiLQbTOvb",
+            "expanded_url": "https://twitter.com/RollingStone/status/1973961621723836752",
+            "display_url": "x.com/RollingStone/s…"
+          }
+        ]
+      },
+      "lang": "art"
+    },
+    {
+      "text": "Tonight all these lives converge here\nThe mosaics of laughter and cocktails of tears\nWhere fraternal souls sing identical things\nAnd it’s beautiful \nIt’s rapturous.\nIt is frightening.\n———\nI can’t tell you how proud I am to share this with you, an album that just feels so right. A https://t.co/jIEG65ptR6",
+      "public_metrics": {
+        "retweet_count": 119179,
+        "reply_count": 13481,
+        "like_count": 419888,
+        "quote_count": 9687,
+        "bookmark_count": 13763,
+        "impression_count": 17773016
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/jIEG65ptR6",
+            "expanded_url": "https://x.com/taylorswift13/status/1973962151648735471/photo/1",
+            "display_url": "pic.x.com/jIEG65ptR6",
+            "media_key": "3_1973962137312583680"
+          },
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/jIEG65ptR6",
+            "expanded_url": "https://x.com/taylorswift13/status/1973962151648735471/photo/1",
+            "display_url": "pic.x.com/jIEG65ptR6",
+            "media_key": "3_1973962137279090688"
+          },
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/jIEG65ptR6",
+            "expanded_url": "https://x.com/taylorswift13/status/1973962151648735471/photo/1",
+            "display_url": "pic.x.com/jIEG65ptR6",
+            "media_key": "3_1973962137270730752"
+          },
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/jIEG65ptR6",
+            "expanded_url": "https://x.com/taylorswift13/status/1973962151648735471/photo/1",
+            "display_url": "pic.x.com/jIEG65ptR6",
+            "media_key": "3_1973962137312559104"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "She’s got 4️⃣ days left to rehearse for her big moment… 😂\n\nBe the first to get your hands on The Life of a Showgirl: The Crowd is Your King Edition on Summertime Spritz Pink Shimmer Vinyl only at @Target starting 10/3. Select stores open at midnight. While supplies last ❤️‍🔥 https://t.co/M1naOoJnQR",
+      "public_metrics": {
+        "retweet_count": 32749,
+        "reply_count": 3614,
+        "like_count": 180872,
+        "quote_count": 4793,
+        "bookmark_count": 6422,
+        "impression_count": 7318297
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 93,
+            "end": 138,
+            "probability": 0.7449,
+            "type": "Other",
+            "normalized_text": "The Life of a Showgirl: The Crowd is Your King"
+          },
+          {
+            "start": 151,
+            "end": 160,
+            "probability": 0.6272,
+            "type": "Other",
+            "normalized_text": "Summertime"
+          }
+        ],
+        "urls": [
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/M1naOoJnQR",
+            "expanded_url": "https://x.com/taylorswift13/status/1972650804315070709/video/1",
+            "display_url": "pic.x.com/M1naOoJnQR",
+            "media_key": "13_1972650731455893504"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 196,
+            "end": 203,
+            "username": "Target",
+            "id": "89084561"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

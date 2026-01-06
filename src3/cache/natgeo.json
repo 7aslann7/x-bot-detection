@@ -1,0 +1,345 @@
+{
+  "saved_at": "2025-12-19T00:31:57.903203+00:00",
+  "user": {
+    "id": 17471979,
+    "username": "NatGeo",
+    "created_at": "2008-11-18 21:28:10+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 27554225,
+      "following_count": 182,
+      "tweet_count": 72835,
+      "listed_count": 59805,
+      "like_count": 7347,
+      "media_count": 8345
+    }
+  },
+  "tweets": [
+    {
+      "text": "William Shakespeare’s only son, Hamnet, died at the age of 11, leaving sparse records of his life. But scholars have used those fragments to gain a better understanding of who he was and explore how his death may have influenced his father’s work. 🔗  https://t.co/hLUHHq4Kgv",
+      "public_metrics": {
+        "retweet_count": 16,
+        "reply_count": 4,
+        "like_count": 103,
+        "quote_count": 1,
+        "bookmark_count": 9,
+        "impression_count": 40413
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 251,
+            "end": 274,
+            "url": "https://t.co/hLUHHq4Kgv",
+            "expanded_url": "https://on.natgeo.com/48HTIyK",
+            "display_url": "on.natgeo.com/48HTIyK",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001744288099569664/Y_SHFg_b?format=jpg&name=orig",
+                "width": 1200,
+                "height": 675
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001744288099569664/Y_SHFg_b?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "The brief life—and untimely death—of Hamnet Shakespeare",
+            "description": "Though little is known about the life of William Shakespeare's only son, historians say his premature death may have shaped the bard's most famous works.",
+            "unwound_url": "https://www.nationalgeographic.com/history/article/hamnet-william-shakespeare-son-death?cmpid=org=ngp::mc=social::src=twitter::cmp=editorial::add=tw20251218history-and-culture-hamnetwilliamshakespearefreemiumlink&linkId=890319261"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 18,
+            "probability": 0.9684,
+            "type": "Person",
+            "normalized_text": "William Shakespeare"
+          },
+          {
+            "start": 32,
+            "end": 37,
+            "probability": 0.7315,
+            "type": "Person",
+            "normalized_text": "Hamnet"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "In this image from our Pictures of the Year 2025, Nat Geo Explorer and photographer Natalia Favre captured the moment educational horseback tour leader Diego Paredes expertly stood on his horse's saddle to survey the landscape in a display of mutual trust: https://t.co/wRDtfd8Bov https://t.co/r8SZOCxRv3",
+      "public_metrics": {
+        "retweet_count": 49,
+        "reply_count": 19,
+        "like_count": 269,
+        "quote_count": 2,
+        "bookmark_count": 9,
+        "impression_count": 34381
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 257,
+            "end": 280,
+            "url": "https://t.co/wRDtfd8Bov",
+            "expanded_url": "https://on.natgeo.com/49fgLRx",
+            "display_url": "on.natgeo.com/49fgLRx",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001653723949326336/INAuoMTz?format=jpg&name=orig",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001653723949326336/INAuoMTz?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "2025: The Pictures of the Year",
+            "description": "From the thousands of images made by our photographers all around the world this year, we present the ones that moved and inspired us most.",
+            "unwound_url": "https://www.nationalgeographic.com/photography/graphics/pictures-of-the-year-2025?cmpid=org=ngp::mc=social::src=twitter::cmp=editorial::add=tw20251218photography-poy2025freemium&linkId=889502650"
+          },
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/r8SZOCxRv3",
+            "expanded_url": "https://x.com/NatGeo/status/2001653680529924370/photo/1",
+            "display_url": "pic.x.com/r8SZOCxRv3",
+            "media_key": "3_2001368996583460864"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 50,
+            "end": 65,
+            "probability": 0.6648,
+            "type": "Other",
+            "normalized_text": "Nat Geo Explorer"
+          },
+          {
+            "start": 84,
+            "end": 96,
+            "probability": 0.7346,
+            "type": "Person",
+            "normalized_text": "Natalia Favre"
+          },
+          {
+            "start": 152,
+            "end": 164,
+            "probability": 0.8235,
+            "type": "Person",
+            "normalized_text": "Diego Paredes"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Amazing. Mysterious. Enigmatic—nature is all of these things. Join Nat Geo Explorer-at-Large @JimCameron as he discusses how Earth's awe-inducing beauty helped to inspire the world of Pandora.\n\nExperience Avatar: Fire and Ash, in theaters Friday. Get tickets now. And search https://t.co/msgoIqrbSh",
+      "public_metrics": {
+        "retweet_count": 115,
+        "reply_count": 24,
+        "like_count": 497,
+        "quote_count": 8,
+        "bookmark_count": 39,
+        "impression_count": 56748
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 275,
+            "end": 298,
+            "url": "https://t.co/msgoIqrbSh",
+            "expanded_url": "https://x.com/NatGeo/status/2001430139205296289/video/1",
+            "display_url": "pic.x.com/msgoIqrbSh",
+            "media_key": "13_2001429907616718848"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 93,
+            "end": 104,
+            "username": "JimCameron",
+            "id": "243284052"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 67,
+            "end": 82,
+            "probability": 0.6368,
+            "type": "Other",
+            "normalized_text": "Nat Geo Explorer"
+          },
+          {
+            "start": 125,
+            "end": 129,
+            "probability": 0.4978,
+            "type": "Other",
+            "normalized_text": "Earth"
+          },
+          {
+            "start": 184,
+            "end": 190,
+            "probability": 0.6674,
+            "type": "Other",
+            "normalized_text": "Pandora"
+          },
+          {
+            "start": 205,
+            "end": 224,
+            "probability": 0.7131,
+            "type": "Other",
+            "normalized_text": "Avatar: Fire and Ash"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "For our Pictures of the Year 2025, Nat Geo photographer Manu San Felix photographed Tinakula, Solomon Islands. The island's waters are part of an area containing 76 percent of all coral species, which the Solomon Islands have pledged to preserve. https://t.co/u01V7i1MbY https://t.co/kVTbVWPhX7",
+      "public_metrics": {
+        "retweet_count": 224,
+        "reply_count": 43,
+        "like_count": 985,
+        "quote_count": 12,
+        "bookmark_count": 37,
+        "impression_count": 71434
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 247,
+            "end": 270,
+            "url": "https://t.co/u01V7i1MbY",
+            "expanded_url": "https://on.natgeo.com/3MBBZjU",
+            "display_url": "on.natgeo.com/3MBBZjU",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001064802425171971/aH5nr1KI?format=jpg&name=orig",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001064802425171971/aH5nr1KI?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "2025: The Pictures of the Year",
+            "description": "From the thousands of images made by our photographers all around the world this year, we present the ones that moved and inspired us most.",
+            "unwound_url": "https://www.nationalgeographic.com/photography/graphics/pictures-of-the-year-2025?cmpid=org=ngp::mc=social::src=twitter::cmp=editorial::add=tw20251216photography-poy25-maininteractive-manusanfelixfreemium&linkId=889046396"
+          },
+          {
+            "start": 271,
+            "end": 294,
+            "url": "https://t.co/kVTbVWPhX7",
+            "expanded_url": "https://x.com/NatGeo/status/2001064800235741396/photo/1",
+            "display_url": "pic.x.com/kVTbVWPhX7",
+            "media_key": "3_2000731286122483724"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 35,
+            "end": 41,
+            "probability": 0.4434,
+            "type": "Organization",
+            "normalized_text": "Nat Geo"
+          },
+          {
+            "start": 56,
+            "end": 69,
+            "probability": 0.6236,
+            "type": "Person",
+            "normalized_text": "Manu San Felix"
+          },
+          {
+            "start": 84,
+            "end": 91,
+            "probability": 0.6758,
+            "type": "Place",
+            "normalized_text": "Tinakula"
+          },
+          {
+            "start": 94,
+            "end": 108,
+            "probability": 0.9665,
+            "type": "Place",
+            "normalized_text": "Solomon Islands"
+          },
+          {
+            "start": 205,
+            "end": 219,
+            "probability": 0.9718,
+            "type": "Place",
+            "normalized_text": "Solomon Islands"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "For decades, paleontologists questioned whether a dinosaur skull found in Montana belonged to a teen T. rex or an adult specimen of a different species. Now, evidence suggests this dinosaur, Nanotyrannus, was a short king in its own right. 🔗  https://t.co/JeZTq5ZjbM",
+      "public_metrics": {
+        "retweet_count": 49,
+        "reply_count": 19,
+        "like_count": 265,
+        "quote_count": 4,
+        "bookmark_count": 13,
+        "impression_count": 93900
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 243,
+            "end": 266,
+            "url": "https://t.co/JeZTq5ZjbM",
+            "expanded_url": "https://on.natgeo.com/48vo9Ij",
+            "display_url": "on.natgeo.com/48vo9Ij",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000928922259558401/82wBJPNT?format=jpg&name=orig",
+                "width": 1200,
+                "height": 675
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000928922259558401/82wBJPNT?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Nanotyrannus likely was a tiny adult dino and not a teen T. rex",
+            "description": "Short king confirmed? Together with a blockbuster October study, a new throat bone analysis delivers a “one-two punch” to the 40-year debate over whether Nanotyrannus lancensis was a distinct species.",
+            "unwound_url": "https://www.nationalgeographic.com/science/article/nanotyranus-t-rex-throat-bone-cleveland?cmpid=org=ngp::mc=social::src=twitter::cmp=editorial::add=tw20251216science-nanotyranustrexthroatbonefreemiumlink&linkId=886847922"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 74,
+            "end": 80,
+            "probability": 0.8589,
+            "type": "Place",
+            "normalized_text": "Montana"
+          },
+          {
+            "start": 191,
+            "end": 202,
+            "probability": 0.4073,
+            "type": "Other",
+            "normalized_text": "Nanotyrannus"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

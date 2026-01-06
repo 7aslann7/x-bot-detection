@@ -1,0 +1,204 @@
+{
+  "saved_at": "2025-12-19T00:15:55.724430+00:00",
+  "user": {
+    "id": 13298072,
+    "username": "Tesla",
+    "created_at": "2008-02-10 01:12:32+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 24553018,
+      "following_count": 79,
+      "tweet_count": 10022,
+      "listed_count": 27847,
+      "like_count": 7413,
+      "media_count": 1934
+    }
+  },
+  "tweets": [
+    {
+      "text": "https://t.co/kx2DIZaKD6",
+      "public_metrics": {
+        "retweet_count": 32,
+        "reply_count": 8,
+        "like_count": 300,
+        "quote_count": 1,
+        "bookmark_count": 3,
+        "impression_count": 46674
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/kx2DIZaKD6",
+            "expanded_url": "https://www.tesla.com/support/tesla-app/charging-passport",
+            "display_url": "tesla.com/support/tesla-…",
+            "status": 200,
+            "title": "Charging Passport | Tesla Support",
+            "description": "Tesla Charging Passport is a year-end review showing you how you used the Supercharging network to travel the world in 2025.",
+            "unwound_url": "https://www.tesla.com/support/tesla-app/charging-passport"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "Like bumper stickers, but for Superchargers\n\nTesla app &gt; Charging &gt; Charging Passport https://t.co/hcU5pzpGmO",
+      "public_metrics": {
+        "retweet_count": 126,
+        "reply_count": 122,
+        "like_count": 1373,
+        "quote_count": 15,
+        "bookmark_count": 44,
+        "impression_count": 105449
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 30,
+            "end": 42,
+            "probability": 0.447,
+            "type": "Other",
+            "normalized_text": "Superchargers"
+          },
+          {
+            "start": 45,
+            "end": 49,
+            "probability": 0.8581,
+            "type": "Organization",
+            "normalized_text": "Tesla"
+          },
+          {
+            "start": 60,
+            "end": 67,
+            "probability": 0.5069,
+            "type": "Other",
+            "normalized_text": "Charging"
+          },
+          {
+            "start": 74,
+            "end": 90,
+            "probability": 0.6846,
+            "type": "Other",
+            "normalized_text": "Charging Passport"
+          }
+        ],
+        "urls": [
+          {
+            "start": 92,
+            "end": 115,
+            "url": "https://t.co/hcU5pzpGmO",
+            "expanded_url": "https://x.com/Tesla/status/2001764966677016935/video/1",
+            "display_url": "pic.x.com/hcU5pzpGmO",
+            "media_key": "13_2001764301787557888"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Let your Tesla use its brain https://t.co/NpU32br4Ee",
+      "public_metrics": {
+        "retweet_count": 684,
+        "reply_count": 272,
+        "like_count": 5184,
+        "quote_count": 43,
+        "bookmark_count": 147,
+        "impression_count": 246630
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 9,
+            "end": 13,
+            "probability": 0.9682,
+            "type": "Organization",
+            "normalized_text": "Tesla"
+          }
+        ],
+        "urls": [
+          {
+            "start": 29,
+            "end": 52,
+            "url": "https://t.co/NpU32br4Ee",
+            "expanded_url": "https://x.com/Tesla/status/2001464918961484021/video/1",
+            "display_url": "pic.x.com/NpU32br4Ee",
+            "media_key": "13_2001464772437643264"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Fatigue is one of the most underestimated safety risks\n\nFSD Supervised makes driving safer when you’re tired https://t.co/CMdhjRv4Rh",
+      "public_metrics": {
+        "retweet_count": 450,
+        "reply_count": 224,
+        "like_count": 5231,
+        "quote_count": 32,
+        "bookmark_count": 86,
+        "impression_count": 345220
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.7722,
+            "type": "Other",
+            "normalized_text": "Fatigue"
+          },
+          {
+            "start": 56,
+            "end": 69,
+            "probability": 0.7097,
+            "type": "Other",
+            "normalized_text": "FSD Supervised"
+          }
+        ],
+        "urls": [
+          {
+            "start": 109,
+            "end": 132,
+            "url": "https://t.co/CMdhjRv4Rh",
+            "expanded_url": "https://twitter.com/chazman/status/2001020341976547497",
+            "display_url": "x.com/chazman/status…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Most efficient Model Y you can buy https://t.co/nn7zVrSgsJ",
+      "public_metrics": {
+        "retweet_count": 511,
+        "reply_count": 154,
+        "like_count": 3787,
+        "quote_count": 17,
+        "bookmark_count": 62,
+        "impression_count": 332381
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 15,
+            "end": 19,
+            "probability": 0.7462,
+            "type": "Organization",
+            "normalized_text": "Model"
+          }
+        ],
+        "urls": [
+          {
+            "start": 35,
+            "end": 58,
+            "url": "https://t.co/nn7zVrSgsJ",
+            "expanded_url": "https://twitter.com/SawyerMerritt/status/2000578858374816220",
+            "display_url": "x.com/SawyerMerritt/…"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

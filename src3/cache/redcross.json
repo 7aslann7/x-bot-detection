@@ -1,0 +1,299 @@
+{
+  "saved_at": "2025-12-19T01:04:02.800701+00:00",
+  "user": {
+    "id": 6519522,
+    "username": "RedCross",
+    "created_at": "2007-06-02 09:36:38+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 4411361,
+      "following_count": 165,
+      "tweet_count": 15918,
+      "listed_count": 15239,
+      "like_count": 7060,
+      "media_count": 5103
+    }
+  },
+  "tweets": [
+    {
+      "text": "“Imagine sleeping in the middle of the night and the flood came.”\n\nThis was Ubah Dahraan's reality when she received an emergency evacuation order in the middle of the night. Her priority was getting her son Abdirauf — who is immobile and uses a wheelchair — to safety.\n\n“It’s https://t.co/XM3nVCNIOH",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1195
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/XM3nVCNIOH",
+            "expanded_url": "https://x.com/RedCross/status/2001752413938573720/photo/1",
+            "display_url": "pic.x.com/XM3nVCNIOH",
+            "media_key": "3_2001752349841178624"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/XM3nVCNIOH",
+            "expanded_url": "https://x.com/RedCross/status/2001752413938573720/photo/1",
+            "display_url": "pic.x.com/XM3nVCNIOH",
+            "media_key": "3_2001752370489757696"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/XM3nVCNIOH",
+            "expanded_url": "https://x.com/RedCross/status/2001752413938573720/photo/1",
+            "display_url": "pic.x.com/XM3nVCNIOH",
+            "media_key": "3_2001752391423528960"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 76,
+            "end": 87,
+            "probability": 0.9382,
+            "type": "Person",
+            "normalized_text": "Ubah Dahraan"
+          },
+          {
+            "start": 208,
+            "end": 215,
+            "probability": 0.4014,
+            "type": "Person",
+            "normalized_text": "Abdirauf"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Sue had donated more than 16 gallons of blood when someone asked her a simple question: would she be interested in donating platelets? Nearly eight years later, she’s still saying yes.\n\n“I just know a lot of time the platelets go to cancer patients,\" Sue said. \"My mother and https://t.co/xbkUtCpNJI",
+      "public_metrics": {
+        "retweet_count": 8,
+        "reply_count": 1,
+        "like_count": 20,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1799
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 276,
+            "end": 299,
+            "url": "https://t.co/xbkUtCpNJI",
+            "expanded_url": "https://x.com/RedCross/status/2001412192084586930/photo/1",
+            "display_url": "pic.x.com/xbkUtCpNJI",
+            "media_key": "3_2001412170840498178"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 2,
+            "probability": 0.7934,
+            "type": "Other",
+            "normalized_text": "Sue"
+          },
+          {
+            "start": 251,
+            "end": 253,
+            "probability": 0.811,
+            "type": "Other",
+            "normalized_text": "Sue"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "What started as a volunteer event to support our military turned into a heartwarming holiday homecoming. \n\nU.S. Army Pfc. Patrick Konczal hadn’t seen his family in 18 months. Stationed in Korea, last year was the first Christmas he and his family spent apart.\n\n“When you’re far https://t.co/vA3f2s8lF7",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 0,
+        "like_count": 8,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 1913
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 278,
+            "end": 301,
+            "url": "https://t.co/vA3f2s8lF7",
+            "expanded_url": "https://x.com/RedCross/status/2001390030837715183/photo/1",
+            "display_url": "pic.x.com/vA3f2s8lF7",
+            "media_key": "3_2001389945664028672"
+          },
+          {
+            "start": 278,
+            "end": 301,
+            "url": "https://t.co/vA3f2s8lF7",
+            "expanded_url": "https://x.com/RedCross/status/2001390030837715183/photo/1",
+            "display_url": "pic.x.com/vA3f2s8lF7",
+            "media_key": "3_2001389966539071488"
+          },
+          {
+            "start": 278,
+            "end": 301,
+            "url": "https://t.co/vA3f2s8lF7",
+            "expanded_url": "https://x.com/RedCross/status/2001390030837715183/photo/1",
+            "display_url": "pic.x.com/vA3f2s8lF7",
+            "media_key": "3_2001389987548241920"
+          },
+          {
+            "start": 278,
+            "end": 301,
+            "url": "https://t.co/vA3f2s8lF7",
+            "expanded_url": "https://x.com/RedCross/status/2001390030837715183/photo/1",
+            "display_url": "pic.x.com/vA3f2s8lF7",
+            "media_key": "3_2001390008603684864"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 107,
+            "end": 115,
+            "probability": 0.6204,
+            "type": "Place",
+            "normalized_text": "U.S. Army"
+          },
+          {
+            "start": 122,
+            "end": 136,
+            "probability": 0.6392,
+            "type": "Person",
+            "normalized_text": "Patrick Konczal"
+          },
+          {
+            "start": 188,
+            "end": 192,
+            "probability": 0.965,
+            "type": "Place",
+            "normalized_text": "Korea"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The threat isn’t over for Western Washington. As communities recover from last week’s catastrophic flooding, new atmospheric rivers are on the way, bringing more rain, landslides and strong winds.\n\nThousands of residents spent the weekend assessing flood damage instead of https://t.co/m2mVHzsrk2",
+      "public_metrics": {
+        "retweet_count": 16,
+        "reply_count": 27,
+        "like_count": 27,
+        "quote_count": 3,
+        "bookmark_count": 0,
+        "impression_count": 4328
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/m2mVHzsrk2",
+            "expanded_url": "https://x.com/RedCross/status/2000687453745660067/photo/1",
+            "display_url": "pic.x.com/m2mVHzsrk2",
+            "media_key": "3_2000687369029062664"
+          },
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/m2mVHzsrk2",
+            "expanded_url": "https://x.com/RedCross/status/2000687453745660067/photo/1",
+            "display_url": "pic.x.com/m2mVHzsrk2",
+            "media_key": "3_2000687389790908420"
+          },
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/m2mVHzsrk2",
+            "expanded_url": "https://x.com/RedCross/status/2000687453745660067/photo/1",
+            "display_url": "pic.x.com/m2mVHzsrk2",
+            "media_key": "3_2000687410980540419"
+          },
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/m2mVHzsrk2",
+            "expanded_url": "https://x.com/RedCross/status/2000687453745660067/photo/1",
+            "display_url": "pic.x.com/m2mVHzsrk2",
+            "media_key": "3_2000687431767539713"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 26,
+            "end": 43,
+            "probability": 0.9193,
+            "type": "Place",
+            "normalized_text": "Western Washington"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Blood donors — especially those with types O, A- and B- — are urgently needed to keep up with hospital demand. Help ensure that the U.S. blood supply is ready for emergencies and everyday patient needs by scheduling an appointment to donate blood: https://t.co/AXE5Hd0UQT https://t.co/coYhOi8xRT",
+      "public_metrics": {
+        "retweet_count": 15,
+        "reply_count": 13,
+        "like_count": 21,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 2157
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 248,
+            "end": 271,
+            "url": "https://t.co/AXE5Hd0UQT",
+            "expanded_url": "https://rdcrss.org/3MBrjli",
+            "display_url": "rdcrss.org/3MBrjli",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000657304782299138/glmME0bm?format=jpg&name=orig",
+                "width": 1200,
+                "height": 630
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000657304782299138/glmME0bm?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Schedule a Blood, Platelet or Plasma Donation | American Red Cross",
+            "description": "Find the nearest Red Cross blood, platelet or plasma donation center. Make a difference in someone's life, give the gift of life.",
+            "unwound_url": "https://www.redcrossblood.org/give.html/find-drive?cid=biomed&med=social&source=arctwitter&campdesc=dec1525"
+          },
+          {
+            "start": 272,
+            "end": 295,
+            "url": "https://t.co/coYhOi8xRT",
+            "expanded_url": "https://x.com/RedCross/status/2000657261522190504/photo/1",
+            "display_url": "pic.x.com/coYhOi8xRT",
+            "media_key": "3_2000657240609484806"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 132,
+            "end": 135,
+            "probability": 0.6627,
+            "type": "Place",
+            "normalized_text": "U.S."
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

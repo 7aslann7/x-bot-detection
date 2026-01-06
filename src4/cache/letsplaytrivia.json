@@ -1,0 +1,250 @@
+{
+  "saved_at": "2025-12-21T08:31:03.273629+00:00",
+  "user": {
+    "id": 1088222072944377861,
+    "username": "LetsPlayTrivia",
+    "created_at": "2019-01-23 23:48:55+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 82,
+      "following_count": 63,
+      "tweet_count": 7670,
+      "listed_count": 5,
+      "like_count": 25,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "❌ China\n❌ North Korea\n❌ Japan\n✅ South Korea\n\nShare the fact with your followers!",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 2,
+            "end": 6,
+            "probability": 0.9438,
+            "type": "Place",
+            "normalized_text": "China"
+          },
+          {
+            "start": 10,
+            "end": 20,
+            "probability": 0.8722,
+            "type": "Place",
+            "normalized_text": "North Korea"
+          },
+          {
+            "start": 24,
+            "end": 28,
+            "probability": 0.9241,
+            "type": "Place",
+            "normalized_text": "Japan"
+          },
+          {
+            "start": 32,
+            "end": 42,
+            "probability": 0.8807,
+            "type": "Place",
+            "normalized_text": "South Korea"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🎧 The song \"Feel Good Inc.\" by British band Gorillaz features which hip hop group?\n#question #poll #trivia #game #entertainment",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 83,
+            "end": 92,
+            "tag": "question"
+          },
+          {
+            "start": 93,
+            "end": 98,
+            "tag": "poll"
+          },
+          {
+            "start": 99,
+            "end": 106,
+            "tag": "trivia"
+          },
+          {
+            "start": 107,
+            "end": 112,
+            "tag": "game"
+          },
+          {
+            "start": 113,
+            "end": 127,
+            "tag": "entertainment"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 12,
+            "end": 25,
+            "probability": 0.9512,
+            "type": "Other",
+            "normalized_text": "Feel Good Inc."
+          },
+          {
+            "start": 44,
+            "end": 51,
+            "probability": 0.5108,
+            "type": "Organization",
+            "normalized_text": "Gorillaz"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🎧 From which country did the song \"Gangnam Style\" originate from?\n#question #poll #trivia #game #entertainment",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 66,
+            "end": 75,
+            "tag": "question"
+          },
+          {
+            "start": 76,
+            "end": 81,
+            "tag": "poll"
+          },
+          {
+            "start": 82,
+            "end": 89,
+            "tag": "trivia"
+          },
+          {
+            "start": 90,
+            "end": 95,
+            "tag": "game"
+          },
+          {
+            "start": 96,
+            "end": 110,
+            "tag": "entertainment"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 35,
+            "end": 47,
+            "probability": 0.9399,
+            "type": "Other",
+            "normalized_text": "Gangnam Style"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "❌ Blazer\n❌ Another One\n❌ Princess\n✅ Worst One\n\nDid you know that?",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 19,
+            "end": 21,
+            "probability": 0.5218,
+            "type": "Other",
+            "normalized_text": "One"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "👘 Ikki Kurogane is known by what nickname at the beginning of \"Chivalry of a Failed Knight\"?\n#question #poll #trivia #game #entertainment",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 93,
+            "end": 102,
+            "tag": "question"
+          },
+          {
+            "start": 103,
+            "end": 108,
+            "tag": "poll"
+          },
+          {
+            "start": 109,
+            "end": 116,
+            "tag": "trivia"
+          },
+          {
+            "start": 117,
+            "end": 122,
+            "tag": "game"
+          },
+          {
+            "start": 123,
+            "end": 137,
+            "tag": "entertainment"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 2,
+            "end": 14,
+            "probability": 0.8489,
+            "type": "Person",
+            "normalized_text": "Ikki Kurogane"
+          },
+          {
+            "start": 63,
+            "end": 89,
+            "probability": 0.9545,
+            "type": "Other",
+            "normalized_text": "Chivalry of a Failed Knight"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

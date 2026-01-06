@@ -1,0 +1,221 @@
+{
+  "saved_at": "2025-12-19T03:44:13.046897+00:00",
+  "user": {
+    "id": 96951800,
+    "username": "FCBarcelona",
+    "created_at": "2009-12-15 09:53:50+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 45917442,
+      "following_count": 117,
+      "tweet_count": 156298,
+      "listed_count": 34136,
+      "like_count": 5352,
+      "media_count": 103155
+    }
+  },
+  "tweets": [
+    {
+      "text": "Different POVs of Jules’ goal 👀 https://t.co/sO1rsg5qeJ",
+      "public_metrics": {
+        "retweet_count": 171,
+        "reply_count": 78,
+        "like_count": 3267,
+        "quote_count": 2,
+        "bookmark_count": 34,
+        "impression_count": 62777
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 32,
+            "end": 55,
+            "url": "https://t.co/sO1rsg5qeJ",
+            "expanded_url": "https://x.com/FCBarcelona/status/2001759583837012239/video/1",
+            "display_url": "pic.x.com/sO1rsg5qeJ",
+            "media_key": "13_2001759535078236161"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 18,
+            "end": 22,
+            "probability": 0.5656,
+            "type": "Person",
+            "normalized_text": "Jules"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "One of us.💙❤️\n#LaLigaHighlights https://t.co/uSbHPP4fZm",
+      "public_metrics": {
+        "retweet_count": 279,
+        "reply_count": 90,
+        "like_count": 3746,
+        "quote_count": 17,
+        "bookmark_count": 56,
+        "impression_count": 68274
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 32,
+            "end": 55,
+            "url": "https://t.co/uSbHPP4fZm",
+            "expanded_url": "https://x.com/FCBarcelona/status/2001714277846016336/video/1",
+            "display_url": "pic.x.com/uSbHPP4fZm",
+            "media_key": "13_2001714237270364160"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 15,
+            "end": 30,
+            "probability": 0.6276,
+            "type": "Organization",
+            "normalized_text": "LaLigaHighlights"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 14,
+            "end": 31,
+            "tag": "LaLigaHighlights"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "OTD in 2021: Gavi’s first goal for the first team 🥹🫶 https://t.co/gMs4Ejwjfh",
+      "public_metrics": {
+        "retweet_count": 661,
+        "reply_count": 128,
+        "like_count": 11120,
+        "quote_count": 41,
+        "bookmark_count": 107,
+        "impression_count": 122702
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/gMs4Ejwjfh",
+            "expanded_url": "https://x.com/FCBarcelona/status/2001698980422369397/photo/1",
+            "display_url": "pic.x.com/gMs4Ejwjfh",
+            "media_key": "3_2001614632985718784"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 13,
+            "end": 16,
+            "probability": 0.469,
+            "type": "Person",
+            "normalized_text": "Gavi"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Eric Garcia, 𝟐𝟒 𝐨𝐮𝐭 𝐨𝐟 𝟐𝟒\n\nhttps://t.co/VgPMYa2Elf",
+      "public_metrics": {
+        "retweet_count": 112,
+        "reply_count": 49,
+        "like_count": 1926,
+        "quote_count": 2,
+        "bookmark_count": 9,
+        "impression_count": 65019
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 27,
+            "end": 50,
+            "url": "https://t.co/VgPMYa2Elf",
+            "expanded_url": "https://www.fcbarcelona.com/en/football/first-team/news/4421131/eric-garcia-24-out-of-24",
+            "display_url": "fcbarcelona.com/en/football/fi…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001668851184865282/9jZ-Rcxs?format=jpg&name=orig",
+                "width": 4032,
+                "height": 2688
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001668851184865282/9jZ-Rcxs?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Eric Garcia, 24 out of 24",
+            "description": "The Catalan is the only player who has appeared in every single FC Barcelona game this season",
+            "unwound_url": "https://www.fcbarcelona.com/en/football/first-team/news/4421131/eric-garcia-24-out-of-24"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 10,
+            "probability": 0.9612,
+            "type": "Person",
+            "normalized_text": "Eric Garcia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "FC Barcelona reacts to Nike's latest innovation 🤯\n @Nike unboxing 📦🔥 https://t.co/HvW9Hfs3WG",
+      "public_metrics": {
+        "retweet_count": 247,
+        "reply_count": 97,
+        "like_count": 4152,
+        "quote_count": 38,
+        "bookmark_count": 178,
+        "impression_count": 136950
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 51,
+            "end": 56,
+            "username": "Nike",
+            "id": "415859364"
+          }
+        ],
+        "urls": [
+          {
+            "start": 69,
+            "end": 92,
+            "url": "https://t.co/HvW9Hfs3WG",
+            "expanded_url": "https://x.com/FCBarcelona/status/2001638942416810364/video/1",
+            "display_url": "pic.x.com/HvW9Hfs3WG",
+            "media_key": "13_2001638751257149440"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 11,
+            "probability": 0.979,
+            "type": "Organization",
+            "normalized_text": "FC Barcelona"
+          },
+          {
+            "start": 23,
+            "end": 26,
+            "probability": 0.9855,
+            "type": "Organization",
+            "normalized_text": "Nike"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

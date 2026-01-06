@@ -1,0 +1,186 @@
+{
+  "saved_at": "2025-12-18T17:11:53.330374+00:00",
+  "user": {
+    "id": 10893142,
+    "username": "leomessi",
+    "created_at": "2007-12-06 03:49:48+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 6937,
+      "following_count": 235,
+      "tweet_count": 8191,
+      "listed_count": 31,
+      "like_count": 234,
+      "media_count": 74
+    }
+  },
+  "tweets": [
+    {
+      "text": "おいせまいり",
+      "public_metrics": {
+        "retweet_count": 70,
+        "reply_count": 444,
+        "like_count": 907,
+        "quote_count": 245,
+        "bookmark_count": 1170,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "ドーピングの事件、永久追放とか、自白してくれたからそれには感謝してるとか、そんなアホなことばかり報道されてるけどそれでええのか？\n軽くても傷害罪やと思うけどな。\n混入したのが青酸カリとかだったらどないすんねん。\n平和な奴ばっかりやなw",
+      "public_metrics": {
+        "retweet_count": 5,
+        "reply_count": 30,
+        "like_count": 67,
+        "quote_count": 12,
+        "bookmark_count": 32,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "無事帰国。明けましておめでとうございました。\nにぽん寒い！",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 6,
+        "like_count": 28,
+        "quote_count": 3,
+        "bookmark_count": 10,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "UMA特番が草",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 3,
+        "like_count": 11,
+        "quote_count": 3,
+        "bookmark_count": 2,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "京都ヨドバシ、Switch緊急入荷やってー\n最近はもう普通に買えるんかな？\n#ニンテンドースイッチ 入荷情報",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 4,
+        "quote_count": 1,
+        "bookmark_count": 2,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 38,
+            "end": 49,
+            "tag": "ニンテンドースイッチ"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.5407,
+            "type": "Organization",
+            "normalized_text": "京都ヨドバシ"
+          }
+        ]
+      },
+      "lang": "ja"
+    },
+    {
+      "text": "タバコなどのポイ捨てをする人を見たら、満面の笑顔で感じよく「落し物ですよ♪」って伝えたらいいんちゃうかな。もしくは強烈なバックアタック。",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 5,
+        "quote_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "今年は紅葉がめっちゃ綺麗&amp;長いなー\nまたもややってきた寒波できゃっちゃこぅるど。",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 6,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "しーすー行こう",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 3,
+        "like_count": 4,
+        "quote_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "ja"
+    },
+    {
+      "text": "鶏谷さんにきました。こんばんはー",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 5,
+        "quote_count": 1,
+        "bookmark_count": 2,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.3624,
+            "type": "Person",
+            "normalized_text": "鶏谷さん"
+          }
+        ]
+      },
+      "lang": "ja"
+    },
+    {
+      "text": "五行さんの焦がし油が天を焦がす。",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.6114,
+            "type": "Person",
+            "normalized_text": "五行さん"
+          }
+        ]
+      },
+      "lang": "ja"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "saved_at": "2025-12-18T17:43:50.517917+00:00",
+  "user": {
+    "id": 1879644163769335808,
+    "username": "WhiteHouse",
+    "created_at": "2025-01-15 21:37:54+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 3081301,
+      "following_count": 6,
+      "tweet_count": 10928,
+      "listed_count": 6347,
+      "like_count": 245,
+      "media_count": 3479
+    }
+  },
+  "tweets": [
+    {
+      "text": "READ🔽\nhttps://t.co/tbots0ugpk",
+      "public_metrics": {
+        "retweet_count": 76,
+        "reply_count": 27,
+        "like_count": 387,
+        "quote_count": 1,
+        "bookmark_count": 7,
+        "impression_count": 18507
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 6,
+            "end": 29,
+            "url": "https://t.co/tbots0ugpk",
+            "expanded_url": "https://townhall.com/columnists/matt-sharpsteen/2025/12/17/after-one-year-trump-reverses-biden-decline-n2668075",
+            "display_url": "townhall.com/columnists/mat…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001428380449656832/qCEO52p1?format=jpg&name=orig",
+                "width": 650,
+                "height": 380
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001428380449656832/qCEO52p1?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "After One Year, Trump Reverses Biden Decline",
+            "description": "Trump's first year shows significant economic recovery and policy changes reversing Biden's decline.",
+            "unwound_url": "https://townhall.com/columnists/matt-sharpsteen/2025/12/17/after-one-year-trump-reverses-biden-decline-n2668075"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Border? SECURE 🔒\nInflation? DOWN 🔽\nJobs? UP 🔼\n\nThat's the TRUMP EFFECT! https://t.co/DBfua09Xjp",
+      "public_metrics": {
+        "retweet_count": 217,
+        "reply_count": 215,
+        "like_count": 974,
+        "quote_count": 12,
+        "bookmark_count": 10,
+        "impression_count": 26035
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 72,
+            "end": 95,
+            "url": "https://t.co/DBfua09Xjp",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001703190610481452/photo/1",
+            "display_url": "pic.x.com/DBfua09Xjp",
+            "media_key": "3_2001700877699063809"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "I wanna wish you a merry Christmas… from the bottom of my hearttt 🪇🎶\n\nFeaturing this year’s favorite ornament— @RepJeffries, @SenSchumer 🎄 https://t.co/sy5Zy6Zeae",
+      "public_metrics": {
+        "retweet_count": 1174,
+        "reply_count": 730,
+        "like_count": 6477,
+        "quote_count": 170,
+        "bookmark_count": 192,
+        "impression_count": 116923
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 111,
+            "end": 123,
+            "username": "RepJeffries",
+            "id": "467823431"
+          },
+          {
+            "start": 125,
+            "end": 136,
+            "username": "SenSchumer",
+            "id": "17494010"
+          }
+        ],
+        "urls": [
+          {
+            "start": 139,
+            "end": 162,
+            "url": "https://t.co/sy5Zy6Zeae",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001692608821637278/video/1",
+            "display_url": "pic.x.com/sy5Zy6Zeae",
+            "media_key": "13_2001692131572756485"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/dxTDfqnfYF",
+      "public_metrics": {
+        "retweet_count": 419,
+        "reply_count": 244,
+        "like_count": 1829,
+        "quote_count": 20,
+        "bookmark_count": 38,
+        "impression_count": 80320
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/dxTDfqnfYF",
+            "expanded_url": "http://x.com/i/article/2001682457473458176",
+            "display_url": "x.com/i/article/2001…",
+            "status": 500,
+            "unwound_url": "https://x.com/i/article/2001682457473458176"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "TRUST IN TRUMP: Prices are steady, and wages are outpacing inflation! 🇺🇸\n\nPresident Trump's policies and bold deregulation are continuing to drive inflation down and put MORE MONEY in Americans' pockets.💰 https://t.co/fQkq4HNOa6",
+      "public_metrics": {
+        "retweet_count": 1325,
+        "reply_count": 1433,
+        "like_count": 5717,
+        "quote_count": 99,
+        "bookmark_count": 96,
+        "impression_count": 220958
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 205,
+            "end": 228,
+            "url": "https://t.co/fQkq4HNOa6",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001667717800010017/photo/1",
+            "display_url": "pic.x.com/fQkq4HNOa6",
+            "media_key": "3_2001667638225780736"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 84,
+            "end": 88,
+            "probability": 0.8828,
+            "type": "Person",
+            "normalized_text": "Trump"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "FREEDOM 250 🇺🇸⬇️\nhttps://t.co/INTNCbRHvA",
+      "public_metrics": {
+        "retweet_count": 258,
+        "reply_count": 88,
+        "like_count": 1269,
+        "quote_count": 6,
+        "bookmark_count": 59,
+        "impression_count": 57447
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/INTNCbRHvA",
+            "expanded_url": "https://freedom250.org",
+            "display_url": "freedom250.org",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001636301721026560/ykcEuz-5?format=jpg&name=orig",
+                "width": 1200,
+                "height": 628
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001636301721026560/ykcEuz-5?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Freedom 250",
+            "description": "Official website of Freedom 250",
+            "unwound_url": "https://freedom250.org"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "America turns 250 🇺🇸🇺🇸\n\nPresident Donald J. Trump on Freedom 250 and the 2026 celebration that honors our nation like never before. WATCH: https://t.co/aSaPqQ0U7m",
+      "public_metrics": {
+        "retweet_count": 2277,
+        "reply_count": 818,
+        "like_count": 8543,
+        "quote_count": 148,
+        "bookmark_count": 587,
+        "impression_count": 202082
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 139,
+            "end": 162,
+            "url": "https://t.co/aSaPqQ0U7m",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001635004074373225/video/1",
+            "display_url": "pic.x.com/aSaPqQ0U7m",
+            "media_key": "13_2001633352948822016"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.9005,
+            "type": "Place",
+            "normalized_text": "America"
+          },
+          {
+            "start": 34,
+            "end": 48,
+            "probability": 0.8966,
+            "type": "Person",
+            "normalized_text": "Donald J. Trump"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "“Tonight, after 11 months, our border is secure, inflation is stopped, wages are up, prices are down, our nation is strong, America is respected, and OUR COUNTRY IS BACK.\n\nWe are poised for an economic boom the likes of which the world has never seen.” - President Donald J. Trump https://t.co/EWfEfc734u",
+      "public_metrics": {
+        "retweet_count": 3089,
+        "reply_count": 2370,
+        "like_count": 16141,
+        "quote_count": 203,
+        "bookmark_count": 277,
+        "impression_count": 334467
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 281,
+            "end": 304,
+            "url": "https://t.co/EWfEfc734u",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001502745552130362/photo/1",
+            "display_url": "pic.x.com/EWfEfc734u",
+            "media_key": "3_2001502739352690689"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 124,
+            "end": 130,
+            "probability": 0.7802,
+            "type": "Place",
+            "normalized_text": "America"
+          },
+          {
+            "start": 265,
+            "end": 279,
+            "probability": 0.9473,
+            "type": "Person",
+            "normalized_text": "Donald J. Trump"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "WARRIOR DIVIDENDS ⚔️🇺🇸\n\n\"1,450,000 military service members will receive a special we call Warrior Dividend before Christmas... in honor of our nation's founding in 1776, we are sending every soldier $1,776.\" - President Donald J. Trump https://t.co/2SenJQT0xI",
+      "public_metrics": {
+        "retweet_count": 5913,
+        "reply_count": 2534,
+        "like_count": 32168,
+        "quote_count": 580,
+        "bookmark_count": 974,
+        "impression_count": 1057060
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 237,
+            "end": 260,
+            "url": "https://t.co/2SenJQT0xI",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001493002011713735/video/1",
+            "display_url": "pic.x.com/2SenJQT0xI",
+            "media_key": "13_2001492846038130688"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 91,
+            "end": 106,
+            "probability": 0.6918,
+            "type": "Other",
+            "normalized_text": "Warrior Dividend"
+          },
+          {
+            "start": 221,
+            "end": 235,
+            "probability": 0.8875,
+            "type": "Person",
+            "normalized_text": "Donald J. Trump"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🚨 THE LARGEST TAX CUTS IN AMERICAN HISTORY! 🇺🇸 https://t.co/0tW2l4i8a7",
+      "public_metrics": {
+        "retweet_count": 1636,
+        "reply_count": 956,
+        "like_count": 8385,
+        "quote_count": 97,
+        "bookmark_count": 159,
+        "impression_count": 258056
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 47,
+            "end": 70,
+            "url": "https://t.co/0tW2l4i8a7",
+            "expanded_url": "https://x.com/WhiteHouse/status/2001482880879595806/photo/1",
+            "display_url": "pic.x.com/0tW2l4i8a7",
+            "media_key": "3_2001482711739871233"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

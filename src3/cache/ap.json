@@ -1,0 +1,261 @@
+{
+  "saved_at": "2025-12-18T22:15:03.199169+00:00",
+  "user": {
+    "id": 51241574,
+    "username": "AP",
+    "created_at": "2009-06-26 21:48:52+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 15216164,
+      "following_count": 6218,
+      "tweet_count": 390254,
+      "listed_count": 102878,
+      "like_count": 4335,
+      "media_count": 16680
+    }
+  },
+  "tweets": [
+    {
+      "text": "The AP has tracked more than 140 cases of sabotage and disruption that Western officials blame on Russia. They say Moscow wants to drain Europe's investigative resources. https://t.co/RdX0KSQmqm",
+      "public_metrics": {
+        "retweet_count": 58,
+        "reply_count": 19,
+        "like_count": 118,
+        "quote_count": 5,
+        "bookmark_count": 18,
+        "impression_count": 43922
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 4,
+            "end": 5,
+            "probability": 0.7179,
+            "type": "Organization",
+            "normalized_text": "AP"
+          },
+          {
+            "start": 98,
+            "end": 103,
+            "probability": 0.9769,
+            "type": "Place",
+            "normalized_text": "Russia"
+          },
+          {
+            "start": 115,
+            "end": 120,
+            "probability": 0.9787,
+            "type": "Place",
+            "normalized_text": "Moscow"
+          },
+          {
+            "start": 137,
+            "end": 142,
+            "probability": 0.9444,
+            "type": "Place",
+            "normalized_text": "Europe"
+          }
+        ],
+        "urls": [
+          {
+            "start": 171,
+            "end": 194,
+            "url": "https://t.co/RdX0KSQmqm",
+            "expanded_url": "https://x.com/AP/status/2001745178915185017/video/1",
+            "display_url": "pic.x.com/RdX0KSQmqm",
+            "media_key": "7_2001744797980110848"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/jhohYVRTu9",
+      "public_metrics": {
+        "retweet_count": 46,
+        "reply_count": 10,
+        "like_count": 163,
+        "quote_count": 5,
+        "bookmark_count": 22,
+        "impression_count": 59762
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/jhohYVRTu9",
+            "expanded_url": "https://x.com/AP/status/2001737775083552953/video/1",
+            "display_url": "pic.x.com/jhohYVRTu9",
+            "media_key": "7_2001737717646872577"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "BREAKING: Trump signs order to reclassify marijuana as a less dangerous drug, a move that could ease regulation and boost research. https://t.co/UFYXVhqjiR",
+      "public_metrics": {
+        "retweet_count": 243,
+        "reply_count": 88,
+        "like_count": 1059,
+        "quote_count": 108,
+        "bookmark_count": 56,
+        "impression_count": 218609
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 10,
+            "end": 14,
+            "probability": 0.9512,
+            "type": "Person",
+            "normalized_text": "Trump"
+          }
+        ],
+        "urls": [
+          {
+            "start": 132,
+            "end": 155,
+            "url": "https://t.co/UFYXVhqjiR",
+            "expanded_url": "https://apnews.com/article/trump-marijuana-executive-order-bc1e3e5376105fdc6240982b10f74f6f?taid=69445466f971c500019acef2&utm_campaign=TrueAnthem&utm_medium=AP&utm_source=Twitter",
+            "display_url": "apnews.com/article/trump-…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001734773027311616/6KhRSX6K?format=jpg&name=orig",
+                "width": 1440,
+                "height": 810
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001734773027311616/6KhRSX6K?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Trump signs executive order that could reclassify marijuana as a less dangerous drug",
+            "description": "President Trump has signed an executive order that could reclassify marijuana as a less dangerous drug.",
+            "unwound_url": "https://apnews.com/article/trump-marijuana-executive-order-bc1e3e5376105fdc6240982b10f74f6f?taid=69445466f971c500019acef2&utm_campaign=TrueAnthem&utm_medium=AP&utm_source=Twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Dozens of Palestinians gathered in central Gaza’s Nuseirat on Wednesday with pots and pans to get cooked food from one of the two remaining charity kitchens serving the area. https://t.co/Y1wACJdllq",
+      "public_metrics": {
+        "retweet_count": 25,
+        "reply_count": 11,
+        "like_count": 55,
+        "quote_count": 1,
+        "bookmark_count": 3,
+        "impression_count": 37454
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 43,
+            "end": 46,
+            "probability": 0.9524,
+            "type": "Place",
+            "normalized_text": "Gaza"
+          },
+          {
+            "start": 50,
+            "end": 57,
+            "probability": 0.7697,
+            "type": "Place",
+            "normalized_text": "Nuseirat"
+          }
+        ],
+        "urls": [
+          {
+            "start": 175,
+            "end": 198,
+            "url": "https://t.co/Y1wACJdllq",
+            "expanded_url": "https://x.com/AP/status/2001726856677011590/video/1",
+            "display_url": "pic.x.com/Y1wACJdllq",
+            "media_key": "7_2001726787517050881"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "BREAKING: Trump's hand-picked board votes to rename Washington performing arts center the Trump-Kennedy Center, the White House says. https://t.co/hFf5tNZpSG",
+      "public_metrics": {
+        "retweet_count": 158,
+        "reply_count": 241,
+        "like_count": 290,
+        "quote_count": 108,
+        "bookmark_count": 43,
+        "impression_count": 151172
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 10,
+            "end": 14,
+            "probability": 0.9769,
+            "type": "Person",
+            "normalized_text": "Trump"
+          },
+          {
+            "start": 52,
+            "end": 61,
+            "probability": 0.8825,
+            "type": "Place",
+            "normalized_text": "Washington"
+          },
+          {
+            "start": 90,
+            "end": 94,
+            "probability": 0.6789,
+            "type": "Place",
+            "normalized_text": "Trump"
+          },
+          {
+            "start": 96,
+            "end": 109,
+            "probability": 0.8096,
+            "type": "Place",
+            "normalized_text": "Kennedy Center"
+          },
+          {
+            "start": 116,
+            "end": 126,
+            "probability": 0.9334,
+            "type": "Place",
+            "normalized_text": "White House"
+          }
+        ],
+        "urls": [
+          {
+            "start": 134,
+            "end": 157,
+            "url": "https://t.co/hFf5tNZpSG",
+            "expanded_url": "https://apnews.com/article/trump-kennedy-center-performing-arts-8b7159067174f3a0070b877c149ff0a7?taid=69444982f971c500019acdb6&utm_campaign=TrueAnthem&utm_medium=AP&utm_source=Twitter",
+            "display_url": "apnews.com/article/trump-…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001723079429378048/HJPtk1Rj?format=jpg&name=orig",
+                "width": 1440,
+                "height": 810
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001723079429378048/HJPtk1Rj?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Trump's handpicked board votes to rename Washington performing arts center the Trump-Kennedy Center",
+            "description": "The White House says President Donald Trump’s handpicked board has voted to rename Washington’s leading performing arts center as the Trump-Kennedy Center.",
+            "unwound_url": "https://apnews.com/article/trump-kennedy-center-performing-arts-8b7159067174f3a0070b877c149ff0a7?taid=69444982f971c500019acdb6&utm_campaign=TrueAnthem&utm_medium=AP&utm_source=Twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

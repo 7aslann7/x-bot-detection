@@ -1,0 +1,212 @@
+{
+  "saved_at": "2025-12-18T22:47:08.726599+00:00",
+  "user": {
+    "id": 4398626122,
+    "username": "OpenAI",
+    "created_at": "2015-12-06 22:51:08+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 4560030,
+      "following_count": 4,
+      "tweet_count": 1588,
+      "listed_count": 26031,
+      "like_count": 1326,
+      "media_count": 476
+    }
+  },
+  "tweets": [
+    {
+      "text": "GPT-5.2-Codex is now available in Codex.\n\nIt sets a new standard for agentic coding in real-world software development and defensive cybersecurity.\n\nIt also delivers more reliable performance on complex tasks and scales effectively across large projects. https://t.co/T9UGqD8M4l",
+      "public_metrics": {
+        "retweet_count": 112,
+        "reply_count": 70,
+        "like_count": 975,
+        "quote_count": 20,
+        "bookmark_count": 105,
+        "impression_count": 52894
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 255,
+            "end": 278,
+            "url": "https://t.co/T9UGqD8M4l",
+            "expanded_url": "https://openai.com/index/introducing-gpt-5-2-codex/",
+            "display_url": "openai.com/index/introduc…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001718447076519936/pynL-_ig?format=jpg&name=orig",
+                "width": 1600,
+                "height": 900
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001718447076519936/pynL-_ig?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Introducing GPT-5.2-Codex",
+            "description": "The most advanced agentic coding model for professional software engineering and defensive cybersecurity.",
+            "unwound_url": "https://openai.com/index/introducing-gpt-5-2-codex/"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.5509,
+            "type": "Other",
+            "normalized_text": "GPT-"
+          },
+          {
+            "start": 6,
+            "end": 6,
+            "probability": 0.5203,
+            "type": "Other",
+            "normalized_text": "2"
+          },
+          {
+            "start": 8,
+            "end": 12,
+            "probability": 0.4389,
+            "type": "Other",
+            "normalized_text": "Codex"
+          },
+          {
+            "start": 34,
+            "end": 38,
+            "probability": 0.7887,
+            "type": "Other",
+            "normalized_text": "Codex"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "📌  PINNED CHATS ARE HERE\n📌  PINNED CHATS ARE HERE\n📌  PINNED CHATS ARE HERE\n\nRolling out now to iOS, Android, and web. Tap the \"...\" next to your chat on web or long press on mobile to pin. https://t.co/fdFcqlfOIa",
+      "public_metrics": {
+        "retweet_count": 84,
+        "reply_count": 204,
+        "like_count": 1621,
+        "quote_count": 46,
+        "bookmark_count": 123,
+        "impression_count": 169785
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 189,
+            "end": 212,
+            "url": "https://t.co/fdFcqlfOIa",
+            "expanded_url": "https://twitter.com/DemetriusZhomir/status/1963697837109305756",
+            "display_url": "x.com/DemetriusZhomi…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "That’s why we’re building new AI infrastructure in the U.S., including a data center in Wisconsin that will create 4000+ skilled construction jobs, 1000+ long-term jobs, and be energy and water positive for the community (contributing more than it takes) — all while expanding the",
+      "public_metrics": {
+        "retweet_count": 20,
+        "reply_count": 26,
+        "like_count": 463,
+        "quote_count": 2,
+        "bookmark_count": 34,
+        "impression_count": 91873
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 30,
+            "end": 31,
+            "probability": 0.5484,
+            "type": "Organization",
+            "normalized_text": "AI"
+          },
+          {
+            "start": 55,
+            "end": 58,
+            "probability": 0.9288,
+            "type": "Place",
+            "normalized_text": "U.S."
+          },
+          {
+            "start": 88,
+            "end": 96,
+            "probability": 0.9869,
+            "type": "Place",
+            "normalized_text": "Wisconsin"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Beyond image generation, we know people want more from AI like healthcare improvements and scientific discovery. Compute is how we get it. If America doesn't build it, others will. https://t.co/6VMtfCgr5Q",
+      "public_metrics": {
+        "retweet_count": 92,
+        "reply_count": 201,
+        "like_count": 1205,
+        "quote_count": 60,
+        "bookmark_count": 199,
+        "impression_count": 339490
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 181,
+            "end": 204,
+            "url": "https://t.co/6VMtfCgr5Q",
+            "expanded_url": "https://x.com/OpenAI/status/2001391862175658470/video/1",
+            "display_url": "pic.x.com/6VMtfCgr5Q",
+            "media_key": "13_2001376343401938944"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 55,
+            "end": 56,
+            "probability": 0.9215,
+            "type": "Organization",
+            "normalized_text": "AI"
+          },
+          {
+            "start": 142,
+            "end": 148,
+            "probability": 0.8742,
+            "type": "Place",
+            "normalized_text": "America"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Compute fuels progress. https://t.co/ePm7pmpb8Q",
+      "public_metrics": {
+        "retweet_count": 31,
+        "reply_count": 42,
+        "like_count": 425,
+        "quote_count": 25,
+        "bookmark_count": 102,
+        "impression_count": 122114
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 24,
+            "end": 47,
+            "url": "https://t.co/ePm7pmpb8Q",
+            "expanded_url": "https://x.com/OpenAI/status/2001363007209914399/photo/1",
+            "display_url": "pic.x.com/ePm7pmpb8Q",
+            "media_key": "3_2001362602505449472"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

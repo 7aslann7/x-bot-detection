@@ -1,0 +1,167 @@
+{
+  "saved_at": "2025-12-18T21:42:57.538854+00:00",
+  "user": {
+    "id": 939091,
+    "username": "JoeBiden",
+    "created_at": "2007-03-11 17:51:24+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 37856695,
+      "following_count": 46,
+      "tweet_count": 11007,
+      "listed_count": 40856,
+      "like_count": 27,
+      "media_count": 3303
+    }
+  },
+  "tweets": [
+    {
+      "text": "Jill and I send our deepest condolences to everyone whose lives were touched by Rob Reiner and Michele Singer Reiner’s extraordinary contributions. We take solace in knowing their work will live on for generations to come.",
+      "public_metrics": {
+        "retweet_count": 5599,
+        "reply_count": 1189,
+        "like_count": 66281,
+        "quote_count": 269,
+        "bookmark_count": 505,
+        "impression_count": 1642909
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.5061,
+            "type": "Other",
+            "normalized_text": "Jill"
+          },
+          {
+            "start": 80,
+            "end": 89,
+            "probability": 0.8853,
+            "type": "Person",
+            "normalized_text": "Rob Reiner"
+          },
+          {
+            "start": 95,
+            "end": 115,
+            "probability": 0.7368,
+            "type": "Person",
+            "normalized_text": "Michele Singer Reiner"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Jill and I stand with the Jewish community in Australia as they face unimaginable loss and suffering following a targeted attack at a Hanukkah celebration. It’s shocking and unconscionable. We must unite against violence and antisemitism, and give hate no safe harbor anywhere in",
+      "public_metrics": {
+        "retweet_count": 2069,
+        "reply_count": 748,
+        "like_count": 19541,
+        "quote_count": 65,
+        "bookmark_count": 192,
+        "impression_count": 556237
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.5817,
+            "type": "Other",
+            "normalized_text": "Jill"
+          },
+          {
+            "start": 46,
+            "end": 54,
+            "probability": 0.985,
+            "type": "Place",
+            "normalized_text": "Australia"
+          },
+          {
+            "start": 134,
+            "end": 141,
+            "probability": 0.5235,
+            "type": "Place",
+            "normalized_text": "Hanukkah"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Students should have the freedom to learn in school without having to fear for their lives. Period. We must never accept senseless violence that leaves families and communities shattered. It pierces the very soul of our nation. We can and must do more to prevent gun violence and",
+      "public_metrics": {
+        "retweet_count": 2436,
+        "reply_count": 1468,
+        "like_count": 17168,
+        "quote_count": 113,
+        "bookmark_count": 181,
+        "impression_count": 560875
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "Three years ago, I was proud to sign the Respect for Marriage Act into law. Deciding whether to marry, and who to marry, is one of the most profound decisions a person can make. Marriage is a simple proposition: who do you love, and will you be loyal to the person you love? It’s https://t.co/Jj7tHlhlXK",
+      "public_metrics": {
+        "retweet_count": 4749,
+        "reply_count": 2589,
+        "like_count": 33668,
+        "quote_count": 223,
+        "bookmark_count": 609,
+        "impression_count": 981725
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/Jj7tHlhlXK",
+            "expanded_url": "https://x.com/JoeBiden/status/1999989307365548486/photo/1",
+            "display_url": "pic.x.com/Jj7tHlhlXK",
+            "media_key": "3_1999989219712770049"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Jill and I are heartbroken that two members of the National Guard were shot outside the White House. Violence of any kind is unacceptable, and we must all stand united against it. We are praying for the service members and their families.",
+      "public_metrics": {
+        "retweet_count": 4007,
+        "reply_count": 12967,
+        "like_count": 35468,
+        "quote_count": 837,
+        "bookmark_count": 481,
+        "impression_count": 3155355
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 3,
+            "probability": 0.6243,
+            "type": "Other",
+            "normalized_text": "Jill"
+          },
+          {
+            "start": 51,
+            "end": 64,
+            "probability": 0.6901,
+            "type": "Organization",
+            "normalized_text": "National Guard"
+          },
+          {
+            "start": 88,
+            "end": 98,
+            "probability": 0.6852,
+            "type": "Place",
+            "normalized_text": "White House"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

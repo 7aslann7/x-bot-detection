@@ -1,0 +1,246 @@
+{
+  "saved_at": "2025-12-18T23:59:54.743363+00:00",
+  "user": {
+    "id": 34743251,
+    "username": "SpaceX",
+    "created_at": "2009-04-23 21:53:30+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 40463374,
+      "following_count": 120,
+      "tweet_count": 10913,
+      "listed_count": 43907,
+      "like_count": 519,
+      "media_count": 4240
+    }
+  },
+  "tweets": [
+    {
+      "text": "Falcon 9 launches 27 @Starlink satellites from California https://t.co/4kb0DkfIIK",
+      "public_metrics": {
+        "retweet_count": 1049,
+        "reply_count": 394,
+        "like_count": 7092,
+        "quote_count": 49,
+        "bookmark_count": 141,
+        "impression_count": 803390
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 7,
+            "probability": 0.6714,
+            "type": "Other",
+            "normalized_text": "Falcon 9"
+          },
+          {
+            "start": 47,
+            "end": 56,
+            "probability": 0.9759,
+            "type": "Place",
+            "normalized_text": "California"
+          }
+        ],
+        "urls": [
+          {
+            "start": 58,
+            "end": 81,
+            "url": "https://t.co/4kb0DkfIIK",
+            "expanded_url": "https://x.com/SpaceX/status/2001349946331795848/photo/1",
+            "display_url": "pic.x.com/4kb0DkfIIK",
+            "media_key": "3_2001349860847685637"
+          },
+          {
+            "start": 58,
+            "end": 81,
+            "url": "https://t.co/4kb0DkfIIK",
+            "expanded_url": "https://x.com/SpaceX/status/2001349946331795848/photo/1",
+            "display_url": "pic.x.com/4kb0DkfIIK",
+            "media_key": "3_2001349361582903299"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 21,
+            "end": 30,
+            "username": "Starlink",
+            "id": "1330170106501079041"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Deployment of 27 @Starlink satellites confirmed",
+      "public_metrics": {
+        "retweet_count": 245,
+        "reply_count": 166,
+        "like_count": 2453,
+        "quote_count": 4,
+        "bookmark_count": 21,
+        "impression_count": 267830
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 17,
+            "end": 26,
+            "username": "Starlink",
+            "id": "1330170106501079041"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/dUQOjjDslU",
+      "public_metrics": {
+        "retweet_count": 451,
+        "reply_count": 182,
+        "like_count": 2638,
+        "quote_count": 30,
+        "bookmark_count": 66,
+        "impression_count": 282092
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 6,
+            "end": 13,
+            "probability": 0.9031,
+            "type": "Other",
+            "normalized_text": "Falcon 9"
+          },
+          {
+            "start": 60,
+            "end": 69,
+            "probability": 0.9726,
+            "type": "Place",
+            "normalized_text": "California"
+          }
+        ],
+        "urls": [
+          {
+            "start": 71,
+            "end": 94,
+            "url": "https://t.co/dUQOjjDslU",
+            "expanded_url": "https://x.com/i/broadcasts/1BdGYZoZzjXJX",
+            "display_url": "x.com/i/broadcasts/1…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001343112682352640/-awK2MjY?format=jpg&name=orig",
+                "width": 3840,
+                "height": 2160
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001343112682352640/-awK2MjY?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "SpaceX",
+            "description": "Starlink Mission",
+            "unwound_url": "https://twitter.com/i/broadcasts/1BdGYZoZzjXJX"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 25,
+            "end": 34,
+            "username": "Starlink",
+            "id": "1330170106501079041"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Falcon 9 launches 29 @Starlink satellites from Florida https://t.co/9e1tJmFvFa",
+      "public_metrics": {
+        "retweet_count": 1029,
+        "reply_count": 303,
+        "like_count": 5585,
+        "quote_count": 35,
+        "bookmark_count": 138,
+        "impression_count": 532222
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 7,
+            "probability": 0.6505,
+            "type": "Other",
+            "normalized_text": "Falcon 9"
+          },
+          {
+            "start": 47,
+            "end": 53,
+            "probability": 0.9833,
+            "type": "Place",
+            "normalized_text": "Florida"
+          }
+        ],
+        "urls": [
+          {
+            "start": 55,
+            "end": 78,
+            "url": "https://t.co/9e1tJmFvFa",
+            "expanded_url": "https://x.com/SpaceX/status/2001306515651670463/photo/1",
+            "display_url": "pic.x.com/9e1tJmFvFa",
+            "media_key": "3_2001306304820690944"
+          },
+          {
+            "start": 55,
+            "end": 78,
+            "url": "https://t.co/9e1tJmFvFa",
+            "expanded_url": "https://x.com/SpaceX/status/2001306515651670463/photo/1",
+            "display_url": "pic.x.com/9e1tJmFvFa",
+            "media_key": "3_2001306380867706880"
+          },
+          {
+            "start": 55,
+            "end": 78,
+            "url": "https://t.co/9e1tJmFvFa",
+            "expanded_url": "https://x.com/SpaceX/status/2001306515651670463/photo/1",
+            "display_url": "pic.x.com/9e1tJmFvFa",
+            "media_key": "3_2001306420071813120"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 21,
+            "end": 30,
+            "username": "Starlink",
+            "id": "1330170106501079041"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Deployment of 29 @Starlink satellites confirmed",
+      "public_metrics": {
+        "retweet_count": 227,
+        "reply_count": 117,
+        "like_count": 2214,
+        "quote_count": 13,
+        "bookmark_count": 28,
+        "impression_count": 219801
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 17,
+            "end": 26,
+            "username": "Starlink",
+            "id": "1330170106501079041"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

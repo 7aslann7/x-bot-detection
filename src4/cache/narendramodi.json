@@ -1,0 +1,442 @@
+{
+  "saved_at": "2025-12-18T17:27:52.222961+00:00",
+  "user": {
+    "id": 18839785,
+    "username": "narendramodi",
+    "created_at": "2009-01-10 17:18:56+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 105940414,
+      "following_count": 2680,
+      "tweet_count": 48892,
+      "listed_count": 31605,
+      "like_count": 0,
+      "media_count": 20297
+    }
+  },
+  "tweets": [
+    {
+      "text": "The passing of the SHANTI Bill by both Houses of Parliament marks a transformational moment for our technology landscape. My gratitude to MPs who have supported its passage. From safely powering AI to enabling green manufacturing, it delivers a decisive boost to a clean-energy",
+      "public_metrics": {
+        "retweet_count": 1521,
+        "reply_count": 418,
+        "like_count": 9893,
+        "quote_count": 68,
+        "bookmark_count": 195,
+        "impression_count": 440631
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 49,
+            "end": 58,
+            "probability": 0.6336,
+            "type": "Organization",
+            "normalized_text": "Parliament"
+          },
+          {
+            "start": 195,
+            "end": 196,
+            "probability": 0.6976,
+            "type": "Organization",
+            "normalized_text": "AI"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "تشرفتُ بتلقي وسام عُمان (من الدرجة الأولى). أتقدم بجزيل الشكر والامتنان لحضرة صاحب الجلالة السلطان هيثم بن طارق المعظم، ولحكومة وشعب عُمان على هذا التكريم. إنه رمزٌ للمودة والثقة بين شعبي الهند وعُمان.\n\nلطالما ارتبط أجدادنا، على مرّ القرون، ببعضهم البعض، من خلال التجارة البحرية. https://t.co/H0x8i5jZKN",
+      "public_metrics": {
+        "retweet_count": 787,
+        "reply_count": 237,
+        "like_count": 5232,
+        "quote_count": 14,
+        "bookmark_count": 61,
+        "impression_count": 362666
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/H0x8i5jZKN",
+            "expanded_url": "https://x.com/narendramodi/status/2001649160051990696/photo/1",
+            "display_url": "pic.x.com/H0x8i5jZKN",
+            "media_key": "3_2001649078510436352"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/H0x8i5jZKN",
+            "expanded_url": "https://x.com/narendramodi/status/2001649160051990696/photo/1",
+            "display_url": "pic.x.com/H0x8i5jZKN",
+            "media_key": "3_2001649104699682817"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 99,
+            "end": 117,
+            "probability": 0.5111,
+            "type": "Person",
+            "normalized_text": "هيثم بن طارق المعظم"
+          }
+        ]
+      },
+      "lang": "ar"
+    },
+    {
+      "text": "ناقشنا سبل تعزيز الروابط الثقافية والشعبية، بما في ذلك برامج التبادل الطلابي وغيرها من الوسائل لضمان تواصل شبابنا بانتظام.",
+      "public_metrics": {
+        "retweet_count": 252,
+        "reply_count": 18,
+        "like_count": 783,
+        "quote_count": 1,
+        "bookmark_count": 2,
+        "impression_count": 36349
+      },
+      "entities": null,
+      "lang": "ar"
+    },
+    {
+      "text": "ناقشتُ مع حضرة صاحب الجلالة السلطان هيثم بن طارق المعظم، سبل تعزيز الروابط التجارية والاستثمارية. كما أن قطاع الخدمات المالية يتيح فرصاً واسعة للتعاون. وتحدثنا عن الإمكانات الكبيرة التي تتمتع بها قطاعات مثل الطاقة والمعادن الحيوية والزراعة والأسمدة والرعاية الصحية لتعزيز",
+      "public_metrics": {
+        "retweet_count": 262,
+        "reply_count": 18,
+        "like_count": 813,
+        "quote_count": 2,
+        "bookmark_count": 3,
+        "impression_count": 38389
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 36,
+            "end": 54,
+            "probability": 0.6244,
+            "type": "Person",
+            "normalized_text": "هيثم بن طارق المعظم"
+          }
+        ]
+      },
+      "lang": "ar"
+    },
+    {
+      "text": "أجريتُ نقاشًا مثمرًا مع حضرة صاحب الجلالة السلطان هيثم بن طارق المعظم, سلطان عُمان . وقد أثنيتُ على رؤيته الثاقبة التي تدفع عُمان نحو آفاق جديدة. وشكرته على جهوده التي أثمرت عن توقيع بلدينا على اتفاقية الشراكة الاقتصادية الشاملة التاريخية. إنها حقًا بداية عهد جديد ومشرق في مسيرة https://t.co/2WlqtyPMh5",
+      "public_metrics": {
+        "retweet_count": 520,
+        "reply_count": 91,
+        "like_count": 2223,
+        "quote_count": 5,
+        "bookmark_count": 14,
+        "impression_count": 77053
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/2WlqtyPMh5",
+            "expanded_url": "https://x.com/narendramodi/status/2001648457065599467/photo/1",
+            "display_url": "pic.x.com/2WlqtyPMh5",
+            "media_key": "3_2001647939593322496"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/2WlqtyPMh5",
+            "expanded_url": "https://x.com/narendramodi/status/2001648457065599467/photo/1",
+            "display_url": "pic.x.com/2WlqtyPMh5",
+            "media_key": "3_2001647969519673344"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/2WlqtyPMh5",
+            "expanded_url": "https://x.com/narendramodi/status/2001648457065599467/photo/1",
+            "display_url": "pic.x.com/2WlqtyPMh5",
+            "media_key": "3_2001648007532675072"
+          },
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/2WlqtyPMh5",
+            "expanded_url": "https://x.com/narendramodi/status/2001648457065599467/photo/1",
+            "display_url": "pic.x.com/2WlqtyPMh5",
+            "media_key": "3_2001648031113035776"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 50,
+            "end": 68,
+            "probability": 0.5313,
+            "type": "Person",
+            "normalized_text": "هيثم بن طارق المعظم"
+          },
+          {
+            "start": 71,
+            "end": 81,
+            "probability": 0.5625,
+            "type": "Person",
+            "normalized_text": "سلطان عُمان"
+          }
+        ]
+      },
+      "lang": "ar"
+    },
+    {
+      "text": "My gratitude to His Majesty Sultan Haitham bin Tarik, the Government and people of Oman for their affection during this visit. The signing of CEPA was a major outcome, which will benefit the youth of our nations. We have also covered substantial ground in other futuristic https://t.co/RlB9JYs67y",
+      "public_metrics": {
+        "retweet_count": 2312,
+        "reply_count": 345,
+        "like_count": 19024,
+        "quote_count": 18,
+        "bookmark_count": 124,
+        "impression_count": 517721
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/RlB9JYs67y",
+            "expanded_url": "https://x.com/narendramodi/status/2001647256467050592/photo/1",
+            "display_url": "pic.x.com/RlB9JYs67y",
+            "media_key": "3_2001647082957082627"
+          },
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/RlB9JYs67y",
+            "expanded_url": "https://x.com/narendramodi/status/2001647256467050592/photo/1",
+            "display_url": "pic.x.com/RlB9JYs67y",
+            "media_key": "3_2001647102900998151"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 28,
+            "end": 51,
+            "probability": 0.5981,
+            "type": "Person",
+            "normalized_text": "Sultan Haitham bin Tarik"
+          },
+          {
+            "start": 83,
+            "end": 86,
+            "probability": 0.9405,
+            "type": "Place",
+            "normalized_text": "Oman"
+          },
+          {
+            "start": 142,
+            "end": 145,
+            "probability": 0.7656,
+            "type": "Organization",
+            "normalized_text": "CEPA"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Honoured to receive the Order of Oman (First Class). My gratitude to His Majesty Sultan Haitham bin Tarik, the Government and people of Oman for this honour. This is a symbol of affection and trust between the people of India and Oman. \n\nFor centuries, our ancestors have been https://t.co/PCtUccPqg5",
+      "public_metrics": {
+        "retweet_count": 4566,
+        "reply_count": 596,
+        "like_count": 34988,
+        "quote_count": 103,
+        "bookmark_count": 291,
+        "impression_count": 700183
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/PCtUccPqg5",
+            "expanded_url": "https://x.com/narendramodi/status/2001637331674214679/photo/1",
+            "display_url": "pic.x.com/PCtUccPqg5",
+            "media_key": "3_2001637285180436480"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/PCtUccPqg5",
+            "expanded_url": "https://x.com/narendramodi/status/2001637331674214679/photo/1",
+            "display_url": "pic.x.com/PCtUccPqg5",
+            "media_key": "3_2001637298811867145"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 33,
+            "end": 36,
+            "probability": 0.5647,
+            "type": "Place",
+            "normalized_text": "Oman"
+          },
+          {
+            "start": 81,
+            "end": 94,
+            "probability": 0.4669,
+            "type": "Person",
+            "normalized_text": "Sultan Haitham"
+          },
+          {
+            "start": 100,
+            "end": 104,
+            "probability": 0.438,
+            "type": "Person",
+            "normalized_text": "Tarik"
+          },
+          {
+            "start": 136,
+            "end": 139,
+            "probability": 0.9187,
+            "type": "Place",
+            "normalized_text": "Oman"
+          },
+          {
+            "start": 220,
+            "end": 224,
+            "probability": 0.9457,
+            "type": "Place",
+            "normalized_text": "India"
+          },
+          {
+            "start": 230,
+            "end": 233,
+            "probability": 0.9637,
+            "type": "Place",
+            "normalized_text": "Oman"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We discussed how cultural and people-to-people linkages can be enhanced. This includes student exchange programmes and other such ways to ensure our youth connect regularly.",
+      "public_metrics": {
+        "retweet_count": 510,
+        "reply_count": 37,
+        "like_count": 1498,
+        "quote_count": 3,
+        "bookmark_count": 6,
+        "impression_count": 44251
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "His Majesty Sultan Haitham bin Tarik and I discussed ways to further boost trade and investment linkages. Financial services also offer great scope for working together. We talked about how sectors like energy, critical minerals, agriculture, fertilisers and healthcare have rich",
+      "public_metrics": {
+        "retweet_count": 526,
+        "reply_count": 35,
+        "like_count": 1572,
+        "quote_count": 4,
+        "bookmark_count": 8,
+        "impression_count": 47434
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 12,
+            "end": 25,
+            "probability": 0.475,
+            "type": "Person",
+            "normalized_text": "Sultan Haitham"
+          },
+          {
+            "start": 31,
+            "end": 35,
+            "probability": 0.642,
+            "type": "Person",
+            "normalized_text": "Tarik"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Had an outstanding discussion with the Sultan of Oman, His Majesty Sultan Haitham bin Tarik. Appreciated his vision, which is powering Oman to new heights. Thanked him for his efforts that have ensured our nations sign the historic CEPA. It is indeed a new and golden chapter of https://t.co/bSapEwO8tT",
+      "public_metrics": {
+        "retweet_count": 1500,
+        "reply_count": 231,
+        "like_count": 7673,
+        "quote_count": 23,
+        "bookmark_count": 96,
+        "impression_count": 145333
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/bSapEwO8tT",
+            "expanded_url": "https://x.com/narendramodi/status/2001628759498383566/photo/1",
+            "display_url": "pic.x.com/bSapEwO8tT",
+            "media_key": "3_2001628558146572292"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/bSapEwO8tT",
+            "expanded_url": "https://x.com/narendramodi/status/2001628759498383566/photo/1",
+            "display_url": "pic.x.com/bSapEwO8tT",
+            "media_key": "3_2001628648340885507"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/bSapEwO8tT",
+            "expanded_url": "https://x.com/narendramodi/status/2001628759498383566/photo/1",
+            "display_url": "pic.x.com/bSapEwO8tT",
+            "media_key": "3_2001628662014316544"
+          },
+          {
+            "start": 279,
+            "end": 302,
+            "url": "https://t.co/bSapEwO8tT",
+            "expanded_url": "https://x.com/narendramodi/status/2001628759498383566/photo/1",
+            "display_url": "pic.x.com/bSapEwO8tT",
+            "media_key": "3_2001628675100545024"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 49,
+            "end": 52,
+            "probability": 0.5246,
+            "type": "Place",
+            "normalized_text": "Oman"
+          },
+          {
+            "start": 67,
+            "end": 90,
+            "probability": 0.4291,
+            "type": "Person",
+            "normalized_text": "Sultan Haitham bin Tarik"
+          },
+          {
+            "start": 135,
+            "end": 138,
+            "probability": 0.9095,
+            "type": "Place",
+            "normalized_text": "Oman"
+          },
+          {
+            "start": 232,
+            "end": 235,
+            "probability": 0.4652,
+            "type": "Organization",
+            "normalized_text": "CEPA"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

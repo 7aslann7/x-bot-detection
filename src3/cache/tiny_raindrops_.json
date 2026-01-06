@@ -1,0 +1,84 @@
+{
+  "saved_at": "2025-12-21T02:35:19.746420+00:00",
+  "user": {
+    "id": 932610451283890177,
+    "username": "tiny_raindrops_",
+    "created_at": "2017-11-20 14:03:53+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 42,
+      "following_count": 20,
+      "tweet_count": 14697,
+      "listed_count": 3,
+      "like_count": 12,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "' ❊ |   '   ' .'\n |  . '' |     . |\n . | . '  |   . .\n; :'.🌹 .🌼 ' . ;| .",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 124
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "' ✽ |   '   ' .'\n . ❉   '' |     . |\n   ' | ' ❊   '  \n; 🌊🌊🌊🌊 . ;|",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 90
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "' ✻ |   '   ✽ .'\n |  . '' |     . |\n . | . '  |   . .\n; :'. . '  . ;  ;  .",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 79
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "' ❋ |   '   ✻ .'\n |  . '' |     . |\n   ' | ' ❊   '  \n:,. :' ;🌳 . ; ' . ;,",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 57
+      },
+      "entities": null,
+      "lang": "art"
+    },
+    {
+      "text": "' ❊ |   '   ✻ .'\n |  . '' |     . |\n . | . '  |   . .\n; :'.🌷 . ' . ;| .",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 47
+      },
+      "entities": null,
+      "lang": "art"
+    }
+  ]
+}

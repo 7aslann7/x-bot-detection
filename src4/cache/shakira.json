@@ -1,0 +1,281 @@
+{
+  "saved_at": "2025-12-19T02:40:09.543182+00:00",
+  "user": {
+    "id": 44409004,
+    "username": "shakira",
+    "created_at": "2009-06-03 17:38:07+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 45325040,
+      "following_count": 236,
+      "tweet_count": 8789,
+      "listed_count": 85560,
+      "like_count": 3205,
+      "media_count": 3814
+    }
+  },
+  "tweets": [
+    {
+      "text": "#Zootopia2 llega al billón!!!\nSo proud and happy for my Zootopia fam! 🥳🫶🏼 https://t.co/WZAvwwFq5a",
+      "public_metrics": {
+        "retweet_count": 1159,
+        "reply_count": 151,
+        "like_count": 12446,
+        "quote_count": 19,
+        "bookmark_count": 219,
+        "impression_count": 261849
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 10,
+            "tag": "Zootopia2"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 1,
+            "end": 9,
+            "probability": 0.9597,
+            "type": "Other",
+            "normalized_text": "Zootopia2"
+          },
+          {
+            "start": 56,
+            "end": 63,
+            "probability": 0.7694,
+            "type": "Other",
+            "normalized_text": "Zootopia"
+          }
+        ],
+        "urls": [
+          {
+            "start": 74,
+            "end": 97,
+            "url": "https://t.co/WZAvwwFq5a",
+            "expanded_url": "https://twitter.com/disneyanimation/status/1999528219306000396",
+            "display_url": "x.com/disneyanimatio…"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "By Popular Demand: Third Show Added for ‘Up Close &amp; Personal’ at Hard Rock Live at Seminole Hard Rock Hotel &amp; Casino on December 29th Tickets on sale: Mon, Nov 24th at 10am local time. @HardRockHolly \n\nhttps://t.co/yRIKKuup3R https://t.co/umoSqGgams",
+      "public_metrics": {
+        "retweet_count": 498,
+        "reply_count": 163,
+        "like_count": 3470,
+        "quote_count": 48,
+        "bookmark_count": 59,
+        "impression_count": 227053
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 210,
+            "end": 233,
+            "url": "https://t.co/yRIKKuup3R",
+            "expanded_url": "https://www.ticketmaster.com/event/0D00634DAB5440F2",
+            "display_url": "ticketmaster.com/event/0D00634D…",
+            "status": 401,
+            "unwound_url": "https://www.ticketmaster.com/event/0D00634DAB5440F2"
+          },
+          {
+            "start": 234,
+            "end": 257,
+            "url": "https://t.co/umoSqGgams",
+            "expanded_url": "https://x.com/shakira/status/1991946836886646873/photo/1",
+            "display_url": "pic.x.com/umoSqGgams",
+            "media_key": "3_1991946833933869056"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 193,
+            "end": 207,
+            "username": "HardRockHolly",
+            "id": "44974748"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Are you ready to turn this dance floor into a zoo with Gazelle?! Watch the official music video for “Zoo” from Disney’s #Zootopia2 💜 out now! https://t.co/fe5U0vIZkC https://t.co/UbnZnyvQZg",
+      "public_metrics": {
+        "retweet_count": 1699,
+        "reply_count": 227,
+        "like_count": 9530,
+        "quote_count": 124,
+        "bookmark_count": 423,
+        "impression_count": 299767
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 120,
+            "end": 130,
+            "tag": "Zootopia2"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 55,
+            "end": 61,
+            "probability": 0.6124,
+            "type": "Other",
+            "normalized_text": "Gazelle"
+          },
+          {
+            "start": 101,
+            "end": 103,
+            "probability": 0.7048,
+            "type": "Other",
+            "normalized_text": "Zoo"
+          },
+          {
+            "start": 111,
+            "end": 116,
+            "probability": 0.9516,
+            "type": "Organization",
+            "normalized_text": "Disney"
+          },
+          {
+            "start": 121,
+            "end": 129,
+            "probability": 0.8615,
+            "type": "Other",
+            "normalized_text": "Zootopia2"
+          }
+        ],
+        "urls": [
+          {
+            "start": 142,
+            "end": 165,
+            "url": "https://t.co/fe5U0vIZkC",
+            "expanded_url": "https://youtu.be/Kw3935PH01E?feature=shared",
+            "display_url": "youtu.be/Kw3935PH01E?fe…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001438999240491008/7__HNR26?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001438999240491008/7__HNR26?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Shakira - Zoo (From \"Zootopia 2\") Official Music Video",
+            "description": "\"Zootopia 2\" is being celebrated in theaters nationwide.In Walt Disney Animation Studios’ “Zootopia 2,” detectives Judy Hopps (voiced by Ginnifer Goodwin) an...",
+            "unwound_url": "https://www.youtube.com/watch?feature=shared&v=Kw3935PH01E"
+          },
+          {
+            "start": 166,
+            "end": 189,
+            "url": "https://t.co/UbnZnyvQZg",
+            "expanded_url": "https://x.com/shakira/status/1988725386285633553/video/1",
+            "display_url": "pic.x.com/UbnZnyvQZg",
+            "media_key": "13_1988725313035984897"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Gazelle is so back! The new music video for “Zoo” from Disney’s Zootopia 2 premieres today at 12 PM PT / 3 PM ET! @DisneyAnimation @DisneyMusic https://t.co/zLapLEgEUI https://t.co/TanT7i2RTB",
+      "public_metrics": {
+        "retweet_count": 980,
+        "reply_count": 129,
+        "like_count": 7200,
+        "quote_count": 46,
+        "bookmark_count": 184,
+        "impression_count": 216664
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.5281,
+            "type": "Other",
+            "normalized_text": "Gazelle"
+          },
+          {
+            "start": 45,
+            "end": 47,
+            "probability": 0.8779,
+            "type": "Other",
+            "normalized_text": "Zoo"
+          },
+          {
+            "start": 55,
+            "end": 60,
+            "probability": 0.8976,
+            "type": "Organization",
+            "normalized_text": "Disney"
+          },
+          {
+            "start": 64,
+            "end": 73,
+            "probability": 0.9328,
+            "type": "Other",
+            "normalized_text": "Zootopia 2"
+          }
+        ],
+        "urls": [
+          {
+            "start": 144,
+            "end": 167,
+            "url": "https://t.co/zLapLEgEUI",
+            "expanded_url": "https://www.youtube.com/watch?v=Kw3935PH01E",
+            "display_url": "youtube.com/watch?v=Kw3935…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001438999240491008/7__HNR26?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001438999240491008/7__HNR26?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Shakira - Zoo (From \"Zootopia 2\") Official Music Video",
+            "description": "\"Zootopia 2\" is being celebrated in theaters nationwide.In Walt Disney Animation Studios’ “Zootopia 2,” detectives Judy Hopps (voiced by Ginnifer Goodwin) an...",
+            "unwound_url": "https://www.youtube.com/watch?v=Kw3935PH01E"
+          },
+          {
+            "start": 168,
+            "end": 191,
+            "url": "https://t.co/TanT7i2RTB",
+            "expanded_url": "https://x.com/shakira/status/1988662222063825392/photo/1",
+            "display_url": "pic.x.com/TanT7i2RTB",
+            "media_key": "3_1988662218620129280"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 114,
+            "end": 130,
+            "username": "DisneyAnimation",
+            "id": "63296944"
+          },
+          {
+            "start": 131,
+            "end": 143,
+            "username": "DisneyMusic",
+            "id": "18027276"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

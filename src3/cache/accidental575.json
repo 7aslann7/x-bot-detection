@@ -1,0 +1,250 @@
+{
+  "saved_at": "2025-12-21T22:45:59.834102+00:00",
+  "user": {
+    "id": 2434187744,
+    "username": "accidental575",
+    "created_at": "2014-04-08 20:16:58+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 3162,
+      "following_count": 1,
+      "tweet_count": 1896,
+      "listed_count": 128,
+      "like_count": 5,
+      "media_count": 7
+    }
+  },
+  "tweets": [
+    {
+      "text": "Woman: *laughs at joke* /\nMan: ok but do you know /\nwhy it's funny tho /\n#accidentalhaiku by @KylePlantEmoji \nhttps://t.co/q1X2RNL5ZC",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 10,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 93,
+            "end": 108,
+            "username": "KylePlantEmoji",
+            "id": "703664485593014272"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 74,
+            "end": 88,
+            "probability": 0.7138,
+            "type": "Other",
+            "normalized_text": "accidentalhaiku"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 73,
+            "end": 89,
+            "tag": "accidentalhaiku"
+          }
+        ],
+        "urls": [
+          {
+            "start": 110,
+            "end": 133,
+            "url": "https://t.co/q1X2RNL5ZC",
+            "expanded_url": "https://x.com/KylePlantEmoji/status/1298669266636378112",
+            "display_url": "x.com/KylePlantEmoji…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "if you hear me fart /\nwhile running on the treadmill /\nmind your own business. /\n#accidentalhaiku by @Love_bug1016 \nhttps://t.co/yGwMJ981og",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 0,
+        "like_count": 21,
+        "quote_count": 2,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 101,
+            "end": 114,
+            "username": "Love_bug1016",
+            "id": "572240095"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 82,
+            "end": 96,
+            "probability": 0.509,
+            "type": "Other",
+            "normalized_text": "accidentalhaiku"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 81,
+            "end": 97,
+            "tag": "accidentalhaiku"
+          }
+        ],
+        "urls": [
+          {
+            "start": 116,
+            "end": 139,
+            "url": "https://t.co/yGwMJ981og",
+            "expanded_url": "https://x.com/Love_bug1016/status/1298645697735073792",
+            "display_url": "x.com/Love_bug1016/s…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "One day they love me /\nand one day they hate me, but /\nboth days I got paid /\n#accidentalhaiku by @Prettyboyfredo \nhttps://t.co/sWx6bvGHov",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 17,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 98,
+            "end": 113,
+            "username": "Prettyboyfredo",
+            "id": "611848373"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 79,
+            "end": 93,
+            "probability": 0.6525,
+            "type": "Other",
+            "normalized_text": "accidentalhaiku"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 78,
+            "end": 94,
+            "tag": "accidentalhaiku"
+          }
+        ],
+        "urls": [
+          {
+            "start": 115,
+            "end": 138,
+            "url": "https://t.co/sWx6bvGHov",
+            "expanded_url": "https://x.com/Prettyboyfredo/status/1298765641621614592",
+            "display_url": "x.com/Prettyboyfredo…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "crazy how meeting /\none person can quietly /\nreroute your whole life /\n#accidentalhaiku by @connorfranta \nhttps://t.co/980KTK60Ns",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 20,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 91,
+            "end": 104,
+            "username": "connorfranta",
+            "id": "180949358"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 72,
+            "end": 86,
+            "probability": 0.7557,
+            "type": "Other",
+            "normalized_text": "accidentalhaiku"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 71,
+            "end": 87,
+            "tag": "accidentalhaiku"
+          }
+        ],
+        "urls": [
+          {
+            "start": 106,
+            "end": 129,
+            "url": "https://t.co/980KTK60Ns",
+            "expanded_url": "https://x.com/connorfranta/status/1298694956958326785",
+            "display_url": "x.com/connorfranta/s…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "There’s no passenger /\nquite like your best friend. Happy /\n#NationalDogDay /\n#accidentalhaiku by @Porsche \nhttps://t.co/zxmZq3H7EV",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 98,
+            "end": 106,
+            "username": "Porsche",
+            "id": "57016932"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 60,
+            "end": 75,
+            "tag": "NationalDogDay"
+          },
+          {
+            "start": 78,
+            "end": 94,
+            "tag": "accidentalhaiku"
+          }
+        ],
+        "urls": [
+          {
+            "start": 108,
+            "end": 131,
+            "url": "https://t.co/zxmZq3H7EV",
+            "expanded_url": "https://x.com/Porsche/status/1298653679143268352",
+            "display_url": "x.com/Porsche/status…"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "saved_at": "2025-12-22T01:21:06.129885+00:00",
+  "user": {
+    "id": 2706729062,
+    "username": "adventvrecall",
+    "created_at": "2014-08-04 14:54:43+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 160,
+      "following_count": 28,
+      "tweet_count": 1993,
+      "listed_count": 20,
+      "like_count": 32,
+      "media_count": 48
+    }
+  },
+  "tweets": [
+    {
+      "text": "Stepping in a bee's nest in the forest, I was cursed.\nGo to the Camp or the Cave?\nDay3 Atk0 Def5, via @erbridge https://t.co/TzVfhfcorJ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 102,
+            "end": 111,
+            "username": "erbridge",
+            "id": "109295593"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 92,
+            "end": 95,
+            "probability": 0.5905,
+            "type": "Other",
+            "normalized_text": "Def5"
+          }
+        ],
+        "urls": [
+          {
+            "start": 112,
+            "end": 135,
+            "url": "https://t.co/TzVfhfcorJ",
+            "expanded_url": "https://x.com/adventvrecall/status/761346994010861568/photo/1",
+            "display_url": "pic.x.com/TzVfhfcorJ",
+            "media_key": "3_761346990038933504"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Meeting the queen of the castle, nothing happened.\nGo to the Lake or the Forest?\nDay2 Atk0 Def10, via @neauoire",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 102,
+            "end": 111,
+            "username": "neauoire",
+            "id": "6068142"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 91,
+            "end": 95,
+            "probability": 0.6086,
+            "type": "Other",
+            "normalized_text": "Def10"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Resting at the Tavern, feeling respawned.\nGo to the Castle or the Lake?\nDay1 Atk0 Def10, via @CapnSlipp https://t.co/I0uqQKobyV",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 93,
+            "end": 103,
+            "username": "CapnSlipp",
+            "id": "70633300"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 15,
+            "end": 20,
+            "probability": 0.4029,
+            "type": "Place",
+            "normalized_text": "Tavern"
+          }
+        ],
+        "urls": [
+          {
+            "start": 104,
+            "end": 127,
+            "url": "https://t.co/I0uqQKobyV",
+            "expanded_url": "https://x.com/adventvrecall/status/751699172248530945/photo/1",
+            "display_url": "pic.x.com/I0uqQKobyV",
+            "media_key": "3_751699168926642177"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Encountering the witch of the swamp, I died.\nI will respawn shortly.\nDay10 Atk2 Def0, via @CapnSlipp https://t.co/KJbguVauAF",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 90,
+            "end": 100,
+            "username": "CapnSlipp",
+            "id": "70633300"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 75,
+            "end": 83,
+            "probability": 0.5987,
+            "type": "Other",
+            "normalized_text": "Atk2 Def0"
+          }
+        ],
+        "urls": [
+          {
+            "start": 101,
+            "end": 124,
+            "url": "https://t.co/KJbguVauAF",
+            "expanded_url": "https://x.com/adventvrecall/status/751698917729808386/photo/1",
+            "display_url": "pic.x.com/KJbguVauAF",
+            "media_key": "3_751698915771027456"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Drinking poison in the tavern, I was cursed.\nGo to the Swamp or the Camp?\nDay9 Atk2 Def1, via @CapnSlipp https://t.co/1xaMim8R7b",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 94,
+            "end": 104,
+            "username": "CapnSlipp",
+            "id": "70633300"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 55,
+            "end": 62,
+            "probability": 0.4772,
+            "type": "Other",
+            "normalized_text": "Swamp or"
+          },
+          {
+            "start": 68,
+            "end": 71,
+            "probability": 0.564,
+            "type": "Other",
+            "normalized_text": "Camp"
+          },
+          {
+            "start": 84,
+            "end": 87,
+            "probability": 0.5746,
+            "type": "Other",
+            "normalized_text": "Def1"
+          }
+        ],
+        "urls": [
+          {
+            "start": 105,
+            "end": 128,
+            "url": "https://t.co/1xaMim8R7b",
+            "expanded_url": "https://x.com/adventvrecall/status/751698667476705281/photo/1",
+            "display_url": "pic.x.com/1xaMim8R7b",
+            "media_key": "3_751698665501126656"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

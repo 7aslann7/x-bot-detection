@@ -1,0 +1,351 @@
+{
+  "saved_at": "2025-12-18T17:27:50.999452+00:00",
+  "user": {
+    "id": 25365536,
+    "username": "KimKardashian",
+    "created_at": "2009-03-19 19:21:56+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 68498167,
+      "following_count": 136,
+      "tweet_count": 36847,
+      "listed_count": 66863,
+      "like_count": 237,
+      "media_count": 8977
+    }
+  },
+  "tweets": [
+    {
+      "text": "see you in @Fortnite 👀 https://t.co/8EYYPga8pg",
+      "public_metrics": {
+        "retweet_count": 6435,
+        "reply_count": 4340,
+        "like_count": 86367,
+        "quote_count": 3762,
+        "bookmark_count": 7789,
+        "impression_count": 17935986
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 11,
+            "end": 20,
+            "username": "Fortnite",
+            "id": "425871040"
+          }
+        ],
+        "urls": [
+          {
+            "start": 23,
+            "end": 46,
+            "url": "https://t.co/8EYYPga8pg",
+            "expanded_url": "https://x.com/KimKardashian/status/1998898398154637777/video/1",
+            "display_url": "pic.x.com/8EYYPga8pg",
+            "media_key": "3_1998898338687758339"
+          },
+          {
+            "start": 23,
+            "end": 46,
+            "url": "https://t.co/8EYYPga8pg",
+            "expanded_url": "https://x.com/KimKardashian/status/1998898398154637777/video/1",
+            "display_url": "pic.x.com/8EYYPga8pg",
+            "media_key": "3_1998898338687758341"
+          },
+          {
+            "start": 23,
+            "end": 46,
+            "url": "https://t.co/8EYYPga8pg",
+            "expanded_url": "https://x.com/KimKardashian/status/1998898398154637777/video/1",
+            "display_url": "pic.x.com/8EYYPga8pg",
+            "media_key": "13_1998898338712952832"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "It broke my heart to read that people on supervision are so terrified of making a minor mistake that they won't even leave their house. But this new poll gives me so much hope: 79% of Americans agree we can do better with the #SaferSupervisionAct https://t.co/V61FU8Mak8",
+      "public_metrics": {
+        "retweet_count": 127,
+        "reply_count": 252,
+        "like_count": 964,
+        "quote_count": 19,
+        "bookmark_count": 45,
+        "impression_count": 520194
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 247,
+            "end": 270,
+            "url": "https://t.co/V61FU8Mak8",
+            "expanded_url": "https://twitter.com/reform/status/1998043470254977111",
+            "display_url": "x.com/reform/status/…"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 226,
+            "end": 246,
+            "tag": "SaferSupervisionAct"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Everyone sees the headlines. What they don’t see is the work. On @MasterClass, I’m sharing my rules of business, how I built brands, made pivots, and stayed in control of my story. These are my Ten Kimmandments.\n\nhttps://t.co/IKgYKk0FFb https://t.co/O4mSRzha3V",
+      "public_metrics": {
+        "retweet_count": 523,
+        "reply_count": 534,
+        "like_count": 4476,
+        "quote_count": 63,
+        "bookmark_count": 589,
+        "impression_count": 323800
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 65,
+            "end": 77,
+            "username": "MasterClass",
+            "id": "3108033410"
+          }
+        ],
+        "urls": [
+          {
+            "start": 213,
+            "end": 236,
+            "url": "https://t.co/IKgYKk0FFb",
+            "expanded_url": "http://www.masterclass.com/kimkardashian",
+            "display_url": "masterclass.com/kimkardashian",
+            "status": 404,
+            "unwound_url": "https://www.masterclass.com/kimkardashian"
+          },
+          {
+            "start": 237,
+            "end": 260,
+            "url": "https://t.co/O4mSRzha3V",
+            "expanded_url": "https://x.com/KimKardashian/status/1997056774474813947/video/1",
+            "display_url": "pic.x.com/O4mSRzha3V",
+            "media_key": "13_1997056695391211522"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 194,
+            "end": 209,
+            "probability": 0.6756,
+            "type": "Other",
+            "normalized_text": "Ten Kimmandments"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "KIMSAMAS BABY DOLL https://t.co/OaJXrdJMSy",
+      "public_metrics": {
+        "retweet_count": 961,
+        "reply_count": 579,
+        "like_count": 12194,
+        "quote_count": 78,
+        "bookmark_count": 372,
+        "impression_count": 376355
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 19,
+            "end": 42,
+            "url": "https://t.co/OaJXrdJMSy",
+            "expanded_url": "https://x.com/KimKardashian/status/1996983559681462596/photo/1",
+            "display_url": "pic.x.com/OaJXrdJMSy",
+            "media_key": "3_1996983552597282817"
+          },
+          {
+            "start": 19,
+            "end": 42,
+            "url": "https://t.co/OaJXrdJMSy",
+            "expanded_url": "https://x.com/KimKardashian/status/1996983559681462596/photo/1",
+            "display_url": "pic.x.com/OaJXrdJMSy",
+            "media_key": "3_1996983552584597504"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 7,
+            "probability": 0.4355,
+            "type": "Other",
+            "normalized_text": "KIMSAMAS"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Merry Kimsmas🎄🎁 https://t.co/SxqzR1uK8f",
+      "public_metrics": {
+        "retweet_count": 1036,
+        "reply_count": 465,
+        "like_count": 11924,
+        "quote_count": 93,
+        "bookmark_count": 505,
+        "impression_count": 376978
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 16,
+            "end": 39,
+            "url": "https://t.co/SxqzR1uK8f",
+            "expanded_url": "https://x.com/KimKardashian/status/1996781480522265026/photo/1",
+            "display_url": "pic.x.com/SxqzR1uK8f",
+            "media_key": "3_1996781473450647552"
+          },
+          {
+            "start": 16,
+            "end": 39,
+            "url": "https://t.co/SxqzR1uK8f",
+            "expanded_url": "https://x.com/KimKardashian/status/1996781480522265026/photo/1",
+            "display_url": "pic.x.com/SxqzR1uK8f",
+            "media_key": "3_1996781473459044352"
+          },
+          {
+            "start": 16,
+            "end": 39,
+            "url": "https://t.co/SxqzR1uK8f",
+            "expanded_url": "https://x.com/KimKardashian/status/1996781480522265026/photo/1",
+            "display_url": "pic.x.com/SxqzR1uK8f",
+            "media_key": "3_1996781473450676227"
+          }
+        ]
+      },
+      "lang": "in"
+    },
+    {
+      "text": "Who’s watching kimsmas?! 🎁🎄",
+      "public_metrics": {
+        "retweet_count": 175,
+        "reply_count": 797,
+        "like_count": 2563,
+        "quote_count": 54,
+        "bookmark_count": 45,
+        "impression_count": 548425
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 15,
+            "end": 21,
+            "probability": 0.7151,
+            "type": "Other",
+            "normalized_text": "kimsmas"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Fall next year https://t.co/1KWgx7wXJk",
+      "public_metrics": {
+        "retweet_count": 70,
+        "reply_count": 171,
+        "like_count": 1707,
+        "quote_count": 14,
+        "bookmark_count": 30,
+        "impression_count": 470801
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 15,
+            "end": 38,
+            "url": "https://t.co/1KWgx7wXJk",
+            "expanded_url": "https://twitter.com/Adriannamann16/status/1996356136551985285",
+            "display_url": "x.com/Adriannamann16…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "All new! https://t.co/IypfACqwVp",
+      "public_metrics": {
+        "retweet_count": 38,
+        "reply_count": 70,
+        "like_count": 546,
+        "quote_count": 4,
+        "bookmark_count": 8,
+        "impression_count": 358416
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 9,
+            "end": 32,
+            "url": "https://t.co/IypfACqwVp",
+            "expanded_url": "https://twitter.com/dontbfcknrude/status/1996356360498565554",
+            "display_url": "x.com/dontbfcknrude/…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Yes! Let me call your boss https://t.co/CmnZ76ajQR",
+      "public_metrics": {
+        "retweet_count": 88,
+        "reply_count": 100,
+        "like_count": 4077,
+        "quote_count": 13,
+        "bookmark_count": 75,
+        "impression_count": 612413
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 27,
+            "end": 50,
+            "url": "https://t.co/CmnZ76ajQR",
+            "expanded_url": "https://twitter.com/ZACHARYSPENCER_/status/1996352488996544994",
+            "display_url": "x.com/ZACHARYSPENCER…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "She’s here. https://t.co/VnyTIaZ4Kd https://t.co/ysyqcrP1Ym",
+      "public_metrics": {
+        "retweet_count": 99,
+        "reply_count": 99,
+        "like_count": 1722,
+        "quote_count": 6,
+        "bookmark_count": 44,
+        "impression_count": 304245
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 12,
+            "end": 35,
+            "url": "https://t.co/VnyTIaZ4Kd",
+            "expanded_url": "https://x.com/KimKardashian/status/1996356477767049525/photo/1",
+            "display_url": "pic.x.com/VnyTIaZ4Kd",
+            "media_key": "16_1996356472226344960"
+          },
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/ysyqcrP1Ym",
+            "expanded_url": "https://twitter.com/loesshillsmusic/status/1996353630157545924",
+            "display_url": "x.com/loesshillsmusi…"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

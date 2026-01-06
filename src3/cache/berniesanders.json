@@ -1,0 +1,206 @@
+{
+  "saved_at": "2025-12-18T23:59:53.730027+00:00",
+  "user": {
+    "id": 216776631,
+    "username": "BernieSanders",
+    "created_at": "2010-11-17 17:53:52+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 14644462,
+      "following_count": 1388,
+      "tweet_count": 22366,
+      "listed_count": 23043,
+      "like_count": 900,
+      "media_count": 4627
+    }
+  },
+  "tweets": [
+    {
+      "text": "In the next two years, AI data centers will not only cause electric bills to soar, but are expected to generate the same emissions as driving over 300 billion miles — or 1,600 round trips to the sun from Earth.\n\nWe need a moratorium on the construction of new AI data centers. https://t.co/ePCljSSseT",
+      "public_metrics": {
+        "retweet_count": 3298,
+        "reply_count": 2964,
+        "like_count": 11821,
+        "quote_count": 524,
+        "bookmark_count": 790,
+        "impression_count": 1387209
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/ePCljSSseT",
+            "expanded_url": "https://x.com/BernieSanders/status/2001314722205831191/video/1",
+            "display_url": "pic.x.com/ePCljSSseT",
+            "media_key": "13_2001314612822548480"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 23,
+            "end": 24,
+            "probability": 0.7863,
+            "type": "Organization",
+            "normalized_text": "AI"
+          },
+          {
+            "start": 204,
+            "end": 208,
+            "probability": 0.7063,
+            "type": "Other",
+            "normalized_text": "Earth"
+          },
+          {
+            "start": 260,
+            "end": 261,
+            "probability": 0.5401,
+            "type": "Organization",
+            "normalized_text": "AI"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "After the tragic 2015 Chapel Hill murders, @NidaAllam turned unimaginable loss into a commitment to justice. \n\nNida Allam answers to working families—not billionaires, not corporate power, and not Super PACs. \n\nI'm proud to endorse her for Congress. https://t.co/258l3znw7p",
+      "public_metrics": {
+        "retweet_count": 310,
+        "reply_count": 298,
+        "like_count": 1366,
+        "quote_count": 16,
+        "bookmark_count": 41,
+        "impression_count": 96831
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 250,
+            "end": 273,
+            "url": "https://t.co/258l3znw7p",
+            "expanded_url": "https://x.com/BernieSanders/status/2001035795168194574/video/1",
+            "display_url": "pic.x.com/258l3znw7p",
+            "media_key": "13_2001035679191478275"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 22,
+            "end": 32,
+            "probability": 0.9624,
+            "type": "Place",
+            "normalized_text": "Chapel Hill"
+          },
+          {
+            "start": 111,
+            "end": 120,
+            "probability": 0.7423,
+            "type": "Person",
+            "normalized_text": "Nida Allam"
+          },
+          {
+            "start": 240,
+            "end": 247,
+            "probability": 0.5971,
+            "type": "Organization",
+            "normalized_text": "Congress"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 43,
+            "end": 53,
+            "username": "NidaAllam",
+            "id": "97753971"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/2rcWhW0Wo4",
+      "public_metrics": {
+        "retweet_count": 2122,
+        "reply_count": 1143,
+        "like_count": 9906,
+        "quote_count": 151,
+        "bookmark_count": 295,
+        "impression_count": 442622
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/2rcWhW0Wo4",
+            "expanded_url": "https://x.com/BernieSanders/status/2001000239361351909/photo/1",
+            "display_url": "pic.x.com/2rcWhW0Wo4",
+            "media_key": "3_2001000235749752836"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "Ahmed al Ahmed, a Muslim father of two, risked his life to disarm a murderer who was shooting down Jews celebrating Hanukkah in Sydney.\n\nReligion must not divide our common humanity.\n\nWe must stand together and end antisemitism, Islamophobia and all hate — no exceptions.",
+      "public_metrics": {
+        "retweet_count": 11853,
+        "reply_count": 5574,
+        "like_count": 90924,
+        "quote_count": 524,
+        "bookmark_count": 1789,
+        "impression_count": 2408611
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.8778,
+            "type": "Person",
+            "normalized_text": "Ahmed al Ahmed"
+          },
+          {
+            "start": 116,
+            "end": 123,
+            "probability": 0.3392,
+            "type": "Person",
+            "normalized_text": "Hanukkah"
+          },
+          {
+            "start": 128,
+            "end": 133,
+            "probability": 0.9463,
+            "type": "Place",
+            "normalized_text": "Sydney"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "https://t.co/aTKUwuvsvZ",
+      "public_metrics": {
+        "retweet_count": 538,
+        "reply_count": 1092,
+        "like_count": 4401,
+        "quote_count": 61,
+        "bookmark_count": 72,
+        "impression_count": 187126
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/aTKUwuvsvZ",
+            "expanded_url": "https://x.com/BernieSanders/status/2000246064314777865/photo/1",
+            "display_url": "pic.x.com/aTKUwuvsvZ",
+            "media_key": "3_2000246060866813952"
+          }
+        ]
+      },
+      "lang": "zxx"
+    }
+  ]
+}

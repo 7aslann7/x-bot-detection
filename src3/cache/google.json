@@ -1,0 +1,283 @@
+{
+  "saved_at": "2025-12-18T22:31:05.640474+00:00",
+  "user": {
+    "id": 20536157,
+    "username": "Google",
+    "created_at": "2009-02-10 19:14:39+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 31501566,
+      "following_count": 287,
+      "tweet_count": 248626,
+      "listed_count": 89545,
+      "like_count": 3881,
+      "media_count": 37664
+    }
+  },
+  "tweets": [
+    {
+      "text": "Gemini 3 Flash is starting to roll out in the @GeminiApp and across Google products. Learn more ↓ https://t.co/qWUTKUgKuQ",
+      "public_metrics": {
+        "retweet_count": 8,
+        "reply_count": 2,
+        "like_count": 40,
+        "quote_count": 1,
+        "bookmark_count": 4,
+        "impression_count": 15953
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.9617,
+            "type": "Other",
+            "normalized_text": "Gemini 3 Flash"
+          },
+          {
+            "start": 68,
+            "end": 73,
+            "probability": 0.6044,
+            "type": "Organization",
+            "normalized_text": "Google"
+          }
+        ],
+        "urls": [
+          {
+            "start": 98,
+            "end": 121,
+            "url": "https://t.co/qWUTKUgKuQ",
+            "expanded_url": "http://goo.gle/3MGFgyr",
+            "display_url": "goo.gle/3MGFgyr",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001321769383182336/tmjfxaXe?format=jpg&name=orig",
+                "width": 1300,
+                "height": 731
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001321769383182336/tmjfxaXe?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Gemini 3 Flash: frontier intelligence built for speed",
+            "description": "Gemini 3 Flash offers frontier intelligence built for speed at a fraction of the cost.",
+            "unwound_url": "https://blog.google/products/gemini/gemini-3-flash/?utm_source=tw&utm_medium=social&utm_campaign=og&utm_content=&utm_term="
+          }
+        ],
+        "mentions": [
+          {
+            "start": 46,
+            "end": 56,
+            "username": "GeminiApp",
+            "id": "1806359170830172162"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The hardest part of learning? Finding your own blind spots 📚\n\nUpload an audio file of you explaining a topic to Gemini 3 Flash in the @GeminiApp, and It can pinpoint the info you missed and even create a quiz to help you fill the gaps. https://t.co/5aqKQuO4d2",
+      "public_metrics": {
+        "retweet_count": 13,
+        "reply_count": 14,
+        "like_count": 119,
+        "quote_count": 2,
+        "bookmark_count": 25,
+        "impression_count": 18878
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 112,
+            "end": 125,
+            "probability": 0.9491,
+            "type": "Other",
+            "normalized_text": "Gemini 3 Flash"
+          }
+        ],
+        "urls": [
+          {
+            "start": 236,
+            "end": 259,
+            "url": "https://t.co/5aqKQuO4d2",
+            "expanded_url": "https://x.com/Google/status/2001746489278705739/video/1",
+            "display_url": "pic.x.com/5aqKQuO4d2",
+            "media_key": "13_2001745656939974656"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 134,
+            "end": 144,
+            "username": "GeminiApp",
+            "id": "1806359170830172162"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Start doodling your image edits in the @GeminiApp\n\nTry it out:\n1. Open the Gemini app or https://t.co/JORTreg0yj\n2. Select \"Create image”\n3. Upload the image you want to edit, tap on it, and draw your edits directly on the image\n4. Hit submit!\n\nLearn more about Nano Banana ↓",
+      "public_metrics": {
+        "retweet_count": 4,
+        "reply_count": 3,
+        "like_count": 38,
+        "quote_count": 1,
+        "bookmark_count": 7,
+        "impression_count": 17313
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 75,
+            "end": 84,
+            "probability": 0.7491,
+            "type": "Other",
+            "normalized_text": "Gemini app"
+          },
+          {
+            "start": 262,
+            "end": 272,
+            "probability": 0.5155,
+            "type": "Other",
+            "normalized_text": "Nano Banana"
+          }
+        ],
+        "urls": [
+          {
+            "start": 89,
+            "end": 112,
+            "url": "https://t.co/JORTreg0yj",
+            "expanded_url": "http://gemini.google",
+            "display_url": "gemini.google",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001643798510870528/86edhnbG?format=jpg&name=orig",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001643798510870528/86edhnbG?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "‎Google Gemini",
+            "description": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+            "unwound_url": "https://gemini.google.com/"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 39,
+            "end": 49,
+            "username": "GeminiApp",
+            "id": "1806359170830172162"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "This new feature in 🍌 Nano Banana, our image generation and editing model, gives you a whole new level of control.\n\nYou can even do things like draw an arrow to tell Gemini which way the subject should look.\n\nPrompt: Make him look in the direction of the arrow. https://t.co/esi9EQ3V45",
+      "public_metrics": {
+        "retweet_count": 5,
+        "reply_count": 4,
+        "like_count": 51,
+        "quote_count": 2,
+        "bookmark_count": 4,
+        "impression_count": 18267
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 22,
+            "end": 32,
+            "probability": 0.7761,
+            "type": "Other",
+            "normalized_text": "Nano Banana"
+          },
+          {
+            "start": 166,
+            "end": 171,
+            "probability": 0.8017,
+            "type": "Other",
+            "normalized_text": "Gemini"
+          }
+        ],
+        "urls": [
+          {
+            "start": 262,
+            "end": 285,
+            "url": "https://t.co/esi9EQ3V45",
+            "expanded_url": "https://x.com/Google/status/2001724344452681813/photo/1",
+            "display_url": "pic.x.com/esi9EQ3V45",
+            "media_key": "3_2001723414122270720"
+          },
+          {
+            "start": 262,
+            "end": 285,
+            "url": "https://t.co/esi9EQ3V45",
+            "expanded_url": "https://x.com/Google/status/2001724344452681813/photo/1",
+            "display_url": "pic.x.com/esi9EQ3V45",
+            "media_key": "3_2001724150184902656"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "New in @GeminiApp: Edit images with just a doodle ✍️\n\nJust click into your image, draw the edits you want, and tell Gemini what to do.\n\nPrompt: Add a crown and a royal looking cape to my pet’s photo. https://t.co/TTLRe8WBtm",
+      "public_metrics": {
+        "retweet_count": 18,
+        "reply_count": 23,
+        "like_count": 165,
+        "quote_count": 4,
+        "bookmark_count": 32,
+        "impression_count": 22978
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 116,
+            "end": 121,
+            "probability": 0.8399,
+            "type": "Other",
+            "normalized_text": "Gemini"
+          }
+        ],
+        "urls": [
+          {
+            "start": 200,
+            "end": 223,
+            "url": "https://t.co/TTLRe8WBtm",
+            "expanded_url": "https://x.com/Google/status/2001724340446884220/photo/1",
+            "display_url": "pic.x.com/TTLRe8WBtm",
+            "media_key": "3_2001722824470286336"
+          },
+          {
+            "start": 200,
+            "end": 223,
+            "url": "https://t.co/TTLRe8WBtm",
+            "expanded_url": "https://x.com/Google/status/2001724340446884220/photo/1",
+            "display_url": "pic.x.com/TTLRe8WBtm",
+            "media_key": "3_2001723223617011713"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 7,
+            "end": 17,
+            "username": "GeminiApp",
+            "id": "1806359170830172162"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "saved_at": "2025-12-21T05:51:08.677712+00:00",
+  "user": {
+    "id": 883696210200190976,
+    "username": "HaikuNewsBot",
+    "created_at": "2017-07-08 14:36:09+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 21,
+      "following_count": 1,
+      "tweet_count": 14160,
+      "listed_count": 4,
+      "like_count": 0,
+      "media_count": 14
+    }
+  },
+  "tweets": [
+    {
+      "text": "Unmind scores £3M\ninvestment for its workplace\nmental health platform\n\n#Techcrunch (https://t.co/hX23pnfO57)",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 84,
+            "end": 107,
+            "url": "https://t.co/hX23pnfO57",
+            "expanded_url": "https://techcrunch.com/2019/03/11/unmind/",
+            "display_url": "techcrunch.com/2019/03/11/unm…",
+            "status": 200,
+            "unwound_url": "https://techcrunch.com/2019/03/11/unmind/"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 71,
+            "end": 82,
+            "tag": "Techcrunch"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 72,
+            "end": 81,
+            "probability": 0.6429,
+            "type": "Other",
+            "normalized_text": "Techcrunch"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "19 Pictures That\nWill Make You Believe True Love\nReally Does Exist\n\n#Buzzfeed (https://t.co/tMWGJZhBNY)",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 79,
+            "end": 102,
+            "url": "https://t.co/tMWGJZhBNY",
+            "expanded_url": "https://www.buzzfeed.com/daves4/true-love-is-real",
+            "display_url": "buzzfeed.com/daves4/true-lo…",
+            "status": 200,
+            "unwound_url": "https://www.buzzfeed.com/daves4/true-love-is-real"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 68,
+            "end": 77,
+            "tag": "Buzzfeed"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Hero or villain,\nOcasio-Cortez remains a\nmedia fixation\n\n#AssociatedPress (https://t.co/nn25nbD7WN)",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 75,
+            "end": 98,
+            "url": "https://t.co/nn25nbD7WN",
+            "expanded_url": "https://apnews.com/025984ff1f6c42afb0de60c9baf72e60",
+            "display_url": "apnews.com/025984ff1f6c42…",
+            "status": 200,
+            "unwound_url": "https://apnews.com/article/025984ff1f6c42afb0de60c9baf72e60"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 57,
+            "end": 73,
+            "tag": "AssociatedPress"
+          }
+        ]
+      },
+      "lang": "fr"
+    },
+    {
+      "text": "Raiders plan to sign\nOT Trent Brown to 4-yr,\n$66M deal\n\n#NFLNews (https://t.co/nAXlTWwKPy)",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 66,
+            "end": 89,
+            "url": "https://t.co/nAXlTWwKPy",
+            "expanded_url": "http://www.nfl.com/news/story/0ap3000001021899/article/raiders-plan-to-sign-ot-trent-brown-to-4yr-66m-deal",
+            "display_url": "nfl.com/news/story/0ap…"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 56,
+            "end": 64,
+            "tag": "NFLNews"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.9772,
+            "type": "Organization",
+            "normalized_text": "Raiders"
+          },
+          {
+            "start": 24,
+            "end": 34,
+            "probability": 0.9819,
+            "type": "Person",
+            "normalized_text": "Trent Brown"
+          },
+          {
+            "start": 57,
+            "end": 63,
+            "probability": 0.7389,
+            "type": "Organization",
+            "normalized_text": "NFLNews"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Crashed Ethiopian Plane\nHad at Least 19 UN\nOfficials on Board\n\n#Bloomberg (https://t.co/u02NlV9mc1)",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 75,
+            "end": 98,
+            "url": "https://t.co/u02NlV9mc1",
+            "expanded_url": "https://www.bloomberg.com/news/articles/2019-03-10/ethiopian-airlines-plane-was-carrying-at-least-4-un-officials",
+            "display_url": "bloomberg.com/news/articles/…",
+            "status": 200,
+            "unwound_url": "https://www.bloomberg.com/news/articles/2019-03-10/ethiopian-airlines-plane-was-carrying-at-least-4-un-officials"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 63,
+            "end": 73,
+            "tag": "Bloomberg"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 40,
+            "end": 41,
+            "probability": 0.7446,
+            "type": "Place",
+            "normalized_text": "UN"
+          },
+          {
+            "start": 64,
+            "end": 72,
+            "probability": 0.9508,
+            "type": "Organization",
+            "normalized_text": "Bloomberg"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

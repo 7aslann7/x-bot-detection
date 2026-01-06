@@ -1,0 +1,233 @@
+{
+  "saved_at": "2025-12-18T22:31:06.587954+00:00",
+  "user": {
+    "id": 74286565,
+    "username": "Microsoft",
+    "created_at": "2009-09-14 22:35:42+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 13090072,
+      "following_count": 2290,
+      "tweet_count": 31062,
+      "listed_count": 26924,
+      "like_count": 13956,
+      "media_count": 3302
+    }
+  },
+  "tweets": [
+    {
+      "text": "Farmers in the Maipo River basin are saving 74 million cubic feet of water using Kilimo's data-driven irrigation insights powered by Azure. \n\nLearn how Chilean farmers are using data and real time monitoring to power sustainability in these ecosystems: https://t.co/xsLoXhd1UL https://t.co/g0yIDXahpN",
+      "public_metrics": {
+        "retweet_count": 46,
+        "reply_count": 85,
+        "like_count": 229,
+        "quote_count": 7,
+        "bookmark_count": 19,
+        "impression_count": 54202
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 15,
+            "end": 25,
+            "probability": 0.8928,
+            "type": "Place",
+            "normalized_text": "Maipo River"
+          },
+          {
+            "start": 81,
+            "end": 86,
+            "probability": 0.566,
+            "type": "Other",
+            "normalized_text": "Kilimo"
+          },
+          {
+            "start": 133,
+            "end": 137,
+            "probability": 0.4332,
+            "type": "Other",
+            "normalized_text": "Azure"
+          }
+        ],
+        "urls": [
+          {
+            "start": 253,
+            "end": 276,
+            "url": "https://t.co/xsLoXhd1UL",
+            "expanded_url": "https://msft.it/6009t94Hd",
+            "display_url": "msft.it/6009t94Hd",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1998536974815342594/mVk-c30k?format=jpg&name=orig",
+                "width": 1920,
+                "height": 1081
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1998536974815342594/mVk-c30k?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "GigaTIME AI tool advances cancer research and could unlock access to better treatment | Microsoft Signal Blog | Microsoft",
+            "unwound_url": "https://news.microsoft.com/signal/articles/gigatime-ai-tool-advances-cancer-research/?ocid=FY26_soc_omc_br_x_GigaTime"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/g0yIDXahpN",
+            "expanded_url": "https://x.com/Microsoft/status/1998536971346690088/photo/1",
+            "display_url": "pic.x.com/g0yIDXahpN",
+            "media_key": "3_1998417118044225536"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/g0yIDXahpN",
+            "expanded_url": "https://x.com/Microsoft/status/1998536971346690088/photo/1",
+            "display_url": "pic.x.com/g0yIDXahpN",
+            "media_key": "3_1998417123815600129"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/g0yIDXahpN",
+            "expanded_url": "https://x.com/Microsoft/status/1998536971346690088/photo/1",
+            "display_url": "pic.x.com/g0yIDXahpN",
+            "media_key": "3_1998417130983714816"
+          },
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/g0yIDXahpN",
+            "expanded_url": "https://x.com/Microsoft/status/1998536971346690088/photo/1",
+            "display_url": "pic.x.com/g0yIDXahpN",
+            "media_key": "3_1998417138109861888"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Open-source AI just leveled up cancer research. \n \nIn collaboration with Providence and University of Washington, GigaTIME is helping scientists advance cancer research by flipping routine pathology slides into rich, virtual deep maps so they can explore more scenarios, faster",
+      "public_metrics": {
+        "retweet_count": 69,
+        "reply_count": 51,
+        "like_count": 281,
+        "quote_count": 13,
+        "bookmark_count": 29,
+        "impression_count": 42417
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 12,
+            "end": 13,
+            "probability": 0.6907,
+            "type": "Organization",
+            "normalized_text": "AI"
+          },
+          {
+            "start": 73,
+            "end": 82,
+            "probability": 0.6577,
+            "type": "Organization",
+            "normalized_text": "Providence"
+          },
+          {
+            "start": 88,
+            "end": 111,
+            "probability": 0.9475,
+            "type": "Organization",
+            "normalized_text": "University of Washington"
+          },
+          {
+            "start": 114,
+            "end": 121,
+            "probability": 0.4968,
+            "type": "Organization",
+            "normalized_text": "GigaTIME"
+          },
+          {
+            "start": 153,
+            "end": 158,
+            "probability": 0.4943,
+            "type": "Other",
+            "normalized_text": "cancer"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Want to dive deeper? Tap to discover all 7 trends shaping the future: https://t.co/H6bVVtnOUB https://t.co/V7LZ0rDtjV",
+      "public_metrics": {
+        "retweet_count": 18,
+        "reply_count": 12,
+        "like_count": 56,
+        "quote_count": 1,
+        "bookmark_count": 9,
+        "impression_count": 37893
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 70,
+            "end": 93,
+            "url": "https://t.co/H6bVVtnOUB",
+            "expanded_url": "https://msft.it/6007tgIwh",
+            "display_url": "msft.it/6007tgIwh",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1998082351524724736/fTWPL1qA?format=png&name=orig",
+                "width": 2560,
+                "height": 1435
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1998082351524724736/fTWPL1qA?format=png&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "What’s next in AI: 7 trends to watch in 2026",
+            "description": "Seven AI trends to watch in 2026 will make AI a true partner — boosting teamwork, security, research momentum and infrastructure efficiency.",
+            "unwound_url": "https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/?ocid=FY26_soc_omc_br_x_AITrends"
+          },
+          {
+            "start": 94,
+            "end": 117,
+            "url": "https://t.co/V7LZ0rDtjV",
+            "expanded_url": "https://x.com/Microsoft/status/1998082324458823873/photo/1",
+            "display_url": "pic.x.com/V7LZ0rDtjV",
+            "media_key": "3_1998080390184181760"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Which AI trend will make the biggest impact in 2026?",
+      "public_metrics": {
+        "retweet_count": 35,
+        "reply_count": 256,
+        "like_count": 172,
+        "quote_count": 89,
+        "bookmark_count": 33,
+        "impression_count": 262709
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 6,
+            "end": 7,
+            "probability": 0.8438,
+            "type": "Organization",
+            "normalized_text": "AI"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

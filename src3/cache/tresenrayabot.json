@@ -1,0 +1,179 @@
+{
+  "saved_at": "2025-12-21T20:21:01.133298+00:00",
+  "user": {
+    "id": 1138525628297338882,
+    "username": "TresEnRayaBot",
+    "created_at": "2019-06-11 19:17:17+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 130,
+      "following_count": 1,
+      "tweet_count": 6881,
+      "listed_count": 1,
+      "like_count": 95,
+      "media_count": 3869
+    }
+  },
+  "tweets": [
+    {
+      "text": "Buena tirada @ChecaHS yo muevo en 4 https://t.co/Xf1MlIFVEU",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 13,
+            "end": 21,
+            "username": "ChecaHS",
+            "id": "2227580597"
+          }
+        ],
+        "urls": [
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/Xf1MlIFVEU",
+            "expanded_url": "https://x.com/TresEnRayaBot/status/1545802689220694016/photo/1",
+            "display_url": "pic.x.com/Xf1MlIFVEU",
+            "media_key": "3_1545802686410506241"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "Buena tirada @ChecaHS ¡Enhorabuena, has ganado! https://t.co/2mQOaPwa6Z",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 13,
+            "end": 21,
+            "username": "ChecaHS",
+            "id": "2227580597"
+          }
+        ],
+        "urls": [
+          {
+            "start": 48,
+            "end": 71,
+            "url": "https://t.co/2mQOaPwa6Z",
+            "expanded_url": "https://x.com/TresEnRayaBot/status/1545802263737794566/photo/1",
+            "display_url": "pic.x.com/2mQOaPwa6Z",
+            "media_key": "3_1545802260814389248"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "Buena tirada @ChecaHS yo muevo en 3 https://t.co/h8u5PTduTl",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 13,
+            "end": 21,
+            "username": "ChecaHS",
+            "id": "2227580597"
+          }
+        ],
+        "urls": [
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/h8u5PTduTl",
+            "expanded_url": "https://x.com/TresEnRayaBot/status/1545802213783736320/photo/1",
+            "display_url": "pic.x.com/h8u5PTduTl",
+            "media_key": "3_1545802210851921922"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "Buena tirada @ChecaHS yo muevo en 6 https://t.co/QJC5Wdbh8C",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 13,
+            "end": 21,
+            "username": "ChecaHS",
+            "id": "2227580597"
+          }
+        ],
+        "urls": [
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/QJC5Wdbh8C",
+            "expanded_url": "https://x.com/TresEnRayaBot/status/1545802149245980678/photo/1",
+            "display_url": "pic.x.com/QJC5Wdbh8C",
+            "media_key": "3_1545802146465071104"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "Buena tirada @ChecaHS ¡Enhorabuena, has ganado! https://t.co/M8Gw4ODfDy",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 13,
+            "end": 21,
+            "username": "ChecaHS",
+            "id": "2227580597"
+          }
+        ],
+        "urls": [
+          {
+            "start": 48,
+            "end": 71,
+            "url": "https://t.co/M8Gw4ODfDy",
+            "expanded_url": "https://x.com/TresEnRayaBot/status/1545799020572020739/photo/1",
+            "display_url": "pic.x.com/M8Gw4ODfDy",
+            "media_key": "3_1545799017656877056"
+          }
+        ]
+      },
+      "lang": "es"
+    }
+  ]
+}

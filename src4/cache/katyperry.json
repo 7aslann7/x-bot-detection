@@ -1,0 +1,490 @@
+{
+  "saved_at": "2025-12-18T16:55:52.825872+00:00",
+  "user": {
+    "id": 21447363,
+    "username": "katyperry",
+    "created_at": "2009-02-20 23:45:56+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 85087275,
+      "following_count": 243,
+      "tweet_count": 12231,
+      "listed_count": 114356,
+      "like_count": 7891,
+      "media_count": 2777
+    }
+  },
+  "tweets": [
+    {
+      "text": "Mummy’s home ✨♥️ https://t.co/UxG9fB78Fn",
+      "public_metrics": {
+        "retweet_count": 3476,
+        "reply_count": 920,
+        "like_count": 35463,
+        "quote_count": 130,
+        "bookmark_count": 1591,
+        "impression_count": 1015019
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/UxG9fB78Fn",
+            "expanded_url": "https://x.com/katyperry/status/1999160945134948530/photo/1",
+            "display_url": "pic.x.com/UxG9fB78Fn",
+            "media_key": "3_1999160937643913216"
+          },
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/UxG9fB78Fn",
+            "expanded_url": "https://x.com/katyperry/status/1999160945134948530/photo/1",
+            "display_url": "pic.x.com/UxG9fB78Fn",
+            "media_key": "3_1999160937652346880"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "One. Last. Time. 🦋 The Lifetimes Tour. https://t.co/BNck7FR1Hx",
+      "public_metrics": {
+        "retweet_count": 2476,
+        "reply_count": 932,
+        "like_count": 15058,
+        "quote_count": 175,
+        "bookmark_count": 600,
+        "impression_count": 414951
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 19,
+            "end": 36,
+            "probability": 0.8042,
+            "type": "Other",
+            "normalized_text": "The Lifetimes Tour"
+          }
+        ],
+        "urls": [
+          {
+            "start": 39,
+            "end": 62,
+            "url": "https://t.co/BNck7FR1Hx",
+            "expanded_url": "https://x.com/katyperry/status/1997697916698595730/video/1",
+            "display_url": "pic.x.com/BNck7FR1Hx",
+            "media_key": "13_1997697734023987201"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "gonna go live on my last butterfly flight of the tour on IG in a bit hopefully wifi works",
+      "public_metrics": {
+        "retweet_count": 3331,
+        "reply_count": 1627,
+        "like_count": 47160,
+        "quote_count": 240,
+        "bookmark_count": 1028,
+        "impression_count": 5807190
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 57,
+            "end": 58,
+            "probability": 0.9706,
+            "type": "Other",
+            "normalized_text": "IG"
+          },
+          {
+            "start": 79,
+            "end": 82,
+            "probability": 0.3917,
+            "type": "Other",
+            "normalized_text": "wifi"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Can’t believe it’s already time for The Lifetimes Tour tattoos 🦋 Thank you Berni for taking care of me and my tour crew today ♥️ \n\nTonight we take the infinity stage in Madrid one last time before we wrap up the tour in China, Japan, and Abu Dhabi. Only 8 shows left… https://t.co/0Kkwsd8VE6",
+      "public_metrics": {
+        "retweet_count": 9722,
+        "reply_count": 3209,
+        "like_count": 101935,
+        "quote_count": 296,
+        "bookmark_count": 4309,
+        "impression_count": 9327486
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 36,
+            "end": 53,
+            "probability": 0.7491,
+            "type": "Other",
+            "normalized_text": "The Lifetimes Tour"
+          },
+          {
+            "start": 75,
+            "end": 79,
+            "probability": 0.4663,
+            "type": "Person",
+            "normalized_text": "Berni"
+          },
+          {
+            "start": 169,
+            "end": 174,
+            "probability": 0.974,
+            "type": "Place",
+            "normalized_text": "Madrid"
+          },
+          {
+            "start": 220,
+            "end": 224,
+            "probability": 0.9651,
+            "type": "Place",
+            "normalized_text": "China"
+          },
+          {
+            "start": 227,
+            "end": 231,
+            "probability": 0.9767,
+            "type": "Place",
+            "normalized_text": "Japan"
+          },
+          {
+            "start": 238,
+            "end": 246,
+            "probability": 0.9786,
+            "type": "Place",
+            "normalized_text": "Abu Dhabi"
+          }
+        ],
+        "urls": [
+          {
+            "start": 268,
+            "end": 291,
+            "url": "https://t.co/0Kkwsd8VE6",
+            "expanded_url": "https://x.com/katyperry/status/1988323854654292101/photo/1",
+            "display_url": "pic.x.com/0Kkwsd8VE6",
+            "media_key": "3_1988323843845615617"
+          },
+          {
+            "start": 268,
+            "end": 291,
+            "url": "https://t.co/0Kkwsd8VE6",
+            "expanded_url": "https://x.com/katyperry/status/1988323854654292101/photo/1",
+            "display_url": "pic.x.com/0Kkwsd8VE6",
+            "media_key": "3_1988323843837169664"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "bandaids\nout now\n@Spotify \nhttps://t.co/X01JZu9fJL https://t.co/x5ypP74O8z",
+      "public_metrics": {
+        "retweet_count": 5414,
+        "reply_count": 1599,
+        "like_count": 41309,
+        "quote_count": 121,
+        "bookmark_count": 1020,
+        "impression_count": 765973
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 17,
+            "end": 25,
+            "username": "Spotify",
+            "id": "17230018"
+          }
+        ],
+        "urls": [
+          {
+            "start": 27,
+            "end": 50,
+            "url": "https://t.co/X01JZu9fJL",
+            "expanded_url": "https://Katy.lnk.to/Bandaids/spotify",
+            "display_url": "Katy.lnk.to/Bandaids/spoti…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999039654193188864/U7QVGWOU?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999039654193188864/U7QVGWOU?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Katy Perry - bandaids",
+            "description": "Listen to content by Katy Perry.",
+            "unwound_url": "https://Katy.lnk.to/Bandaids/spotify"
+          },
+          {
+            "start": 51,
+            "end": 74,
+            "url": "https://t.co/x5ypP74O8z",
+            "expanded_url": "https://x.com/katyperry/status/1987227360081641571/video/1",
+            "display_url": "pic.x.com/x5ypP74O8z",
+            "media_key": "13_1987227176895438848"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "singing bandaids live for the first time tonight in Lyon on The Lifetimes Tour wbu https://t.co/FlFq66xXQ7",
+      "public_metrics": {
+        "retweet_count": 8900,
+        "reply_count": 3335,
+        "like_count": 147421,
+        "quote_count": 326,
+        "bookmark_count": 4405,
+        "impression_count": 13050586
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 8,
+            "end": 15,
+            "probability": 0.3983,
+            "type": "Other",
+            "normalized_text": "bandaids"
+          },
+          {
+            "start": 52,
+            "end": 55,
+            "probability": 0.8982,
+            "type": "Place",
+            "normalized_text": "Lyon"
+          },
+          {
+            "start": 60,
+            "end": 77,
+            "probability": 0.8662,
+            "type": "Other",
+            "normalized_text": "The Lifetimes Tour"
+          }
+        ],
+        "urls": [
+          {
+            "start": 83,
+            "end": 106,
+            "url": "https://t.co/FlFq66xXQ7",
+            "expanded_url": "https://x.com/katyperry/status/1986850538995261936/photo/1",
+            "display_url": "pic.x.com/FlFq66xXQ7",
+            "media_key": "3_1986850527255437312"
+          },
+          {
+            "start": 83,
+            "end": 106,
+            "url": "https://t.co/FlFq66xXQ7",
+            "expanded_url": "https://x.com/katyperry/status/1986850538995261936/photo/1",
+            "display_url": "pic.x.com/FlFq66xXQ7",
+            "media_key": "3_1986850527318319108"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "bandaids\nout now\nhttps://t.co/21WmKj8jlL https://t.co/ZqOQjRHGDD",
+      "public_metrics": {
+        "retweet_count": 18712,
+        "reply_count": 5645,
+        "like_count": 130187,
+        "quote_count": 4295,
+        "bookmark_count": 6743,
+        "impression_count": 9603837
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 17,
+            "end": 40,
+            "url": "https://t.co/21WmKj8jlL",
+            "expanded_url": "https://katy.lnk.to/BandaidsVideo",
+            "display_url": "katy.lnk.to/BandaidsVideo",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999611553407213568/jpvRPjbQ?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999611553407213568/jpvRPjbQ?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Katy Perry - Bandaids (Official Video)",
+            "description": "Go to Katy Perry - Bandaids (Official Video).",
+            "unwound_url": "https://katy.lnk.to/BandaidsVideo"
+          },
+          {
+            "start": 41,
+            "end": 64,
+            "url": "https://t.co/ZqOQjRHGDD",
+            "expanded_url": "https://x.com/katyperry/status/1986587629740270045/video/1",
+            "display_url": "pic.x.com/ZqOQjRHGDD",
+            "media_key": "13_1986587308167208962"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "bandaids\nNovember 6\n7pm ET / 4pm PT \nhttps://t.co/78LQ4FezbD https://t.co/jLjenH8E5U",
+      "public_metrics": {
+        "retweet_count": 13309,
+        "reply_count": 4593,
+        "like_count": 99724,
+        "quote_count": 4770,
+        "bookmark_count": 5684,
+        "impression_count": 9548385
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 37,
+            "end": 60,
+            "url": "https://t.co/78LQ4FezbD",
+            "expanded_url": "http://katy.to/presave",
+            "display_url": "katy.to/presave",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001279693727666177/BBN0Dwf_?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001279693727666177/BBN0Dwf_?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Katy Perry - bandaids",
+            "description": "Listen to bandaids by Katy Perry.",
+            "unwound_url": "http://katy.to/presave"
+          },
+          {
+            "start": 61,
+            "end": 84,
+            "url": "https://t.co/jLjenH8E5U",
+            "expanded_url": "https://x.com/katyperry/status/1986101747979518424/video/1",
+            "display_url": "pic.x.com/jLjenH8E5U",
+            "media_key": "13_1986101674415734784"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "bandaids\nNovember 6\nhttps://t.co/78LQ4FezbD https://t.co/LTEFMpgdUJ",
+      "public_metrics": {
+        "retweet_count": 18174,
+        "reply_count": 6235,
+        "like_count": 144353,
+        "quote_count": 5012,
+        "bookmark_count": 4929,
+        "impression_count": 17650890
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 7,
+            "probability": 0.4674,
+            "type": "Other",
+            "normalized_text": "bandaids"
+          }
+        ],
+        "urls": [
+          {
+            "start": 20,
+            "end": 43,
+            "url": "https://t.co/78LQ4FezbD",
+            "expanded_url": "http://katy.to/presave",
+            "display_url": "katy.to/presave",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001279693727666177/BBN0Dwf_?format=jpg&name=orig",
+                "width": 440,
+                "height": 220
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001279693727666177/BBN0Dwf_?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Katy Perry - bandaids",
+            "description": "Listen to bandaids by Katy Perry.",
+            "unwound_url": "http://katy.to/presave"
+          },
+          {
+            "start": 44,
+            "end": 67,
+            "url": "https://t.co/LTEFMpgdUJ",
+            "expanded_url": "https://x.com/katyperry/status/1985739903242813668/photo/1",
+            "display_url": "pic.x.com/LTEFMpgdUJ",
+            "media_key": "3_1985739887577088003"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Is it a…? https://t.co/3aXbdPLcDD",
+      "public_metrics": {
+        "retweet_count": 15772,
+        "reply_count": 7061,
+        "like_count": 369473,
+        "quote_count": 3126,
+        "bookmark_count": 20329,
+        "impression_count": 38472846
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 10,
+            "end": 33,
+            "url": "https://t.co/3aXbdPLcDD",
+            "expanded_url": "https://x.com/katyperry/status/1985040163773587920/photo/1",
+            "display_url": "pic.x.com/3aXbdPLcDD",
+            "media_key": "3_1985040154495696898"
+          },
+          {
+            "start": 10,
+            "end": 33,
+            "url": "https://t.co/3aXbdPLcDD",
+            "expanded_url": "https://x.com/katyperry/status/1985040163773587920/photo/1",
+            "display_url": "pic.x.com/3aXbdPLcDD",
+            "media_key": "3_1985040154483154944"
+          },
+          {
+            "start": 10,
+            "end": 33,
+            "url": "https://t.co/3aXbdPLcDD",
+            "expanded_url": "https://x.com/katyperry/status/1985040163773587920/photo/1",
+            "display_url": "pic.x.com/3aXbdPLcDD",
+            "media_key": "3_1985040154487365632"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

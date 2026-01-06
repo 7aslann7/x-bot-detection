@@ -1,0 +1,229 @@
+{
+  "saved_at": "2025-12-19T01:36:05.614847+00:00",
+  "user": {
+    "id": 14130366,
+    "username": "sundarpichai",
+    "created_at": "2008-03-12 05:51:53+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 5602201,
+      "following_count": 188,
+      "tweet_count": 2571,
+      "listed_count": 11030,
+      "like_count": 1145,
+      "media_count": 322
+    }
+  },
+  "tweets": [
+    {
+      "text": "Gemini 3 Flash is significantly faster and more efficient than 2.5 Pro.\n\nWatch below as 3 Flash generates complex graphics, 3D models, and a web app before the previous generation even finishes processing⚡ https://t.co/MVuMouNRCX",
+      "public_metrics": {
+        "retweet_count": 365,
+        "reply_count": 163,
+        "like_count": 4608,
+        "quote_count": 56,
+        "bookmark_count": 390,
+        "impression_count": 235797
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 206,
+            "end": 229,
+            "url": "https://t.co/MVuMouNRCX",
+            "expanded_url": "https://x.com/sundarpichai/status/2001360295726584072/video/1",
+            "display_url": "pic.x.com/MVuMouNRCX",
+            "media_key": "7_2001360233571262464"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.9583,
+            "type": "Other",
+            "normalized_text": "Gemini 3 Flash"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Read more: https://t.co/FgxR9t6iid",
+      "public_metrics": {
+        "retweet_count": 34,
+        "reply_count": 23,
+        "like_count": 453,
+        "quote_count": 3,
+        "bookmark_count": 29,
+        "impression_count": 62551
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 11,
+            "end": 34,
+            "url": "https://t.co/FgxR9t6iid",
+            "expanded_url": "https://blog.google/products/gemini/gemini-3-flash",
+            "display_url": "blog.google/products/gemin…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001321769383182336/tmjfxaXe?format=jpg&name=orig",
+                "width": 1300,
+                "height": 731
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001321769383182336/tmjfxaXe?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Gemini 3 Flash: frontier intelligence built for speed",
+            "description": "Gemini 3 Flash offers frontier intelligence built for speed at a fraction of the cost.",
+            "unwound_url": "https://blog.google/products/gemini/gemini-3-flash"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We’re back in a Flash ⚡\n\nGemini 3 Flash is our latest model with frontier intelligence built for lightning speed, and pushing the Pareto Frontier of performance and efficiency. It outperforms 2.5 Pro while being 3x faster at a fraction of the cost.\n\nWith this release, Gemini 3’s https://t.co/vTS9nKEZe9",
+      "public_metrics": {
+        "retweet_count": 593,
+        "reply_count": 323,
+        "like_count": 6708,
+        "quote_count": 121,
+        "bookmark_count": 619,
+        "impression_count": 439418
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/vTS9nKEZe9",
+            "expanded_url": "https://x.com/sundarpichai/status/2001326061787942957/photo/1",
+            "display_url": "pic.x.com/vTS9nKEZe9",
+            "media_key": "3_2001326059283976192"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 25,
+            "end": 38,
+            "probability": 0.9206,
+            "type": "Other",
+            "normalized_text": "Gemini 3 Flash"
+          },
+          {
+            "start": 130,
+            "end": 144,
+            "probability": 0.8798,
+            "type": "Other",
+            "normalized_text": "Pareto Frontier"
+          },
+          {
+            "start": 269,
+            "end": 276,
+            "probability": 0.9371,
+            "type": "Other",
+            "normalized_text": "Gemini 3"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Android Emergency Live Video launched. You can now easily share vital visual information with one tap to emergency services so they can assess situations faster and guide you through life-saving steps until help arrives. https://t.co/3rb2MiEIeG",
+      "public_metrics": {
+        "retweet_count": 327,
+        "reply_count": 121,
+        "like_count": 2673,
+        "quote_count": 38,
+        "bookmark_count": 230,
+        "impression_count": 287888
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 221,
+            "end": 244,
+            "url": "https://t.co/3rb2MiEIeG",
+            "expanded_url": "https://blog.google/products/android/emergency-live-video/",
+            "display_url": "blog.google/products/andro…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001638441931681792/pmciChFY?format=jpg&name=orig",
+                "width": 1300,
+                "height": 731
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001638441931681792/pmciChFY?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Share live video with emergency services to get the help you need",
+            "description": "During an emergency call or text, a dispatcher can send a request to your Android phone to share live video.",
+            "unwound_url": "https://blog.google/products/android/emergency-live-video/"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 21,
+            "probability": 0.7577,
+            "type": "Other",
+            "normalized_text": "Android Emergency Live"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Congrats to champion @LandoNorris and to @OscarPiastri and @McLarenF1 on an incredible season! https://t.co/t16fb7yDyI",
+      "public_metrics": {
+        "retweet_count": 240,
+        "reply_count": 110,
+        "like_count": 5596,
+        "quote_count": 13,
+        "bookmark_count": 58,
+        "impression_count": 259007
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 95,
+            "end": 118,
+            "url": "https://t.co/t16fb7yDyI",
+            "expanded_url": "https://twitter.com/F1/status/1997675056730706156",
+            "display_url": "x.com/F1/status/1997…"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 21,
+            "end": 33,
+            "username": "LandoNorris",
+            "id": "516464106"
+          },
+          {
+            "start": 41,
+            "end": 54,
+            "username": "OscarPiastri",
+            "id": "729748572405694464"
+          },
+          {
+            "start": 59,
+            "end": 69,
+            "username": "McLarenF1",
+            "id": "24871896"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "saved_at": "2025-12-18T17:27:51.611527+00:00",
+  "user": {
+    "id": 19397785,
+    "username": "Oprah",
+    "created_at": "2009-01-23 15:18:34+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 35167942,
+      "following_count": 286,
+      "tweet_count": 13581,
+      "listed_count": 75627,
+      "like_count": 260,
+      "media_count": 1000
+    }
+  },
+  "tweets": [
+    {
+      "text": "@ ava you sure made us wait long enough  # Nova #QueenSugar",
+      "public_metrics": {
+        "retweet_count": 4608,
+        "reply_count": 14842,
+        "like_count": 5968,
+        "quote_count": 196,
+        "bookmark_count": 103,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 2,
+            "end": 4,
+            "probability": 0.5112,
+            "type": "Other",
+            "normalized_text": "ava"
+          },
+          {
+            "start": 43,
+            "end": 46,
+            "probability": 0.8671,
+            "type": "Other",
+            "normalized_text": "Nova"
+          },
+          {
+            "start": 49,
+            "end": 58,
+            "probability": 0.7873,
+            "type": "Other",
+            "normalized_text": "QueenSugar"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 48,
+            "end": 59,
+            "tag": "QueenSugar"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "“All  I do is regard you Darla”. I think Ralph Angel has been pretty understanding about the ex . #QueenSugar",
+      "public_metrics": {
+        "retweet_count": 784,
+        "reply_count": 3367,
+        "like_count": 2062,
+        "quote_count": 70,
+        "bookmark_count": 53,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 25,
+            "end": 29,
+            "probability": 0.6936,
+            "type": "Other",
+            "normalized_text": "Darla"
+          },
+          {
+            "start": 41,
+            "end": 51,
+            "probability": 0.814,
+            "type": "Person",
+            "normalized_text": "Ralph Angel"
+          },
+          {
+            "start": 99,
+            "end": 108,
+            "probability": 0.7527,
+            "type": "Other",
+            "normalized_text": "QueenSugar"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 98,
+            "end": 109,
+            "tag": "QueenSugar"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "#QueenSugar Finale tonight at 8|9c on @OWNTV!! https://t.co/cd2ezhGJGN",
+      "public_metrics": {
+        "retweet_count": 693,
+        "reply_count": 1,
+        "like_count": 1520,
+        "quote_count": 63,
+        "bookmark_count": 33,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 38,
+            "end": 44,
+            "username": "OWNTV",
+            "id": "182161200"
+          }
+        ],
+        "urls": [
+          {
+            "start": 47,
+            "end": 70,
+            "url": "https://t.co/cd2ezhGJGN",
+            "expanded_url": "https://time.com/6235587/queen-sugar-finale-legacy/",
+            "display_url": "time.com/6235587/queen-…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999615200673017866/lW6oBhcB?format=jpg&name=orig",
+                "width": 1200,
+                "height": 628
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999615200673017866/lW6oBhcB?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "How 'Queen Sugar' Revolutionized TV—On and Off the Screen",
+            "description": "After seven seasons, the beloved OWN series is coming to an end, leaving a remarkable legacy",
+            "unwound_url": "https://time.com/6235587/queen-sugar-finale-legacy/"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 1,
+            "end": 10,
+            "probability": 0.775,
+            "type": "Other",
+            "normalized_text": "QueenSugar"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 11,
+            "tag": "QueenSugar"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "It’s time for @Oprah’s Favorite Things! Whatever gift you choose, let the message behind it be: “I appreciate you. I see you. You matter to me.” Click here for the complete list: https://t.co/hnLfCjo3O3 https://t.co/IvUZeM36Wi",
+      "public_metrics": {
+        "retweet_count": 823,
+        "reply_count": 0,
+        "like_count": 2223,
+        "quote_count": 180,
+        "bookmark_count": 79,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 14,
+            "end": 20,
+            "username": "Oprah",
+            "id": "19397785"
+          }
+        ],
+        "urls": [
+          {
+            "start": 179,
+            "end": 202,
+            "url": "https://t.co/hnLfCjo3O3",
+            "expanded_url": "https://www.oprahdaily.com/life/a41652152/oprahs-favorite-things-2022/",
+            "display_url": "oprahdaily.com/life/a41652152…"
+          },
+          {
+            "start": 203,
+            "end": 226,
+            "url": "https://t.co/IvUZeM36Wi",
+            "expanded_url": "https://x.com/Oprah/status/1587423523726843906/photo/1",
+            "display_url": "pic.x.com/IvUZeM36Wi",
+            "media_key": "3_1587423333959729153"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "We created a place to gather stories of Black women that honor our identity, beauty, and humanity through the lens of our hair. I hope you can join us on this wondrous world of our hair!",
+      "public_metrics": {
+        "retweet_count": 178,
+        "reply_count": 0,
+        "like_count": 983,
+        "quote_count": 28,
+        "bookmark_count": 15,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "The first two episodes of #TheHairTales, executive produced by @TraceeEllisRoss, @MichaelaangelaD, @OnyxCollective, culture house Media, and me, are available right now on @hulu and also air tonight at 9|8c on @OWNTV. https://t.co/QjdAjowyJy",
+      "public_metrics": {
+        "retweet_count": 575,
+        "reply_count": 1,
+        "like_count": 2351,
+        "quote_count": 103,
+        "bookmark_count": 55,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 63,
+            "end": 79,
+            "username": "TraceeEllisRoss",
+            "id": "104299103"
+          },
+          {
+            "start": 81,
+            "end": 97,
+            "username": "MichaelaangelaD",
+            "id": "73716850"
+          },
+          {
+            "start": 99,
+            "end": 114,
+            "username": "OnyxCollective",
+            "id": "1384143863497981953"
+          },
+          {
+            "start": 172,
+            "end": 177,
+            "username": "hulu",
+            "id": "15033883"
+          },
+          {
+            "start": 210,
+            "end": 216,
+            "username": "OWNTV",
+            "id": "182161200"
+          }
+        ],
+        "urls": [
+          {
+            "start": 218,
+            "end": 241,
+            "url": "https://t.co/QjdAjowyJy",
+            "expanded_url": "https://x.com/Oprah/status/1583839374277750787/video/1",
+            "display_url": "pic.x.com/QjdAjowyJy",
+            "media_key": "7_1583839287451213824"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 27,
+            "end": 38,
+            "probability": 0.9705,
+            "type": "Other",
+            "normalized_text": "TheHairTales"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 26,
+            "end": 39,
+            "tag": "TheHairTales"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Which is why I’m sitting down with Stacey to speak with her about why she’s running for governor and how we can write the next greatest chapter in Georgia’s history. RSVP at https://t.co/VvZX2WqQ2A. Hope y’all can join us!",
+      "public_metrics": {
+        "retweet_count": 233,
+        "reply_count": 0,
+        "like_count": 832,
+        "quote_count": 47,
+        "bookmark_count": 6,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 174,
+            "end": 197,
+            "url": "https://t.co/VvZX2WqQ2A",
+            "expanded_url": "http://staceyabrams.com/oprah",
+            "display_url": "staceyabrams.com/oprah",
+            "status": 404,
+            "unwound_url": "https://www.staceyabrams.com/oprah"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 35,
+            "end": 40,
+            "probability": 0.7822,
+            "type": "Person",
+            "normalized_text": "Stacey"
+          },
+          {
+            "start": 147,
+            "end": 153,
+            "probability": 0.9627,
+            "type": "Place",
+            "normalized_text": "Georgia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Leadership is about empathy. It’s about having the ability to relate to and connect with people for the purpose of inspiring and empowering their lives. And @staceyabrams is exactly the type of leader we need to guide the people of Georgia. https://t.co/o6Acn8A3xo",
+      "public_metrics": {
+        "retweet_count": 1196,
+        "reply_count": 1,
+        "like_count": 4231,
+        "quote_count": 303,
+        "bookmark_count": 39,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 157,
+            "end": 170,
+            "username": "staceyabrams",
+            "id": "216065430"
+          }
+        ],
+        "urls": [
+          {
+            "start": 241,
+            "end": 264,
+            "url": "https://t.co/o6Acn8A3xo",
+            "expanded_url": "https://x.com/Oprah/status/1582872910972473345/photo/1",
+            "display_url": "pic.x.com/o6Acn8A3xo",
+            "media_key": "3_1582872894358577152"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 232,
+            "end": 238,
+            "probability": 0.9818,
+            "type": "Place",
+            "normalized_text": "Georgia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Join us now! https://t.co/64f5SwBOsS",
+      "public_metrics": {
+        "retweet_count": 427,
+        "reply_count": 0,
+        "like_count": 498,
+        "quote_count": 15,
+        "bookmark_count": 5,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 13,
+            "end": 36,
+            "url": "https://t.co/64f5SwBOsS",
+            "expanded_url": "https://twitter.com/OprahDaily/status/1579968850564554752",
+            "display_url": "x.com/OprahDaily/sta…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Book lovers unite! I’m excited to join our forever First Lady @MichelleObama on her #TheLightWeCarry Tour in Los Angeles on December 13 to discuss her new book. Head to https://t.co/vNBXLE8V0q for tickets and hope to see you there 📖 https://t.co/3nOJr7rigS",
+      "public_metrics": {
+        "retweet_count": 719,
+        "reply_count": 0,
+        "like_count": 2180,
+        "quote_count": 109,
+        "bookmark_count": 24,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 62,
+            "end": 76,
+            "username": "MichelleObama",
+            "id": "409486555"
+          }
+        ],
+        "urls": [
+          {
+            "start": 169,
+            "end": 192,
+            "url": "https://t.co/vNBXLE8V0q",
+            "expanded_url": "http://michelleobamabooks.com",
+            "display_url": "michelleobamabooks.com"
+          },
+          {
+            "start": 233,
+            "end": 256,
+            "url": "https://t.co/3nOJr7rigS",
+            "expanded_url": "https://x.com/Oprah/status/1577659065559384065/photo/1",
+            "display_url": "pic.x.com/3nOJr7rigS",
+            "media_key": "3_1577659017278668804"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 51,
+            "end": 60,
+            "probability": 0.4213,
+            "type": "Other",
+            "normalized_text": "First Lady"
+          },
+          {
+            "start": 85,
+            "end": 104,
+            "probability": 0.7219,
+            "type": "Other",
+            "normalized_text": "TheLightWeCarry Tour"
+          },
+          {
+            "start": 109,
+            "end": 119,
+            "probability": 0.7286,
+            "type": "Place",
+            "normalized_text": "Los Angeles"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 84,
+            "end": 100,
+            "tag": "TheLightWeCarry"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

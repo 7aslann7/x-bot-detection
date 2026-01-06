@@ -1,0 +1,99 @@
+{
+  "saved_at": "2025-12-21T03:43:13.336529+00:00",
+  "user": {
+    "id": 3299372399,
+    "username": "Botgle",
+    "created_at": "2015-05-26 15:02:31+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 1578,
+      "following_count": 2768,
+      "tweet_count": 141273,
+      "listed_count": 66,
+      "like_count": 79197,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "That's it folks, thanks for the memories! 👋🏼",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 3,
+        "like_count": 31,
+        "quote_count": 5,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "Next game in 6 hours! 🎇",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 1,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "GAME OVER! SCORES:\n@muffinista: 17 🎯\n@sadgaytechno: 17 🌈",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 3,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 19,
+            "end": 30,
+            "username": "muffinista",
+            "id": "1636073637957492736"
+          },
+          {
+            "start": 37,
+            "end": 50,
+            "username": "sadgaytechno",
+            "id": "193000769"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Warning! Just 3 minutes left\nＥ　Ｌ　Ｅ　Ｇ　\nＴ　Ｕ　Ｓ　Ｇ　\nＴ　Ｏ　Ｓ　Ｔ　\nＯ　Ｅ　Ｅ　Ｍ　\n\n😸",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "nl"
+    },
+    {
+      "text": "The timer is started! 8 minutes to play!\nＥ　Ｌ　Ｅ　Ｇ　\nＴ　Ｕ　Ｓ　Ｇ　\nＴ　Ｏ　Ｓ　Ｔ　\nＯ　Ｅ　Ｅ　Ｍ　\n\n☀",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "saved_at": "2025-12-21T20:37:00.392274+00:00",
+  "user": {
+    "id": 823346733367193600,
+    "username": "TwinPeaksBot",
+    "created_at": "2017-01-23 01:48:53+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 191,
+      "following_count": 29,
+      "tweet_count": 1577,
+      "listed_count": 11,
+      "like_count": 12,
+      "media_count": 1569
+    }
+  },
+  "tweets": [
+    {
+      "text": "Wed Jun 06 2018 #SF #SFTwinPeaks #SFTimelapse https://t.co/LHNz4Hnipr",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 4,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 21,
+            "end": 31,
+            "probability": 0.4175,
+            "type": "Organization",
+            "normalized_text": "SFTwinPeaks"
+          },
+          {
+            "start": 34,
+            "end": 44,
+            "probability": 0.5784,
+            "type": "Other",
+            "normalized_text": "SFTimelapse"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 16,
+            "end": 19,
+            "tag": "SF"
+          },
+          {
+            "start": 20,
+            "end": 32,
+            "tag": "SFTwinPeaks"
+          },
+          {
+            "start": 33,
+            "end": 45,
+            "tag": "SFTimelapse"
+          }
+        ],
+        "urls": [
+          {
+            "start": 46,
+            "end": 69,
+            "url": "https://t.co/LHNz4Hnipr",
+            "expanded_url": "https://x.com/TwinPeaksBot/status/1004609330362978304/video/1",
+            "display_url": "pic.x.com/LHNz4Hnipr",
+            "media_key": "7_1004609316798672896"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Sunrise Wed Jun 06 2018 #SF #SFTwinPeaks #SFTimelapse https://t.co/qqEwwKRv9t",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 25,
+            "end": 26,
+            "probability": 0.335,
+            "type": "Other",
+            "normalized_text": "SF"
+          },
+          {
+            "start": 29,
+            "end": 39,
+            "probability": 0.3822,
+            "type": "Other",
+            "normalized_text": "SFTwinPeaks"
+          },
+          {
+            "start": 42,
+            "end": 52,
+            "probability": 0.5801,
+            "type": "Other",
+            "normalized_text": "SFTimelapse"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 24,
+            "end": 27,
+            "tag": "SF"
+          },
+          {
+            "start": 28,
+            "end": 40,
+            "tag": "SFTwinPeaks"
+          },
+          {
+            "start": 41,
+            "end": 53,
+            "tag": "SFTimelapse"
+          }
+        ],
+        "urls": [
+          {
+            "start": 54,
+            "end": 77,
+            "url": "https://t.co/qqEwwKRv9t",
+            "expanded_url": "https://x.com/TwinPeaksBot/status/1004383505977970689/video/1",
+            "display_url": "pic.x.com/qqEwwKRv9t",
+            "media_key": "7_1004383497119662080"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Tue Jun 05 2018 #SF #SFTwinPeaks #SFTimelapse https://t.co/egyXTKbZak",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 21,
+            "end": 31,
+            "probability": 0.3723,
+            "type": "Other",
+            "normalized_text": "SFTwinPeaks"
+          },
+          {
+            "start": 34,
+            "end": 44,
+            "probability": 0.5839,
+            "type": "Other",
+            "normalized_text": "SFTimelapse"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 16,
+            "end": 19,
+            "tag": "SF"
+          },
+          {
+            "start": 20,
+            "end": 32,
+            "tag": "SFTwinPeaks"
+          },
+          {
+            "start": 33,
+            "end": 45,
+            "tag": "SFTimelapse"
+          }
+        ],
+        "urls": [
+          {
+            "start": 46,
+            "end": 69,
+            "url": "https://t.co/egyXTKbZak",
+            "expanded_url": "https://x.com/TwinPeaksBot/status/1004246288156712960/video/1",
+            "display_url": "pic.x.com/egyXTKbZak",
+            "media_key": "7_1004246280749531136"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Sunrise Tue Jun 05 2018 #SF #SFTwinPeaks #SFTimelapse https://t.co/xrdC9lKcRz",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.7254,
+            "type": "Other",
+            "normalized_text": "Sunrise"
+          },
+          {
+            "start": 29,
+            "end": 39,
+            "probability": 0.421,
+            "type": "Other",
+            "normalized_text": "SFTwinPeaks"
+          },
+          {
+            "start": 42,
+            "end": 52,
+            "probability": 0.6053,
+            "type": "Other",
+            "normalized_text": "SFTimelapse"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 24,
+            "end": 27,
+            "tag": "SF"
+          },
+          {
+            "start": 28,
+            "end": 40,
+            "tag": "SFTwinPeaks"
+          },
+          {
+            "start": 41,
+            "end": 53,
+            "tag": "SFTimelapse"
+          }
+        ],
+        "urls": [
+          {
+            "start": 54,
+            "end": 77,
+            "url": "https://t.co/xrdC9lKcRz",
+            "expanded_url": "https://x.com/TwinPeaksBot/status/1004020999409418240/video/1",
+            "display_url": "pic.x.com/xrdC9lKcRz",
+            "media_key": "7_1004020993998782465"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Sunset Mon Jun 04 2018 #SF #SFTwinPeaks #SFTimelapse https://t.co/tjGbuprDFf",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 4,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 28,
+            "end": 38,
+            "probability": 0.3898,
+            "type": "Other",
+            "normalized_text": "SFTwinPeaks"
+          },
+          {
+            "start": 41,
+            "end": 51,
+            "probability": 0.5567,
+            "type": "Other",
+            "normalized_text": "SFTimelapse"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 23,
+            "end": 26,
+            "tag": "SF"
+          },
+          {
+            "start": 27,
+            "end": 39,
+            "tag": "SFTwinPeaks"
+          },
+          {
+            "start": 40,
+            "end": 52,
+            "tag": "SFTimelapse"
+          }
+        ],
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/tjGbuprDFf",
+            "expanded_url": "https://x.com/TwinPeaksBot/status/1003880057629126656/video/1",
+            "display_url": "pic.x.com/tjGbuprDFf",
+            "media_key": "7_1003880045998366722"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

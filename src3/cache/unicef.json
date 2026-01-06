@@ -1,0 +1,224 @@
+{
+  "saved_at": "2025-12-19T01:04:02.236017+00:00",
+  "user": {
+    "id": 33933259,
+    "username": "UNICEF",
+    "created_at": "2009-04-21 15:16:12+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 8730085,
+      "following_count": 808,
+      "tweet_count": 61976,
+      "listed_count": 25123,
+      "like_count": 25563,
+      "media_count": 24720
+    }
+  },
+  "tweets": [
+    {
+      "text": "Children who are forced to migrate because of conflict, poverty and climate change often face additional danger and discrimination on their journey.\n\nThis #MigrantsDay, join us in sharing this message widely: every child - no matter who or where they are - has the right to https://t.co/Y1Uq7Kqq5X",
+      "public_metrics": {
+        "retweet_count": 142,
+        "reply_count": 39,
+        "like_count": 342,
+        "quote_count": 7,
+        "bookmark_count": 16,
+        "impression_count": 11663
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 155,
+            "end": 167,
+            "tag": "MigrantsDay"
+          }
+        ],
+        "urls": [
+          {
+            "start": 274,
+            "end": 297,
+            "url": "https://t.co/Y1Uq7Kqq5X",
+            "expanded_url": "https://x.com/UNICEF/status/2001517849936891947/photo/1",
+            "display_url": "pic.x.com/Y1Uq7Kqq5X",
+            "media_key": "3_2001517847378276352"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Rising conflict. Climate shocks. Funding shortfalls.\n\nTogether, these converging crises are threatening children’s livelihoods and our shared future.\n\nThe urgency for action has never been greater. #ForEveryChild https://t.co/cltiad6jbz",
+      "public_metrics": {
+        "retweet_count": 39,
+        "reply_count": 8,
+        "like_count": 105,
+        "quote_count": 1,
+        "bookmark_count": 4,
+        "impression_count": 5685
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 198,
+            "end": 212,
+            "tag": "ForEveryChild"
+          }
+        ],
+        "urls": [
+          {
+            "start": 213,
+            "end": 236,
+            "url": "https://t.co/cltiad6jbz",
+            "expanded_url": "https://x.com/UNICEF/status/2001382113224826940/photo/1",
+            "display_url": "pic.x.com/cltiad6jbz",
+            "media_key": "3_2001382109823254530"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Brutal winter rains in Gaza are worsening the hygiene and health situation for children and families.\n\nWith poor sanitation, overcrowding and limited access to safe water, diseases can spread rapidly and disproportionately affect young children. Malnourished children are https://t.co/DAAEXeO58r",
+      "public_metrics": {
+        "retweet_count": 869,
+        "reply_count": 192,
+        "like_count": 1164,
+        "quote_count": 52,
+        "bookmark_count": 70,
+        "impression_count": 36359
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 272,
+            "end": 295,
+            "url": "https://t.co/DAAEXeO58r",
+            "expanded_url": "https://x.com/UNICEF/status/2001336621875056894/video/1",
+            "display_url": "pic.x.com/DAAEXeO58r",
+            "media_key": "7_2001335521889374208"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 23,
+            "end": 26,
+            "probability": 0.9809,
+            "type": "Place",
+            "normalized_text": "Gaza"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The change starts in the classroom.\n\nWith UNICEF’s support, this is how adolescents in Mali are breaking taboos around menstruation and helping girls stay in school. #GirlGoals \nhttps://t.co/SZ0J2qHj64",
+      "public_metrics": {
+        "retweet_count": 26,
+        "reply_count": 11,
+        "like_count": 72,
+        "quote_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 4998
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 166,
+            "end": 176,
+            "tag": "GirlGoals"
+          }
+        ],
+        "urls": [
+          {
+            "start": 178,
+            "end": 201,
+            "url": "https://t.co/SZ0J2qHj64",
+            "expanded_url": "https://unicef.link/4j0AZC1",
+            "display_url": "unicef.link/4j0AZC1",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001291912725110785/tQjn-LWp?format=jpg&name=orig",
+                "width": 1440,
+                "height": 960
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001291912725110785/tQjn-LWp?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Making schools more welcoming for girls",
+            "description": "Like Coumba and Issa, Adolescents in Mali are becoming champions of menstrual hygiene through education and empowerment.",
+            "unwound_url": "https://www.unicef.org/mali/en/stories/making-schools-more-welcoming-girls"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 42,
+            "end": 47,
+            "probability": 0.8489,
+            "type": "Organization",
+            "normalized_text": "UNICEF"
+          },
+          {
+            "start": 87,
+            "end": 90,
+            "probability": 0.9357,
+            "type": "Place",
+            "normalized_text": "Mali"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Conflict.\nDisplacement.\nPublic health emergencies.\nDisasters.\n\nChildren’s lives are being shaped by forces far beyond their control.\n\nUNICEF is calling for predictable, flexible and multi-year funding to help every child survive, be safe and thrive. https://t.co/4vGqndWuVr",
+      "public_metrics": {
+        "retweet_count": 38,
+        "reply_count": 10,
+        "like_count": 103,
+        "quote_count": 2,
+        "bookmark_count": 5,
+        "impression_count": 5521
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 250,
+            "end": 273,
+            "url": "https://t.co/4vGqndWuVr",
+            "expanded_url": "https://unicef.link/4ovC1a3",
+            "display_url": "unicef.link/4ovC1a3",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001216038764007427/ltwgrJv9?format=jpg&name=orig",
+                "width": 1440,
+                "height": 960
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001216038764007427/ltwgrJv9?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Humanitarian Action for Children Appeal",
+            "description": "UNICEF is working to reach the most vulnerable children and families with life-saving support",
+            "unwound_url": "https://www.unicef.org/appeals?utm_source=twitter&utm_medium=organic-en&utm_campaign=hac-2026-en"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 134,
+            "end": 139,
+            "probability": 0.8761,
+            "type": "Organization",
+            "normalized_text": "UNICEF"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

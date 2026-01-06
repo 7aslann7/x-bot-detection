@@ -1,0 +1,262 @@
+{
+  "saved_at": "2025-12-18T23:03:11.687577+00:00",
+  "user": {
+    "id": 5988062,
+    "username": "TheEconomist",
+    "created_at": "2007-05-12 13:04:50+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 25751479,
+      "following_count": 150,
+      "tweet_count": 439456,
+      "listed_count": 118596,
+      "like_count": 153,
+      "media_count": 87886
+    }
+  },
+  "tweets": [
+    {
+      "text": "As you sweat over preparing Christmas dinner for a mere 12 or even 20 guests, spare a thought for Gary Thomas. He is responsible for feeding 10,000-odd people a day. Here’s how he does it https://t.co/dwDq1nuojs",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 3,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1317
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 98,
+            "end": 108,
+            "probability": 0.9534,
+            "type": "Person",
+            "normalized_text": "Gary Thomas"
+          }
+        ],
+        "urls": [
+          {
+            "start": 188,
+            "end": 211,
+            "url": "https://t.co/dwDq1nuojs",
+            "expanded_url": "https://www.economist.com/interactive/christmas-specials/2025/12/18/the-titanic-task-of-catering-on-cruise-ships?taid=69448799bed1aa0001612188&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "economist.com/interactive/ch…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001789750227648512/xx09K26e?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001789750227648512/xx09K26e?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "The titanic task of catering on cruise ships",
+            "description": "How to spend $1.5m on ingredients",
+            "unwound_url": "https://www.economist.com/interactive/christmas-specials/2025/12/18/the-titanic-task-of-catering-on-cruise-ships?taid=69448799bed1aa0001612188&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "In the coming year, innovation and entrepreneurship will continue to suffer as a consequence of Donald Trump’s university funding cuts and immigration restrictions https://t.co/4RwxDZkQgB\n\nIllustration: Alex Merto https://t.co/RDqhtRHB8c",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 2,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1393
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 96,
+            "end": 107,
+            "probability": 0.975,
+            "type": "Person",
+            "normalized_text": "Donald Trump"
+          },
+          {
+            "start": 203,
+            "end": 212,
+            "probability": 0.9545,
+            "type": "Person",
+            "normalized_text": "Alex Merto"
+          }
+        ],
+        "urls": [
+          {
+            "start": 164,
+            "end": 187,
+            "url": "https://t.co/4RwxDZkQgB",
+            "expanded_url": "http://econ.st/3L4ThW7",
+            "display_url": "econ.st/3L4ThW7",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001789745479794688/Geuom2WT?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001789745479794688/Geuom2WT?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "The Trump administration is undermining American soft power",
+            "description": "Donald Trump’s policies on foreign students are harming America’s universities. Innovation and entrepreneurship will also suffer as a consequence",
+            "unwound_url": "https://www.economist.com/the-world-ahead/2025/11/12/the-trump-administration-is-undermining-american-soft-power?taid=5960c4ae-6455-489c-9221-c4eb9d94b969&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          },
+          {
+            "start": 214,
+            "end": 237,
+            "url": "https://t.co/RDqhtRHB8c",
+            "expanded_url": "https://x.com/TheEconomist/status/2001789743542014184/photo/1",
+            "display_url": "pic.x.com/RDqhtRHB8c",
+            "media_key": "3_2001789740597555200"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "For years, America’s economy rewarded the footloose. But now, as the once rock-solid labour market softens, it is job-hoppers that are struggling https://t.co/cyZUQAVgzh",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 7482
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 11,
+            "end": 17,
+            "probability": 0.9059,
+            "type": "Place",
+            "normalized_text": "America"
+          }
+        ],
+        "urls": [
+          {
+            "start": 146,
+            "end": 169,
+            "url": "https://t.co/cyZUQAVgzh",
+            "expanded_url": "https://www.economist.com/finance-and-economics/2025/07/22/want-higher-pay-stay-in-your-job?taid=694482ccf971c500019ad44e&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter",
+            "display_url": "economist.com/finance-and-ec…",
+            "status": 200,
+            "title": "Want higher pay? Stay in your job",
+            "description": "America’s cooling labour market is bad news for those who move about",
+            "unwound_url": "https://www.economist.com/finance-and-economics/2025/07/22/want-higher-pay-stay-in-your-job?taid=694482ccf971c500019ad44e&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Britons’ trust in their judicial system has dropped sharply this past year, an effect compounded by the rise of the populist-right Reform UK https://t.co/bvRDYS2aVb",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 3,
+        "like_count": 3,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8828
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 138,
+            "end": 139,
+            "probability": 0.919,
+            "type": "Place",
+            "normalized_text": "UK"
+          }
+        ],
+        "urls": [
+          {
+            "start": 141,
+            "end": 164,
+            "url": "https://t.co/bvRDYS2aVb",
+            "expanded_url": "https://www.economist.com/britain/2025/12/18/trust-in-britains-judicial-system-and-police-has-plunged?taid=69448078bed1aa00016120a0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+            "display_url": "economist.com/britain/2025/1…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001782094062551040/pj_0GGF-?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001782094062551040/pj_0GGF-?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Trust in Britain’s judicial system and police has plunged",
+            "description": "Particularly among Reform UK voters",
+            "unwound_url": "https://www.economist.com/britain/2025/12/18/trust-in-britains-judicial-system-and-police-has-plunged?taid=69448078bed1aa00016120a0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Indian users are already shaping how the most popular AI models develop. The country’s firms are especially adept at designing services for a varied audience https://t.co/w7znbnq15U",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 4,
+        "like_count": 6,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 10288
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 54,
+            "end": 55,
+            "probability": 0.5674,
+            "type": "Organization",
+            "normalized_text": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "start": 158,
+            "end": 181,
+            "url": "https://t.co/w7znbnq15U",
+            "expanded_url": "https://www.economist.com/leaders/2025/09/18/india-could-be-a-different-kind-of-ai-superpower?taid=69447e1cbed1aa0001612074&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter",
+            "display_url": "economist.com/leaders/2025/0…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001779602767708161/a7xcdRhT?format=jpg&name=orig",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001779602767708161/a7xcdRhT?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "India could be a different kind of AI superpower",
+            "description": "It won’t look like America or China. It could still be a winner",
+            "unwound_url": "https://www.economist.com/leaders/2025/09/18/india-could-be-a-different-kind-of-ai-superpower?taid=69447e1cbed1aa0001612074&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "saved_at": "2025-12-21T23:01:59.548966+00:00",
+  "user": {
+    "id": 2946240832,
+    "username": "acrotowne",
+    "created_at": "2014-12-28 18:19:51+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 195,
+      "following_count": 233,
+      "tweet_count": 11604,
+      "listed_count": 16,
+      "like_count": 1,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "Acrotowne is going down for a bit! It will be back in due time, sporting some new features and improved gameplay. 😎🤞",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 8,
+            "probability": 0.7358,
+            "type": "Other",
+            "normalized_text": "Acrotowne"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The acronym for this round is:\n\nASD\n\nDM your entries to me. At least 2 more entries needed! ˋ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 32,
+            "end": 34,
+            "probability": 0.5589,
+            "type": "Other",
+            "normalized_text": "ASD"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The acronym for this round is:\n\nASD\n\nDM your entries to me. At least 2 more entries needed! ʽ",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 32,
+            "end": 34,
+            "probability": 0.5589,
+            "type": "Other",
+            "normalized_text": "ASD"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "New #acrotowne starting! ˾\nDM your entries to me.\nThe acronym for this round is:\n\nASD",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 4,
+            "end": 14,
+            "tag": "acrotowne"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Game over! Thanks for playing. Next round starts 3 hours from now. 😁 ˳",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": null,
+      "lang": "en"
+    }
+  ]
+}

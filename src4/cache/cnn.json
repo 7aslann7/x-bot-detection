@@ -1,0 +1,247 @@
+{
+  "saved_at": "2025-12-18T21:59:00.426123+00:00",
+  "user": {
+    "id": 759251,
+    "username": "CNN",
+    "created_at": "2007-02-09 00:35:02+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 60898868,
+      "following_count": 1051,
+      "tweet_count": 425501,
+      "listed_count": 153898,
+      "like_count": 1325,
+      "media_count": 190738
+    }
+  },
+  "tweets": [
+    {
+      "text": "Investigators believe they have identified a suspect in the Brown University shooting, two law enforcement officials said. \n\nFollow live updates: https://t.co/ufHvsUeavI https://t.co/HUTxqYTg78",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 17,
+        "like_count": 26,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7372
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 60,
+            "end": 75,
+            "probability": 0.9373,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          }
+        ],
+        "urls": [
+          {
+            "start": 146,
+            "end": 169,
+            "url": "https://t.co/ufHvsUeavI",
+            "expanded_url": "https://cnn.it/3Y2Ok32",
+            "display_url": "cnn.it/3Y2Ok32",
+            "unwound_url": "https://www.cnn.com/us/live-news/brown-university-shooting-suspect-12-18-25?post-id=cmjbuinju00003b6qk43cff5p&Date=20251218&Profile=CNN&utm_content=1766094861&utm_medium=social&utm_source=twitter"
+          },
+          {
+            "start": 170,
+            "end": 193,
+            "url": "https://t.co/HUTxqYTg78",
+            "expanded_url": "https://x.com/CNN/status/2001773093170131147/photo/1",
+            "display_url": "pic.x.com/HUTxqYTg78",
+            "media_key": "3_2001773072315981824"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Exclusive: Inside the Justice Department's race to redact some Epstein files before Friday's release deadline https://t.co/t34pGUaHTx",
+      "public_metrics": {
+        "retweet_count": 101,
+        "reply_count": 110,
+        "like_count": 249,
+        "quote_count": 13,
+        "bookmark_count": 31,
+        "impression_count": 74560
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 63,
+            "end": 69,
+            "probability": 0.944,
+            "type": "Person",
+            "normalized_text": "Epstein"
+          }
+        ],
+        "urls": [
+          {
+            "start": 110,
+            "end": 133,
+            "url": "https://t.co/t34pGUaHTx",
+            "expanded_url": "https://cnn.it/4p0QlaU",
+            "display_url": "cnn.it/4p0QlaU",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001755911568719872/4TWkpXcU?format=jpg&name=orig",
+                "width": 800,
+                "height": 450
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001755911568719872/4TWkpXcU?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Exclusive: Frustration mounts at Justice Department as it races to redact some Epstein files, sources say | CNN Politics",
+            "description": "Frustration is mounting inside the Justice Department as it races to redact thousands of pages of files related to Jeffrey Epstein before they must be released Friday, multiple sources familiar with the process told CNN.",
+            "unwound_url": "https://www.cnn.com/2025/12/18/politics/epstein-documents-redaction-process?Date=20251218&Profile=CNN&utm_content=1766090719&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Police are investigating potential ties between the Brown University shooting and the killing of an MIT professor. Follow live updates. https://t.co/7itz9JU3xi https://t.co/gfiv2L0l6j",
+      "public_metrics": {
+        "retweet_count": 174,
+        "reply_count": 90,
+        "like_count": 592,
+        "quote_count": 26,
+        "bookmark_count": 65,
+        "impression_count": 145665
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 52,
+            "end": 67,
+            "probability": 0.9602,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          },
+          {
+            "start": 100,
+            "end": 102,
+            "probability": 0.7799,
+            "type": "Organization",
+            "normalized_text": "MIT"
+          }
+        ],
+        "urls": [
+          {
+            "start": 136,
+            "end": 159,
+            "url": "https://t.co/7itz9JU3xi",
+            "expanded_url": "https://cnn.it/4j8qLj0",
+            "display_url": "cnn.it/4j8qLj0",
+            "unwound_url": "https://www.cnn.com/us/live-news/brown-university-shooting-suspect-12-18-25?post-id=cmjbrze4d00003b6qnal1uwy2"
+          },
+          {
+            "start": 160,
+            "end": 183,
+            "url": "https://t.co/gfiv2L0l6j",
+            "expanded_url": "https://x.com/CNN/status/2001737185817506282/photo/1",
+            "display_url": "pic.x.com/gfiv2L0l6j",
+            "media_key": "3_2001737164921413632"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Kennedy Center board votes to rename the longtime performing arts venue the \"Trump Kennedy Center.\" https://t.co/YqS1QHlrX7",
+      "public_metrics": {
+        "retweet_count": 29,
+        "reply_count": 243,
+        "like_count": 137,
+        "quote_count": 52,
+        "bookmark_count": 14,
+        "impression_count": 97665
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 13,
+            "probability": 0.8476,
+            "type": "Place",
+            "normalized_text": "Kennedy Center"
+          },
+          {
+            "start": 77,
+            "end": 96,
+            "probability": 0.5689,
+            "type": "Place",
+            "normalized_text": "Trump Kennedy Center"
+          }
+        ],
+        "urls": [
+          {
+            "start": 100,
+            "end": 123,
+            "url": "https://t.co/YqS1QHlrX7",
+            "expanded_url": "https://cnn.it/44uYope",
+            "display_url": "cnn.it/44uYope",
+            "status": 200,
+            "title": "Kennedy Center board votes to rename it ‘Trump Kennedy Center’ | CNN Politics",
+            "description": "The board of trustees of the John F. Kennedy Center for the Performing Arts voted Thursday to rename the facility after both the former president and President Donald Trump.",
+            "unwound_url": "https://www.cnn.com/2025/12/18/politics/trump-kennedy-center-name?Date=20251218&Profile=cnnbrk&utm_content=1766083535&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Trump administration outlines new rules to block hospitals and doctors from providing transgender health care to children. https://t.co/jSKIV2qKTN",
+      "public_metrics": {
+        "retweet_count": 34,
+        "reply_count": 150,
+        "like_count": 196,
+        "quote_count": 12,
+        "bookmark_count": 7,
+        "impression_count": 55912
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 4,
+            "probability": 0.8949,
+            "type": "Person",
+            "normalized_text": "Trump"
+          }
+        ],
+        "urls": [
+          {
+            "start": 123,
+            "end": 146,
+            "url": "https://t.co/jSKIV2qKTN",
+            "expanded_url": "https://cnn.it/4pQicvK",
+            "display_url": "cnn.it/4pQicvK",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001713025892433920/NIRSPwsl?format=jpg&name=orig",
+                "width": 800,
+                "height": 450
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001713025892433920/NIRSPwsl?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Kennedy, US health officials outline new rules, warnings to block transgender care for youth in the US | CNN",
+            "description": "US Health and Human Services Secretary Robert F. Kennedy Jr. and other health officials said Thursday that the federal government will block hospitals and doctors from providing transgender care to children, saying, “this is not medicine, it is malpractice.”",
+            "unwound_url": "https://www.cnn.com/2025/12/18/health/transgender-care-minors-hhs-cms?Date=20251218&Profile=cnnbrk&utm_content=1766080539&utm_medium=social&utm_source=twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

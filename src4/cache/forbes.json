@@ -1,0 +1,286 @@
+{
+  "saved_at": "2025-12-18T23:03:12.403706+00:00",
+  "user": {
+    "id": 91478624,
+    "username": "Forbes",
+    "created_at": "2009-11-21 02:09:57+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 20197051,
+      "following_count": 4628,
+      "tweet_count": 666668,
+      "listed_count": 62531,
+      "like_count": 9997,
+      "media_count": 370967
+    }
+  },
+  "tweets": [
+    {
+      "text": "Who's the world's highest-paid female athlete of the year? Find out: https://t.co/vgm9090dR6",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 850
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 69,
+            "end": 92,
+            "url": "https://t.co/vgm9090dR6",
+            "expanded_url": "https://www.forbes.com/sites/justinbirnbaum/2025/12/16/the-worlds-highest-paid-female-athletes-2025/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social",
+            "display_url": "forbes.com/sites/justinbi…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2000910891370315776/x4ro6JCv?format=jpg&name=orig",
+                "width": 1067,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2000910891370315776/x4ro6JCv?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "The World’s Highest-Paid Female Athletes 2025",
+            "description": "See the 2025 Forbes list of the world's highest-paid female athletes, which counts both on- and off-field income—and features two women hauling in at least $30 million.",
+            "unwound_url": "https://www.forbes.com/sites/justinbirnbaum/2025/12/16/the-worlds-highest-paid-female-athletes-2025/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Chiara Ferragni Built An $82 Million Fashion Empire. Then A Christmas Cake Scandal Brought It Down. https://t.co/G67PxkuxmG",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 1,
+        "like_count": 10,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 5688
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 14,
+            "probability": 0.9726,
+            "type": "Person",
+            "normalized_text": "Chiara Ferragni"
+          }
+        ],
+        "urls": [
+          {
+            "start": 100,
+            "end": 123,
+            "url": "https://t.co/G67PxkuxmG",
+            "expanded_url": "https://www.forbes.com/sites/martinadilicosa/2025/12/11/chiara-ferragni-pandorogate-christmas-cake-trial/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social",
+            "display_url": "forbes.com/sites/martinad…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999645490577879040/SQPCtPHL?format=jpg&name=orig",
+                "width": 1067,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999645490577879040/SQPCtPHL?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Chiara Ferragni Built An $82 Million Fashion Empire. Then A Christmas Cake Scandal Brought It Down.",
+            "description": "The powerhouse influencer was once considered Italy’s Kim Kardashian. Now a fraud trial could turn her into Martha Stewart.",
+            "unwound_url": "https://www.forbes.com/sites/martinadilicosa/2025/12/11/chiara-ferragni-pandorogate-christmas-cake-trial/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "President Donald Trump’s longtime friendship with Jeffrey Epstein could come more to light this week as his administration is set to release its full Epstein files. https://t.co/vFeW9OegB3\n\n📸: Davidoff Studios via Getty Images https://t.co/SDyDqp8Cp8",
+      "public_metrics": {
+        "retweet_count": 3,
+        "reply_count": 3,
+        "like_count": 19,
+        "quote_count": 0,
+        "bookmark_count": 3,
+        "impression_count": 8100
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 10,
+            "end": 21,
+            "probability": 0.9666,
+            "type": "Person",
+            "normalized_text": "Donald Trump"
+          },
+          {
+            "start": 50,
+            "end": 64,
+            "probability": 0.9678,
+            "type": "Person",
+            "normalized_text": "Jeffrey Epstein"
+          },
+          {
+            "start": 150,
+            "end": 156,
+            "probability": 0.8933,
+            "type": "Person",
+            "normalized_text": "Epstein"
+          },
+          {
+            "start": 193,
+            "end": 208,
+            "probability": 0.5593,
+            "type": "Other",
+            "normalized_text": "Davidoff Studios"
+          },
+          {
+            "start": 214,
+            "end": 225,
+            "probability": 0.5933,
+            "type": "Other",
+            "normalized_text": "Getty Images"
+          }
+        ],
+        "urls": [
+          {
+            "start": 165,
+            "end": 188,
+            "url": "https://t.co/vFeW9OegB3",
+            "expanded_url": "https://www.forbes.com/sites/saradorn/2025/12/18/trumps-history-with-jeffrey-epstein-heres-the-full-timeline-ahead-of-epstein-files-release/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social",
+            "display_url": "forbes.com/sites/saradorn…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001736373389176833/FAxM9MWc?format=jpg&name=orig",
+                "width": 1067,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001736373389176833/FAxM9MWc?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 403,
+            "title": "Trump’s History With Jeffrey Epstein: Here’s The Full Timeline Ahead Of Epstein Files Release",
+            "description": "The full Epstein files are slated to be released by Friday.",
+            "unwound_url": "https://www.forbes.com/sites/saradorn/2025/12/18/trumps-history-with-jeffrey-epstein-heres-the-full-timeline-ahead-of-epstein-files-release/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social"
+          },
+          {
+            "start": 227,
+            "end": 250,
+            "url": "https://t.co/SDyDqp8Cp8",
+            "expanded_url": "https://x.com/Forbes/status/2001762633901576571/photo/1",
+            "display_url": "pic.x.com/SDyDqp8Cp8",
+            "media_key": "3_2001762631145922560"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Inside JetBlue’s First-Ever Airport Lounge https://t.co/CpMQTAKx3Q https://t.co/TOOgIzhxdt",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 1,
+        "like_count": 10,
+        "quote_count": 1,
+        "bookmark_count": 2,
+        "impression_count": 7932
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 7,
+            "end": 13,
+            "probability": 0.3924,
+            "type": "Other",
+            "normalized_text": "JetBlue"
+          },
+          {
+            "start": 23,
+            "end": 41,
+            "probability": 0.4974,
+            "type": "Other",
+            "normalized_text": "Ever Airport Lounge"
+          }
+        ],
+        "urls": [
+          {
+            "start": 43,
+            "end": 66,
+            "url": "https://t.co/CpMQTAKx3Q",
+            "expanded_url": "https://www.forbes.com/sites/jenniferleighparker/2025/12/17/inside-jetblues-first-ever-airport-lounge/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social",
+            "display_url": "forbes.com/sites/jennifer…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001364504362246146/iWrr7gdl?format=jpg&name=orig",
+                "width": 897,
+                "height": 600
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001364504362246146/iWrr7gdl?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Inside JetBlue’s First-Ever Airport Lounge",
+            "description": "The new lounge is a major move for the New York City–based carrier, which will also introduce a domestic first-class cabin in 2026.",
+            "unwound_url": "https://www.forbes.com/sites/jenniferleighparker/2025/12/17/inside-jetblues-first-ever-airport-lounge/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social"
+          },
+          {
+            "start": 67,
+            "end": 90,
+            "url": "https://t.co/TOOgIzhxdt",
+            "expanded_url": "https://x.com/Forbes/status/2001761897193054606/photo/1",
+            "display_url": "pic.x.com/TOOgIzhxdt",
+            "media_key": "3_2001761892839362562"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "How To Set The Most Effective New Year’s Resolutions https://t.co/4Kdzn9ADSY https://t.co/OcRRLzQSy4",
+      "public_metrics": {
+        "retweet_count": 1,
+        "reply_count": 2,
+        "like_count": 11,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7077
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/4Kdzn9ADSY",
+            "expanded_url": "https://www.forbes.com/sites/harrykraemer/2025/12/16/how-to-set-the-most-effective-new-years-resolutions/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social",
+            "display_url": "forbes.com/sites/harrykra…",
+            "status": 403,
+            "unwound_url": "https://www.forbes.com/sites/harrykraemer/2025/12/16/how-to-set-the-most-effective-new-years-resolutions/?utm_campaign=ForbesMainTwitter&utm_source=ForbesMainTwitter&utm_medium=social"
+          },
+          {
+            "start": 77,
+            "end": 100,
+            "url": "https://t.co/OcRRLzQSy4",
+            "expanded_url": "https://x.com/Forbes/status/2001761896295506413/photo/1",
+            "display_url": "pic.x.com/OcRRLzQSy4",
+            "media_key": "3_2001761892784836612"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

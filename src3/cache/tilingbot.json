@@ -1,0 +1,205 @@
+{
+  "saved_at": "2025-12-21T19:49:02.323718+00:00",
+  "user": {
+    "id": 982493449286029312,
+    "username": "TilingBot",
+    "created_at": "2018-04-07 05:41:06+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 5467,
+      "following_count": 4,
+      "tweet_count": 1979,
+      "listed_count": 118,
+      "like_count": 1232,
+      "media_count": 1730
+    }
+  },
+  "tweets": [
+    {
+      "text": "We've reached the end. {∞,∞} https://t.co/SP3N8t88nD",
+      "public_metrics": {
+        "retweet_count": 28,
+        "reply_count": 2,
+        "like_count": 171,
+        "quote_count": 3,
+        "bookmark_count": 14,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 29,
+            "end": 52,
+            "url": "https://t.co/SP3N8t88nD",
+            "expanded_url": "https://x.com/TilingBot/status/1601064041622884353/video/1",
+            "display_url": "pic.x.com/SP3N8t88nD",
+            "media_key": "7_1601063942343872519"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "#Hyperbolic #tiling shown in the Poincaré disk model. Regular {3,∞}. https://t.co/frvLASGZTf",
+      "public_metrics": {
+        "retweet_count": 5,
+        "reply_count": 0,
+        "like_count": 19,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 33,
+            "end": 40,
+            "probability": 0.6379,
+            "type": "Other",
+            "normalized_text": "Poincaré"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 11,
+            "tag": "Hyperbolic"
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "tag": "tiling"
+          }
+        ],
+        "urls": [
+          {
+            "start": 69,
+            "end": 92,
+            "url": "https://t.co/frvLASGZTf",
+            "expanded_url": "https://x.com/TilingBot/status/1595613282802573312/photo/1",
+            "display_url": "pic.x.com/frvLASGZTf",
+            "media_key": "3_1595613276867645447"
+          }
+        ]
+      },
+      "lang": "es"
+    },
+    {
+      "text": "#Hyperbolic #tiling shown in the Poincaré disk model. Circle packing based on omnitruncated {16,8}. https://t.co/0nLu3RcC3O",
+      "public_metrics": {
+        "retweet_count": 8,
+        "reply_count": 0,
+        "like_count": 41,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 33,
+            "end": 40,
+            "probability": 0.6636,
+            "type": "Other",
+            "normalized_text": "Poincaré"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 11,
+            "tag": "Hyperbolic"
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "tag": "tiling"
+          }
+        ],
+        "urls": [
+          {
+            "start": 100,
+            "end": 123,
+            "url": "https://t.co/0nLu3RcC3O",
+            "expanded_url": "https://x.com/TilingBot/status/1595250889819934721/photo/1",
+            "display_url": "pic.x.com/0nLu3RcC3O",
+            "media_key": "3_1595250883796795393"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "#Spherical #tiling shown in stereographic projection. Cantellated {3,3}. https://t.co/OaweivSZ37",
+      "public_metrics": {
+        "retweet_count": 2,
+        "reply_count": 0,
+        "like_count": 17,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 10,
+            "tag": "Spherical"
+          },
+          {
+            "start": 11,
+            "end": 18,
+            "tag": "tiling"
+          }
+        ],
+        "urls": [
+          {
+            "start": 73,
+            "end": 96,
+            "url": "https://t.co/OaweivSZ37",
+            "expanded_url": "https://x.com/TilingBot/status/1594888503804002306/photo/1",
+            "display_url": "pic.x.com/OaweivSZ37",
+            "media_key": "3_1594888498275880962"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "#Hyperbolic #tiling shown in the conformal square projection. Regular {16,5}. https://t.co/lcVC26gISc",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 0,
+        "like_count": 27,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 0,
+            "end": 11,
+            "tag": "Hyperbolic"
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "tag": "tiling"
+          }
+        ],
+        "urls": [
+          {
+            "start": 78,
+            "end": 101,
+            "url": "https://t.co/lcVC26gISc",
+            "expanded_url": "https://x.com/TilingBot/status/1594526142664388610/photo/1",
+            "display_url": "pic.x.com/lcVC26gISc",
+            "media_key": "3_1594526129515282434"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

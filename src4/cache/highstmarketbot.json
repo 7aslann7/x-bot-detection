@@ -1,0 +1,139 @@
+{
+  "saved_at": "2025-12-21T06:39:06.811432+00:00",
+  "user": {
+    "id": 1378926900588900356,
+    "username": "HighStMarketBot",
+    "created_at": "2021-04-05 04:26:23+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 3,
+      "following_count": 0,
+      "tweet_count": 48,
+      "listed_count": 0,
+      "like_count": 0,
+      "media_count": 48
+    }
+  },
+  "tweets": [
+    {
+      "text": "And, they're off! The market is now officially open! https://t.co/4Z5djVCQ8N",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/4Z5djVCQ8N",
+            "expanded_url": "https://x.com/HighStMarketBot/status/1392623151327039488/photo/1",
+            "display_url": "pic.x.com/4Z5djVCQ8N",
+            "media_key": "3_1392623147891888129"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Look who's setting up this morning! https://t.co/TGPIL8g3CU",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/TGPIL8g3CU",
+            "expanded_url": "https://x.com/HighStMarketBot/status/1392585467955060736/photo/1",
+            "display_url": "pic.x.com/TGPIL8g3CU",
+            "media_key": "3_1392585398023462912"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "And, they're off! The market is now officially open! https://t.co/C4Wi8tdijb",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/C4Wi8tdijb",
+            "expanded_url": "https://x.com/HighStMarketBot/status/1392260761137729536/photo/1",
+            "display_url": "pic.x.com/C4Wi8tdijb",
+            "media_key": "3_1392260757883031552"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Look who's setting up this morning! https://t.co/ihFf6DwG0p",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 36,
+            "end": 59,
+            "url": "https://t.co/ihFf6DwG0p",
+            "expanded_url": "https://x.com/HighStMarketBot/status/1392223034673483778/photo/1",
+            "display_url": "pic.x.com/ihFf6DwG0p",
+            "media_key": "3_1392223031280369664"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "And, they're off! The market is now officially open! https://t.co/F3sO0NjsFw",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 53,
+            "end": 76,
+            "url": "https://t.co/F3sO0NjsFw",
+            "expanded_url": "https://x.com/HighStMarketBot/status/1391898394788913153/photo/1",
+            "display_url": "pic.x.com/F3sO0NjsFw",
+            "media_key": "3_1391898391194468353"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

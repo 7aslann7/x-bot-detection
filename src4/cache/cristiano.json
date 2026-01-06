@@ -1,0 +1,325 @@
+{
+  "saved_at": "2025-12-18T17:11:52.259498+00:00",
+  "user": {
+    "id": 155659213,
+    "username": "Cristiano",
+    "created_at": "2010-06-14 19:09:20+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 105194411,
+      "following_count": 80,
+      "tweet_count": 4390,
+      "listed_count": 79774,
+      "like_count": 75,
+      "media_count": 2449
+    }
+  },
+  "tweets": [
+    {
+      "text": "One step at a time 👍🏼 https://t.co/E2DugRfueE",
+      "public_metrics": {
+        "retweet_count": 24680,
+        "reply_count": 9315,
+        "like_count": 432452,
+        "quote_count": 747,
+        "bookmark_count": 4536,
+        "impression_count": 14402821
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 22,
+            "end": 45,
+            "url": "https://t.co/E2DugRfueE",
+            "expanded_url": "https://x.com/Cristiano/status/2001338766712279166/photo/1",
+            "display_url": "pic.x.com/E2DugRfueE",
+            "media_key": "3_2001338759887851520"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "✌🏽 https://t.co/5eRutg7lsF",
+      "public_metrics": {
+        "retweet_count": 40955,
+        "reply_count": 14205,
+        "like_count": 791165,
+        "quote_count": 1426,
+        "bookmark_count": 8390,
+        "impression_count": 34549459
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 3,
+            "end": 26,
+            "url": "https://t.co/5eRutg7lsF",
+            "expanded_url": "https://x.com/Cristiano/status/2000149578088329662/photo/1",
+            "display_url": "pic.x.com/5eRutg7lsF",
+            "media_key": "3_2000149569955409920"
+          }
+        ]
+      },
+      "lang": "qme"
+    },
+    {
+      "text": "Wherever you play, these bands keep you ready for every moment. Are you home or away? 👀👇🏼\n\n#Ad https://t.co/TIX6uqHml5",
+      "public_metrics": {
+        "retweet_count": 13292,
+        "reply_count": 4463,
+        "like_count": 129781,
+        "quote_count": 353,
+        "bookmark_count": 4527,
+        "impression_count": 21003405
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 91,
+            "end": 94,
+            "tag": "Ad"
+          }
+        ],
+        "urls": [
+          {
+            "start": 95,
+            "end": 118,
+            "url": "https://t.co/TIX6uqHml5",
+            "expanded_url": "https://x.com/Cristiano/status/1999550086628466788/photo/1",
+            "display_url": "pic.x.com/TIX6uqHml5",
+            "media_key": "3_1999539398258421764"
+          },
+          {
+            "start": 95,
+            "end": 118,
+            "url": "https://t.co/TIX6uqHml5",
+            "expanded_url": "https://x.com/Cristiano/status/1999550086628466788/photo/1",
+            "display_url": "pic.x.com/TIX6uqHml5",
+            "media_key": "3_1999539416243552258"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Madrid. December 13. \n@wowfcmma goes LIVE on UR at 1PM EST. \n\nA new way to experience action sports - immersive, bold, built for the next generation.\n\nInnovation never stops.\n\nSubscribe now: https://t.co/GHP2RWsPcJ https://t.co/ZTuUWIIMAb",
+      "public_metrics": {
+        "retweet_count": 9524,
+        "reply_count": 3774,
+        "like_count": 65704,
+        "quote_count": 148,
+        "bookmark_count": 2577,
+        "impression_count": 1754180
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 191,
+            "end": 214,
+            "url": "https://t.co/GHP2RWsPcJ",
+            "expanded_url": "https://youtube.com/@cristiano",
+            "display_url": "youtube.com/@cristiano",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999477830716129284/4N-h8ox5?format=jpg&name=orig",
+                "width": 900,
+                "height": 900
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999477830716129284/4N-h8ox5?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "UR · Cristiano",
+            "description": "Welcome to UR Cristiano - the official YouTube channel of Cristiano Ronaldo. SIUUUbscribe!",
+            "unwound_url": "https://www.youtube.com/@cristiano"
+          },
+          {
+            "start": 215,
+            "end": 238,
+            "url": "https://t.co/ZTuUWIIMAb",
+            "expanded_url": "https://x.com/Cristiano/status/1999477787300889002/video/1",
+            "display_url": "pic.x.com/ZTuUWIIMAb",
+            "media_key": "13_1999476961932877827"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 22,
+            "end": 31,
+            "username": "wowfcmma",
+            "id": "1204930591633936389"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 5,
+            "probability": 0.9421,
+            "type": "Place",
+            "normalized_text": "Madrid"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "The year ends. The game evolves. And we evolve with it. We move forward @binance! #ForeverForward 🔥⏩ \n#Ad https://t.co/VuduZDaU1i",
+      "public_metrics": {
+        "retweet_count": 13094,
+        "reply_count": 4597,
+        "like_count": 105861,
+        "quote_count": 327,
+        "bookmark_count": 3199,
+        "impression_count": 3536154
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 82,
+            "end": 97,
+            "tag": "ForeverForward"
+          },
+          {
+            "start": 102,
+            "end": 105,
+            "tag": "Ad"
+          }
+        ],
+        "urls": [
+          {
+            "start": 106,
+            "end": 129,
+            "url": "https://t.co/VuduZDaU1i",
+            "expanded_url": "https://x.com/Cristiano/status/1998046513097035803/video/1",
+            "display_url": "pic.x.com/VuduZDaU1i",
+            "media_key": "13_1998010506213224448"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 72,
+            "end": 80,
+            "username": "binance",
+            "id": "877807935493033984"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "🦾 https://t.co/9NLidA1s5J",
+      "public_metrics": {
+        "retweet_count": 25642,
+        "reply_count": 7341,
+        "like_count": 401073,
+        "quote_count": 828,
+        "bookmark_count": 6635,
+        "impression_count": 40311185
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 2,
+            "end": 25,
+            "url": "https://t.co/9NLidA1s5J",
+            "expanded_url": "https://x.com/Cristiano/status/1997283140373815633/photo/1",
+            "display_url": "pic.x.com/9NLidA1s5J",
+            "media_key": "3_1997283111755816960"
+          },
+          {
+            "start": 2,
+            "end": 25,
+            "url": "https://t.co/9NLidA1s5J",
+            "expanded_url": "https://x.com/Cristiano/status/1997283140373815633/photo/1",
+            "display_url": "pic.x.com/9NLidA1s5J",
+            "media_key": "3_1997283111747346432"
+          },
+          {
+            "start": 2,
+            "end": 25,
+            "url": "https://t.co/9NLidA1s5J",
+            "expanded_url": "https://x.com/Cristiano/status/1997283140373815633/photo/1",
+            "display_url": "pic.x.com/9NLidA1s5J",
+            "media_key": "3_1997283111743193088"
+          },
+          {
+            "start": 2,
+            "end": 25,
+            "url": "https://t.co/9NLidA1s5J",
+            "expanded_url": "https://x.com/Cristiano/status/1997283140373815633/photo/1",
+            "display_url": "pic.x.com/9NLidA1s5J",
+            "media_key": "3_1997283111747432448"
+          }
+        ]
+      },
+      "lang": "qme"
+    },
+    {
+      "text": "Winners never stop learning. Never stop asking. @perplexity_ai #Ad https://t.co/oDAQcUdSbZ",
+      "public_metrics": {
+        "retweet_count": 10226,
+        "reply_count": 4177,
+        "like_count": 103450,
+        "quote_count": 2341,
+        "bookmark_count": 4997,
+        "impression_count": 8995267
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 63,
+            "end": 66,
+            "tag": "Ad"
+          }
+        ],
+        "urls": [
+          {
+            "start": 67,
+            "end": 90,
+            "url": "https://t.co/oDAQcUdSbZ",
+            "expanded_url": "https://x.com/Cristiano/status/1996708784769737006/video/1",
+            "display_url": "pic.x.com/oDAQcUdSbZ",
+            "media_key": "13_1996708554254774273"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 48,
+            "end": 62,
+            "username": "perplexity_ai",
+            "id": "1599587232175849472"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Curiosity is a requirement for greatness. You win when you keep asking new questions every day. That’s why I am proud to announce my investment in Perplexity.\n\nPerplexity is powering the world’s curiosity, and together we will inspire everyone to ask more ambitious questions. https://t.co/gyBgQ3r8yh",
+      "public_metrics": {
+        "retweet_count": 14071,
+        "reply_count": 4306,
+        "like_count": 150795,
+        "quote_count": 939,
+        "bookmark_count": 6396,
+        "impression_count": 18734986
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 277,
+            "end": 300,
+            "url": "https://t.co/gyBgQ3r8yh",
+            "expanded_url": "https://x.com/Cristiano/status/1996626923720462425/photo/1",
+            "display_url": "pic.x.com/gyBgQ3r8yh",
+            "media_key": "3_1996626039607328768"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

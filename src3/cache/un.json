@@ -1,0 +1,305 @@
+{
+  "saved_at": "2025-12-19T00:48:01.248711+00:00",
+  "user": {
+    "id": 14159148,
+    "username": "UN",
+    "created_at": "2008-03-16 20:15:36+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 16056095,
+      "following_count": 1162,
+      "tweet_count": 102454,
+      "listed_count": 44681,
+      "like_count": 1976,
+      "media_count": 29420
+    }
+  },
+  "tweets": [
+    {
+      "text": "More than 2,700 military and police officers from Indonesia are #ServingForPeace in seven @UNPeacebuilding missions around the world.\n\nWe thank these brave women and men for their service and sacrifice.\n\nhttps://t.co/wptcVaVAAo https://t.co/UKL80JglPe",
+      "public_metrics": {
+        "retweet_count": 31,
+        "reply_count": 32,
+        "like_count": 91,
+        "quote_count": 2,
+        "bookmark_count": 6,
+        "impression_count": 9107
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 50,
+            "end": 58,
+            "probability": 0.982,
+            "type": "Place",
+            "normalized_text": "Indonesia"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 90,
+            "end": 106,
+            "username": "UNPeacebuilding",
+            "id": "384514167"
+          }
+        ],
+        "urls": [
+          {
+            "start": 204,
+            "end": 227,
+            "url": "https://t.co/wptcVaVAAo",
+            "expanded_url": "https://www.un.org/en/peace-and-security/service-and-sacrifice",
+            "display_url": "un.org/en/peace-and-s…",
+            "status": 200,
+            "title": "Service and Sacrifice | United Nations",
+            "description": "Since 1948, more than two million people have served as UN Peacekeepers. They provide security, stability and hope to many communities shattered by war. Explore their stories of service and sacrifice as well as courage and compassion.",
+            "unwound_url": "https://www.un.org/en/peace-and-security/service-and-sacrifice"
+          },
+          {
+            "start": 228,
+            "end": 251,
+            "url": "https://t.co/UKL80JglPe",
+            "expanded_url": "https://x.com/UN/status/2001729803955978632/photo/1",
+            "display_url": "pic.x.com/UKL80JglPe",
+            "media_key": "3_2001726918807207937"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 64,
+            "end": 80,
+            "tag": "ServingForPeace"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Thursday is World Arabic Language Day.\n\nFollow @UNarabic for updates on the UN's work in Arabic, and learn more about the day here: https://t.co/sjLbvgERdd https://t.co/QQK2uhenXl",
+      "public_metrics": {
+        "retweet_count": 50,
+        "reply_count": 207,
+        "like_count": 120,
+        "quote_count": 9,
+        "bookmark_count": 9,
+        "impression_count": 24633
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 12,
+            "end": 36,
+            "probability": 0.7268,
+            "type": "Other",
+            "normalized_text": "World Arabic Language Day"
+          },
+          {
+            "start": 76,
+            "end": 77,
+            "probability": 0.3685,
+            "type": "Organization",
+            "normalized_text": "UN"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 47,
+            "end": 56,
+            "username": "UNarabic",
+            "id": "460210929"
+          }
+        ],
+        "urls": [
+          {
+            "start": 132,
+            "end": 155,
+            "url": "https://t.co/sjLbvgERdd",
+            "expanded_url": "https://www.un.org/ar/observances/arabiclanguageday/",
+            "display_url": "un.org/ar/observances…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001412094567305216/un9c0er1?format=jpg&name=orig",
+                "width": 1350,
+                "height": 500
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001412094567305216/un9c0er1?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "اليوم العالمي للغة العربية | الأمم المتحدة",
+            "description": "يراد من الاحتفال باليوم العالمي للغة العربية — 18 كانون الأول/ديسمبر، وهو التاريخ الذي قررت فيه الجمعية العامة للأمم المتحدة إدخال اللغة العربية ضمن اللغات الرسمية الست المقررة في الجمعية العامة ولجانها الرئيسية — إذكاء الوعي بما للغة العربية من دور هام في حفظ ونشر حضارة الإنسان وثقافته.",
+            "unwound_url": "https://www.un.org/ar/observances/arabiclanguageday/"
+          },
+          {
+            "start": 156,
+            "end": 179,
+            "url": "https://t.co/QQK2uhenXl",
+            "expanded_url": "https://twitter.com/UNarabic/status/2001412092499497027",
+            "display_url": "x.com/UNarabic/statu…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Migrants are powerful drivers for development in both their origin and destination countries – as workers, students, entrepreneurs, artists and much more.\n\nOn Thursday’s #MigrantsDay, join us in celebrating the contributions of 300+ million migrants around the world. https://t.co/Makgm8jAL5",
+      "public_metrics": {
+        "retweet_count": 346,
+        "reply_count": 5452,
+        "like_count": 1017,
+        "quote_count": 553,
+        "bookmark_count": 341,
+        "impression_count": 551569
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 268,
+            "end": 291,
+            "url": "https://t.co/Makgm8jAL5",
+            "expanded_url": "https://x.com/UN/status/2001518285427478950/photo/1",
+            "display_url": "pic.x.com/Makgm8jAL5",
+            "media_key": "3_2001418275993821185"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 170,
+            "end": 182,
+            "tag": "MigrantsDay"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "“Yemen needs a sustainable, negotiated political settlement.\n\nOne that embraces the aspirations of all Yemenis.\n\nAnd brings this devastating conflict to an end.”\n\n– @antonioguterres says the path to peace in Yemen is possible.\n\nhttps://t.co/mTJSesazWw https://t.co/5abEIXhBFQ",
+      "public_metrics": {
+        "retweet_count": 69,
+        "reply_count": 74,
+        "like_count": 192,
+        "quote_count": 7,
+        "bookmark_count": 7,
+        "impression_count": 16808
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 1,
+            "end": 5,
+            "probability": 0.9831,
+            "type": "Place",
+            "normalized_text": "Yemen"
+          },
+          {
+            "start": 103,
+            "end": 109,
+            "probability": 0.5366,
+            "type": "Place",
+            "normalized_text": "Yemenis"
+          },
+          {
+            "start": 208,
+            "end": 212,
+            "probability": 0.9785,
+            "type": "Place",
+            "normalized_text": "Yemen"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 165,
+            "end": 181,
+            "username": "antonioguterres",
+            "id": "811229675758505984"
+          }
+        ],
+        "urls": [
+          {
+            "start": 228,
+            "end": 251,
+            "url": "https://t.co/mTJSesazWw",
+            "expanded_url": "https://www.un.org/sg/en/content/sg/press-events/2025-12-17/secretary-generals-press-encounter-yemen",
+            "display_url": "un.org/sg/en/content/…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001331806747164672/JzNQAWYn?format=jpg&name=orig",
+                "width": 600,
+                "height": 338
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001331806747164672/JzNQAWYn?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Secretary-General’s press encounter on Yemen",
+            "description": "I have just briefed the Security Council on the situation in Yemen – fresh off my visit to the region, including Saudi Arabia and Oman.Tensions have been simmering across Yemen. And dramatic new",
+            "unwound_url": "https://www.un.org/sg/en/content/sg/press-events/2025-12-17/secretary-generals-press-encounter-yemen"
+          },
+          {
+            "start": 252,
+            "end": 275,
+            "url": "https://t.co/5abEIXhBFQ",
+            "expanded_url": "https://x.com/UN/status/2001374337602064604/photo/1",
+            "display_url": "pic.x.com/5abEIXhBFQ",
+            "media_key": "3_2001370377499381760"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "📷: In South Sudan this past year, @WFP dispatched a convoy with life-saving food assistance to Bor, just before the rainy season made roads impassible.\n\nAmid ongoing conflict, humanitarians worked to support millions of people facing catastrophic levels of hunger in the country. https://t.co/PL0CJD047j",
+      "public_metrics": {
+        "retweet_count": 41,
+        "reply_count": 34,
+        "like_count": 143,
+        "quote_count": 2,
+        "bookmark_count": 8,
+        "impression_count": 13188
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 6,
+            "end": 16,
+            "probability": 0.9332,
+            "type": "Place",
+            "normalized_text": "South Sudan"
+          },
+          {
+            "start": 95,
+            "end": 97,
+            "probability": 0.4129,
+            "type": "Place",
+            "normalized_text": "Bor"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 34,
+            "end": 38,
+            "username": "WFP",
+            "id": "27830610"
+          }
+        ],
+        "urls": [
+          {
+            "start": 280,
+            "end": 303,
+            "url": "https://t.co/PL0CJD047j",
+            "expanded_url": "https://x.com/UN/status/2001246494788346053/photo/1",
+            "display_url": "pic.x.com/PL0CJD047j",
+            "media_key": "3_2001041913332318208"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

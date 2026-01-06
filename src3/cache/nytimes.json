@@ -1,0 +1,338 @@
+{
+  "saved_at": "2025-12-18T23:59:54.235824+00:00",
+  "user": {
+    "id": 807095,
+    "username": "nytimes",
+    "created_at": "2007-03-02 20:41:42+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 52560010,
+      "following_count": 846,
+      "tweet_count": 562154,
+      "listed_count": 207005,
+      "like_count": 18457,
+      "media_count": 72669
+    }
+  },
+  "tweets": [
+    {
+      "text": "From @theathletic: Greg Biffle, a former NASCAR champion, and his family were among the seven people killed in a North Carolina plane crash. https://t.co/s23kBXCgkT",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 7,
+        "like_count": 16,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 13626
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 5,
+            "end": 17,
+            "username": "TheAthletic",
+            "id": "809532994444591104"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 19,
+            "end": 29,
+            "probability": 0.8828,
+            "type": "Person",
+            "normalized_text": "Greg Biffle"
+          },
+          {
+            "start": 41,
+            "end": 46,
+            "probability": 0.9349,
+            "type": "Organization",
+            "normalized_text": "NASCAR"
+          },
+          {
+            "start": 113,
+            "end": 126,
+            "probability": 0.9469,
+            "type": "Place",
+            "normalized_text": "North Carolina"
+          }
+        ],
+        "urls": [
+          {
+            "start": 141,
+            "end": 164,
+            "url": "https://t.co/s23kBXCgkT",
+            "expanded_url": "https://nyti.ms/3L2GkMp",
+            "display_url": "nyti.ms/3L2GkMp",
+            "status": 200,
+            "title": "Plane registered to former NASCAR driver Greg Biffle crashes in North Carolina",
+            "description": "A Cessna plane registered to Biffle's GB Aviation crashed Thursday outside of Charlotte. There's been no confirmation who was on board.",
+            "unwound_url": "https://www.nytimes.com/athletic/6899642/2025/12/18/plane-crash-greg-biffle-nascar-driver/?smid=tw-nytimes&smtyp=cur"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "In @nytopinion\n\nThe Trump administration’s political rhetoric is fueling a rise in judicial threats, Judge Esther Salas warns. For her, the issue is personal. https://t.co/1uA24xKN6t",
+      "public_metrics": {
+        "retweet_count": 4,
+        "reply_count": 7,
+        "like_count": 15,
+        "quote_count": 1,
+        "bookmark_count": 0,
+        "impression_count": 15365
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 3,
+            "end": 14,
+            "username": "nytopinion",
+            "id": "16686144"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 20,
+            "end": 24,
+            "probability": 0.8639,
+            "type": "Person",
+            "normalized_text": "Trump"
+          },
+          {
+            "start": 107,
+            "end": 118,
+            "probability": 0.9704,
+            "type": "Person",
+            "normalized_text": "Esther Salas"
+          }
+        ],
+        "urls": [
+          {
+            "start": 159,
+            "end": 182,
+            "url": "https://t.co/1uA24xKN6t",
+            "expanded_url": "https://nyti.ms/4aoKzwb",
+            "display_url": "nyti.ms/4aoKzwb",
+            "status": 200,
+            "title": "Opinion | Threats to Judges Could Lead to a Judicial System Crisis",
+            "description": "The rise in judicial threats is being fueled by the political rhetoric of the Trump administration, a judge argues.",
+            "unwound_url": "https://www.nytimes.com/2025/12/18/opinion/trump-judges-attacks-rhetoric.html?smtyp=cur&smid=tw-nytimes"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "From @TheAthletic: Los Angeles Rams wide receiver Puka Nacua apologized for doing an antisemitic touchdown dance while on a livestream with streamers Adin Ross and N3on. https://t.co/lvTREZfu1l",
+      "public_metrics": {
+        "retweet_count": 9,
+        "reply_count": 15,
+        "like_count": 29,
+        "quote_count": 5,
+        "bookmark_count": 6,
+        "impression_count": 49662
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 5,
+            "end": 17,
+            "username": "TheAthletic",
+            "id": "809532994444591104"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 19,
+            "end": 34,
+            "probability": 0.9013,
+            "type": "Organization",
+            "normalized_text": "Los Angeles Rams"
+          },
+          {
+            "start": 50,
+            "end": 59,
+            "probability": 0.5158,
+            "type": "Person",
+            "normalized_text": "Puka Nacua"
+          },
+          {
+            "start": 150,
+            "end": 158,
+            "probability": 0.5931,
+            "type": "Person",
+            "normalized_text": "Adin Ross"
+          },
+          {
+            "start": 164,
+            "end": 167,
+            "probability": 0.4302,
+            "type": "Other",
+            "normalized_text": "N3on"
+          }
+        ],
+        "urls": [
+          {
+            "start": 170,
+            "end": 193,
+            "url": "https://t.co/lvTREZfu1l",
+            "expanded_url": "https://nyti.ms/3LayCzZ",
+            "display_url": "nyti.ms/3LayCzZ",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001778802855120897/7XBHsyzJ?format=jpg&name=orig",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001778802855120897/7XBHsyzJ?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Rams star Puka Nacua apologizes for antisemitic dance on livestream",
+            "description": "Nacua, 24, appeared with streamers Adin Ross and N3on this week in advance of the Rams' Thursday night game against the Seattle Seahawks.",
+            "unwound_url": "https://www.nytimes.com/athletic/6900166/2025/12/18/puka-nacua-apology-rams-adin-ross-stream/?smtyp=cur&smid=tw-nytimes"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "From @TheAthletic: “A blessing and a curse” is how Harry Aikines-Aryeetey describes the “Hercules gene” that makes his body carry more muscle mass than the average human. It sounds like a benefit for athletes, but the reality is far more complicated.\nhttps://t.co/Qzq9rjZhUl https://t.co/DykQqC10dS",
+      "public_metrics": {
+        "retweet_count": 10,
+        "reply_count": 12,
+        "like_count": 56,
+        "quote_count": 2,
+        "bookmark_count": 16,
+        "impression_count": 47343
+      },
+      "entities": {
+        "mentions": [
+          {
+            "start": 5,
+            "end": 17,
+            "username": "TheAthletic",
+            "id": "809532994444591104"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 51,
+            "end": 64,
+            "probability": 0.8049,
+            "type": "Person",
+            "normalized_text": "Harry Aikines-"
+          },
+          {
+            "start": 65,
+            "end": 72,
+            "probability": 0.4453,
+            "type": "Person",
+            "normalized_text": "Aryeetey"
+          },
+          {
+            "start": 89,
+            "end": 96,
+            "probability": 0.6932,
+            "type": "Other",
+            "normalized_text": "Hercules"
+          }
+        ],
+        "urls": [
+          {
+            "start": 251,
+            "end": 274,
+            "url": "https://t.co/Qzq9rjZhUl",
+            "expanded_url": "https://nyti.ms/48IJxKg",
+            "display_url": "nyti.ms/48IJxKg",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001771229301104640/-QnfMSt_?format=jpg&name=orig",
+                "width": 1350,
+                "height": 675
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001771229301104640/-QnfMSt_?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "The mystery of the ‘Hercules gene’ – the blessing and curse of sports stars",
+            "description": "Having extra muscle mass sounds like a benefit for athletes, but the reality is far more complicated",
+            "unwound_url": "https://www.nytimes.com/athletic/6856557/2025/12/18/myostatin-mutation-harry-aikines-aryeetey/?smtyp=cur&smid=tw-nytimes"
+          },
+          {
+            "start": 275,
+            "end": 298,
+            "url": "https://t.co/DykQqC10dS",
+            "expanded_url": "https://x.com/nytimes/status/2001771226490867852/photo/1",
+            "display_url": "pic.x.com/DykQqC10dS",
+            "media_key": "3_2001771216953065472"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Breaking News: Investigators identified a person of interest in the Brown University shooting and were looking at a possible connection to the killing of an MIT professor, an official said. https://t.co/TW1tTrvqck",
+      "public_metrics": {
+        "retweet_count": 97,
+        "reply_count": 38,
+        "like_count": 266,
+        "quote_count": 8,
+        "bookmark_count": 40,
+        "impression_count": 108167
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 68,
+            "end": 83,
+            "probability": 0.9681,
+            "type": "Organization",
+            "normalized_text": "Brown University"
+          },
+          {
+            "start": 157,
+            "end": 159,
+            "probability": 0.7542,
+            "type": "Organization",
+            "normalized_text": "MIT"
+          }
+        ],
+        "urls": [
+          {
+            "start": 190,
+            "end": 213,
+            "url": "https://t.co/TW1tTrvqck",
+            "expanded_url": "https://nyti.ms/49hTz57",
+            "display_url": "nyti.ms/49hTz57",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2001765109396316161/Ifj5uIWm?format=jpg&name=orig",
+                "width": 3000,
+                "height": 1688
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2001765109396316161/Ifj5uIWm?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Brown Shooting: Authorities Search for a Person With Possible Connection to MIT Killing",
+            "description": "Investigators are also examining the possibility that the case is connected to the killing of an M.I.T. professor in his home in Massachusetts.",
+            "unwound_url": "https://www.nytimes.com/2025/12/18/us/brown-mit-shooting-person-of-interest.html?smid=tw-nytimes&smtyp=cur"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+@1001Firsat76310
+  Final Bot Prob: 64.98% | Trust: 35.02 | Decision: ⚠️  LIKELY BOT
+  Profile ML:  6.56% | Heuristic: 75.00% | Combined: 68.16%
+  Content (NLP): 57.58% | Tweets: 10
+------------------------------------------------------------
+@abcnews
+  Final Bot Prob: 14.18% | Trust: 85.82 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.62% | Heuristic:  5.00% | Combined:  4.86%
+  Content (NLP): 35.91% | Tweets: 5
+------------------------------------------------------------
+@AlJazeera
+  Final Bot Prob: 13.80% | Trust: 86.20 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.43% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 44.97% | Tweets: 5
+------------------------------------------------------------
+@AOC
+  Final Bot Prob: 13.62% | Trust: 86.38 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.57% | Heuristic:  0.00% | Combined:  0.46%
+  Content (NLP): 44.35% | Tweets: 5
+------------------------------------------------------------
+@AP
+  Final Bot Prob: 14.70% | Trust: 85.30 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.28% | Heuristic:  0.00% | Combined:  0.43%
+  Content (NLP): 48.00% | Tweets: 5
+------------------------------------------------------------
+@BackyardBirdbot
+  Final Bot Prob: 63.10% | Trust: 36.90 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 57.55% | Heuristic: 10.00% | Combined: 39.76%
+  Content (NLP): 75.90% | Tweets: 5
+------------------------------------------------------------
+@BarackObama
+  Final Bot Prob: 13.26% | Trust: 86.74 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.03% | Heuristic:  0.00% | Combined:  0.40%
+  Content (NLP): 43.25% | Tweets: 9
+------------------------------------------------------------
+@BBCNews
+  Final Bot Prob: 13.63% | Trust: 86.37 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.40% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 44.41% | Tweets: 5
+------------------------------------------------------------
+@BernieSanders
+  Final Bot Prob: 15.70% | Trust: 84.30 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.30% | Heuristic:  0.00% | Combined:  0.43%
+  Content (NLP): 51.34% | Tweets: 5
+------------------------------------------------------------
+@Beyonce
+  Final Bot Prob: 12.42% | Trust: 87.58 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.35% | Heuristic:  0.00% | Combined:  0.54%
+  Content (NLP): 40.14% | Tweets: 5
+------------------------------------------------------------
+@BigramPoetry
+  Final Bot Prob: 37.00% | Trust: 63.00 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 53.86% | Heuristic: 30.00% | Combined: 32.39%
+  Content (NLP): 47.78% | Tweets: 5
+------------------------------------------------------------
+@BillGates
+  Final Bot Prob: 14.25% | Trust: 85.75 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.43% | Heuristic:  0.00% | Combined:  0.34%
+  Content (NLP): 46.70% | Tweets: 5
+------------------------------------------------------------
+@Bloomberg
+  Final Bot Prob: 14.20% | Trust: 85.80 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.16% | Heuristic:  0.00% | Combined:  0.52%
+  Content (NLP): 46.14% | Tweets: 5
+------------------------------------------------------------
+@Botgle
+  Final Bot Prob: 67.21% | Trust: 32.79 | Decision: ⚠️  LIKELY BOT
+  Profile ML:  3.03% | Heuristic: 25.00% | Combined: 47.80%
+  Content (NLP): 70.82% | Tweets: 5
+------------------------------------------------------------
+@ChelseaFC
+  Final Bot Prob: 16.09% | Trust: 83.91 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.90% | Heuristic:  0.00% | Combined:  0.39%
+  Content (NLP): 52.72% | Tweets: 5
+------------------------------------------------------------
+@CNN
+  Final Bot Prob: 12.75% | Trust: 87.25 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.48% | Heuristic:  0.00% | Combined:  0.45%
+  Content (NLP): 41.45% | Tweets: 5
+------------------------------------------------------------
+@cnnbrk
+  Final Bot Prob: 14.22% | Trust: 85.78 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.64% | Heuristic:  0.00% | Combined:  0.36%
+  Content (NLP): 46.55% | Tweets: 5
+------------------------------------------------------------
+@ConceptNetPoet
+  Final Bot Prob: 19.30% | Trust: 80.70 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 37.00% | Heuristic:  0.00% | Combined:  3.70%
+  Content (NLP): 55.70% | Tweets: 5
+------------------------------------------------------------
+@Cristiano
+  Final Bot Prob: 14.85% | Trust: 85.15 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.81% | Heuristic:  0.00% | Combined:  0.48%
+  Content (NLP): 48.39% | Tweets: 8
+------------------------------------------------------------
+@DailyDesiderata
+  Final Bot Prob: 37.73% | Trust: 62.27 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 61.02% | Heuristic: 25.00% | Combined: 28.60%
+  Content (NLP): 59.02% | Tweets: 5
+------------------------------------------------------------
+@EmojiStorms
+  Final Bot Prob: 52.89% | Trust: 47.11 | Decision: 🤔  BORDERLINE / SUSPICIOUS
+  Profile ML: 56.53% | Heuristic: 55.00% | Combined: 55.15%
+  Content (NLP): 47.61% | Tweets: 5
+  duplicate_ratio=0.00 | repetitive_ratio=0.60
+------------------------------------------------------------
+@FCBarcelona
+  Final Bot Prob: 15.93% | Trust: 84.07 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.39% | Heuristic:  0.00% | Combined:  0.54%
+  Content (NLP): 51.84% | Tweets: 5
+------------------------------------------------------------
+@FireworksBot
+  Final Bot Prob: 67.78% | Trust: 32.22 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 53.70% | Heuristic: 20.00% | Combined: 48.37%
+  Content (NLP): 71.39% | Tweets: 2
+------------------------------------------------------------
+@Forbes
+  Final Bot Prob: 15.00% | Trust: 85.00 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.40% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 48.96% | Tweets: 5
+------------------------------------------------------------
+@github
+  Final Bot Prob: 14.08% | Trust: 85.92 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.85% | Heuristic:  0.00% | Combined:  0.39%
+  Content (NLP): 46.05% | Tweets: 5
+------------------------------------------------------------
+@Google
+  Final Bot Prob: 15.22% | Trust: 84.78 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.52% | Heuristic:  0.00% | Combined:  0.45%
+  Content (NLP): 49.68% | Tweets: 5
+------------------------------------------------------------
+@GTWhistle
+  Final Bot Prob: 18.11% | Trust: 81.89 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 40.32% | Heuristic:  0.00% | Combined:  4.03%
+  Content (NLP): 50.96% | Tweets: 5
+------------------------------------------------------------
+@HaikuNewsBot
+  Final Bot Prob: 68.57% | Trust: 31.43 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 53.23% | Heuristic: 20.00% | Combined: 48.32%
+  Content (NLP): 74.15% | Tweets: 5
+------------------------------------------------------------
+@Hangman_Bot
+  Final Bot Prob: 100.00% | Trust:  0.00 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 65.29% | Heuristic: 70.00% | Combined: 94.53%
+  Content (NLP): 80.22% | Tweets: 5
+  duplicate_ratio=0.60 | repetitive_ratio=0.00
+------------------------------------------------------------
+@HeadlineGifs
+  Final Bot Prob: 32.61% | Trust: 67.39 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 52.63% | Heuristic: 20.00% | Combined: 23.26%
+  Content (NLP): 54.42% | Tweets: 5
+------------------------------------------------------------
+@HighStMarketBot
+  Final Bot Prob: 68.09% | Trust: 31.91 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 58.37% | Heuristic: 20.00% | Combined: 48.84%
+  Content (NLP): 71.34% | Tweets: 5
+------------------------------------------------------------
+@Hitch_Haiku
+  Final Bot Prob: 28.57% | Trust: 71.43 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 56.27% | Heuristic: 20.00% | Combined: 23.63%
+  Content (NLP): 40.10% | Tweets: 5
+------------------------------------------------------------
+@HypernymBot
+  Final Bot Prob: 64.39% | Trust: 35.61 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 63.93% | Heuristic: 10.00% | Combined: 40.39%
+  Content (NLP): 78.71% | Tweets: 5
+------------------------------------------------------------
+@JaneAustenHaiku
+  Final Bot Prob: 25.37% | Trust: 74.63 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 53.33% | Heuristic: 10.00% | Combined: 14.33%
+  Content (NLP): 51.13% | Tweets: 5
+------------------------------------------------------------
+@jimmyfallon
+  Final Bot Prob: 11.44% | Trust: 88.56 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.69% | Heuristic:  0.00% | Combined:  0.37%
+  Content (NLP): 37.28% | Tweets: 5
+------------------------------------------------------------
+@JoeBiden
+  Final Bot Prob: 11.53% | Trust: 88.47 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.68% | Heuristic:  0.00% | Combined:  0.37%
+  Content (NLP): 37.57% | Tweets: 5
+------------------------------------------------------------
+@JoyOfBotRoss
+  Final Bot Prob: 55.63% | Trust: 44.37 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 37.45% | Heuristic:  0.00% | Combined: 28.74%
+  Content (NLP): 76.69% | Tweets: 5
+------------------------------------------------------------
+@JudithBotler
+  Final Bot Prob: 88.21% | Trust: 11.79 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 37.87% | Heuristic: 50.00% | Combined: 73.79%
+  Content (NLP): 80.20% | Tweets: 5
+  duplicate_ratio=0.80 | repetitive_ratio=0.00
+------------------------------------------------------------
+@KamalaHarris
+  Final Bot Prob: 11.66% | Trust: 88.34 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.41% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 37.85% | Tweets: 5
+------------------------------------------------------------
+@katyperry
+  Final Bot Prob: 13.96% | Trust: 86.04 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.84% | Heuristic:  0.00% | Combined:  0.48%
+  Content (NLP): 45.41% | Tweets: 10
+------------------------------------------------------------
+@KeplerBot
+  Final Bot Prob: 64.71% | Trust: 35.29 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 53.10% | Heuristic: 10.00% | Combined: 39.31%
+  Content (NLP): 82.30% | Tweets: 5
+------------------------------------------------------------
+@KimKardashian
+  Final Bot Prob: 13.59% | Trust: 86.41 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.35% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 44.29% | Tweets: 10
+------------------------------------------------------------
+@ladygaga
+  Final Bot Prob: 14.92% | Trust: 85.08 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.13% | Heuristic:  0.00% | Combined:  0.51%
+  Content (NLP): 48.53% | Tweets: 10
+------------------------------------------------------------
+@leomessi
+  Final Bot Prob: 37.32% | Trust: 62.68 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.44% | Heuristic: 35.00% | Combined: 31.94%
+  Content (NLP): 49.86% | Tweets: 10
+  duplicate_ratio=0.00 | repetitive_ratio=0.60
+------------------------------------------------------------
+@LetsPlayTrivia
+  Final Bot Prob: 31.86% | Trust: 68.14 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 57.75% | Heuristic: 20.00% | Combined: 23.77%
+  Content (NLP): 50.74% | Tweets: 5
+------------------------------------------------------------
+@MelodyBot3456
+  Final Bot Prob: 53.62% | Trust: 46.38 | Decision: 🤔  BORDERLINE / SUSPICIOUS
+  Profile ML:  4.33% | Heuristic:  3.00% | Combined: 28.13%
+  Content (NLP): 71.43% | Tweets: 5
+------------------------------------------------------------
+@Microsoft
+  Final Bot Prob: 18.00% | Trust: 82.00 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.46% | Heuristic:  0.00% | Combined:  0.35%
+  Content (NLP): 59.20% | Tweets: 4
+------------------------------------------------------------
+@Moondogbot
+  Final Bot Prob: 69.87% | Trust: 30.13 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 51.72% | Heuristic: 20.00% | Combined: 48.17%
+  Content (NLP): 78.83% | Tweets: 5
+------------------------------------------------------------
+@narendramodi
+  Final Bot Prob: 15.88% | Trust: 84.12 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  2.85% | Heuristic:  0.00% | Combined:  0.28%
+  Content (NLP): 52.28% | Tweets: 10
+  duplicate_ratio=0.00 | repetitive_ratio=0.20
+------------------------------------------------------------
+@NASA
+  Final Bot Prob: 14.07% | Trust: 85.93 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.28% | Heuristic:  0.00% | Combined:  0.43%
+  Content (NLP): 45.91% | Tweets: 5
+------------------------------------------------------------
+@NatGeo
+  Final Bot Prob: 16.59% | Trust: 83.41 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.91% | Heuristic:  0.00% | Combined:  0.39%
+  Content (NLP): 54.38% | Tweets: 5
+------------------------------------------------------------
+@NBCNews
+  Final Bot Prob: 15.33% | Trust: 84.67 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.00% | Heuristic:  0.00% | Combined:  0.50%
+  Content (NLP): 49.93% | Tweets: 5
+------------------------------------------------------------
+@neymarjr
+  Final Bot Prob: 19.79% | Trust: 80.21 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.37% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 64.96% | Tweets: 10
+------------------------------------------------------------
+@NixieBot
+  Final Bot Prob: 55.28% | Trust: 44.72 | Decision: ⚠️  LIKELY BOT
+  Profile ML:  4.84% | Heuristic: 13.00% | Combined: 37.18%
+  Content (NLP): 55.83% | Tweets: 5
+------------------------------------------------------------
+@nytimes
+  Final Bot Prob: 18.31% | Trust: 81.69 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.29% | Heuristic:  5.00% | Combined:  4.93%
+  Content (NLP): 49.53% | Tweets: 5
+------------------------------------------------------------
+@OliverBarkBark
+  Final Bot Prob: 47.70% | Trust: 52.30 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 44.39% | Heuristic: 45.00% | Combined: 44.94%
+  Content (NLP): 54.15% | Tweets: 5
+  duplicate_ratio=0.00 | repetitive_ratio=0.40
+------------------------------------------------------------
+@OpenAI
+  Final Bot Prob: 17.23% | Trust: 82.77 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.37% | Heuristic:  0.00% | Combined:  0.34%
+  Content (NLP): 56.65% | Tweets: 5
+------------------------------------------------------------
+@Oprah
+  Final Bot Prob: 12.38% | Trust: 87.62 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.18% | Heuristic:  0.00% | Combined:  0.42%
+  Content (NLP): 40.28% | Tweets: 10
+------------------------------------------------------------
+@PepitoTheCat
+  Final Bot Prob: 19.98% | Trust: 80.02 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.54% | Heuristic:  0.00% | Combined:  0.35%
+  Content (NLP): 65.78% | Tweets: 5
+------------------------------------------------------------
+@RedCross
+  Final Bot Prob: 12.43% | Trust: 87.57 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.83% | Heuristic:  0.00% | Combined:  0.38%
+  Content (NLP): 40.53% | Tweets: 5
+------------------------------------------------------------
+@Rene_Damaul
+  Final Bot Prob: 26.62% | Trust: 73.38 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 63.84% | Heuristic: 10.00% | Combined: 15.38%
+  Content (NLP): 52.84% | Tweets: 5
+------------------------------------------------------------
+@Reuters
+  Final Bot Prob: 15.30% | Trust: 84.70 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.25% | Heuristic:  0.00% | Combined:  0.53%
+  Content (NLP): 49.76% | Tweets: 5
+------------------------------------------------------------
+@rihanna
+  Final Bot Prob: 16.90% | Trust: 83.10 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.11% | Heuristic:  0.00% | Combined:  0.51%
+  Content (NLP): 55.15% | Tweets: 10
+------------------------------------------------------------
+@RollDiceBot
+  Final Bot Prob: 59.45% | Trust: 40.55 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 40.31% | Heuristic:  8.00% | Combined: 36.23%
+  Content (NLP): 71.96% | Tweets: 5
+------------------------------------------------------------
+@satyanadella
+  Final Bot Prob: 14.63% | Trust: 85.37 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.57% | Heuristic:  0.00% | Combined:  0.36%
+  Content (NLP): 47.93% | Tweets: 5
+------------------------------------------------------------
+@selenagomez
+  Final Bot Prob: 12.04% | Trust: 87.96 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.80% | Heuristic:  0.00% | Combined:  0.48%
+  Content (NLP): 39.02% | Tweets: 4
+------------------------------------------------------------
+@shakira
+  Final Bot Prob: 10.54% | Trust: 89.46 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.71% | Heuristic:  0.00% | Combined:  0.47%
+  Content (NLP): 34.03% | Tweets: 4
+------------------------------------------------------------
+@SpaceX
+  Final Bot Prob: 17.29% | Trust: 82.71 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.94% | Heuristic:  0.00% | Combined:  0.39%
+  Content (NLP): 56.72% | Tweets: 5
+------------------------------------------------------------
+@StackOverflow
+  Final Bot Prob: 14.73% | Trust: 85.27 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  2.99% | Heuristic:  0.00% | Combined:  0.30%
+  Content (NLP): 48.42% | Tweets: 5
+------------------------------------------------------------
+@sundarpichai
+  Final Bot Prob: 14.06% | Trust: 85.94 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.70% | Heuristic:  0.00% | Combined:  0.37%
+  Content (NLP): 45.99% | Tweets: 5
+------------------------------------------------------------
+@taylorswift13
+  Final Bot Prob: 13.21% | Trust: 86.79 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.38% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 43.03% | Tweets: 10
+------------------------------------------------------------
+@Tesla
+  Final Bot Prob: 17.13% | Trust: 82.87 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.71% | Heuristic:  0.00% | Combined:  0.47%
+  Content (NLP): 56.00% | Tweets: 5
+------------------------------------------------------------
+@TheEconomist
+  Final Bot Prob: 14.40% | Trust: 85.60 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.61% | Heuristic:  0.00% | Combined:  0.36%
+  Content (NLP): 47.16% | Tweets: 5
+------------------------------------------------------------
+@TheEllenShow
+  Final Bot Prob: 14.45% | Trust: 85.55 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.30% | Heuristic:  0.00% | Combined:  0.43%
+  Content (NLP): 47.17% | Tweets: 5
+------------------------------------------------------------
+@TheGIFingBot
+  Final Bot Prob: 66.95% | Trust: 33.05 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 54.76% | Heuristic: 20.00% | Combined: 48.48%
+  Content (NLP): 68.39% | Tweets: 5
+------------------------------------------------------------
+@TheRiddlerBot
+  Final Bot Prob: 65.79% | Trust: 34.21 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 58.59% | Heuristic: 15.00% | Combined: 44.36%
+  Content (NLP): 74.14% | Tweets: 5
+------------------------------------------------------------
+@tiny_raindrops_
+  Final Bot Prob: 54.95% | Trust: 45.05 | Decision: ⚠️  LIKELY BOT
+  Profile ML: 55.66% | Heuristic: 55.00% | Combined: 55.07%
+  Content (NLP): 54.69% | Tweets: 5
+  duplicate_ratio=0.00 | repetitive_ratio=1.00
+------------------------------------------------------------
+@Trakl_Bot
+  Final Bot Prob: 56.90% | Trust: 43.10 | Decision: ⚠️  LIKELY BOT
+  Profile ML:  1.91% | Heuristic:  5.00% | Combined: 29.69%
+  Content (NLP): 78.73% | Tweets: 5
+------------------------------------------------------------
+@twoemojicons
+  Final Bot Prob: 30.29% | Trust: 69.71 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 56.11% | Heuristic: 20.00% | Combined: 23.61%
+  Content (NLP): 45.88% | Tweets: 5
+------------------------------------------------------------
+@UN
+  Final Bot Prob: 13.76% | Trust: 86.24 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.47% | Heuristic:  0.00% | Combined:  0.35%
+  Content (NLP): 45.07% | Tweets: 5
+------------------------------------------------------------
+@UNICEF
+  Final Bot Prob: 13.03% | Trust: 86.97 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.58% | Heuristic:  0.00% | Combined:  0.36%
+  Content (NLP): 42.61% | Tweets: 5
+------------------------------------------------------------
+@WhiteHouse
+  Final Bot Prob: 15.77% | Trust: 84.23 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  5.34% | Heuristic:  0.00% | Combined:  0.53%
+  Content (NLP): 51.31% | Tweets: 10
+------------------------------------------------------------
+@WIRED
+  Final Bot Prob: 15.85% | Trust: 84.15 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  4.43% | Heuristic:  0.00% | Combined:  0.44%
+  Content (NLP): 51.79% | Tweets: 5
+------------------------------------------------------------
+@WSJ
+  Final Bot Prob: 16.41% | Trust: 83.59 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML:  3.70% | Heuristic:  0.00% | Combined:  0.37%
+  Content (NLP): 53.85% | Tweets: 5
+------------------------------------------------------------
+@zytnbahcesii
+  Final Bot Prob: 24.62% | Trust: 75.38 | Decision: ✅  HUMAN / TRUSTWORTHY
+  Profile ML: 45.19% | Heuristic: 10.00% | Combined: 13.52%
+  Content (NLP): 50.51% | Tweets: 10
+------------------------------------------------------------

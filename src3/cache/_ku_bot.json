@@ -1,0 +1,134 @@
+{
+  "saved_at": "2025-12-21T22:13:59.752365+00:00",
+  "user": {
+    "id": 805362305777053698,
+    "username": "_ku_bot",
+    "created_at": "2016-12-04 10:45:11+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 63,
+      "following_count": 3,
+      "tweet_count": 9181,
+      "listed_count": 12,
+      "like_count": 0,
+      "media_count": 0
+    }
+  },
+  "tweets": [
+    {
+      "text": "waiting for new growth\nbanksia, resist the flames\nwaiting for new growth\n\nThis haiku was written in support of #GameDevsForFiries during the 2019/20 fires in Australia.\nhttps://t.co/dGaT38itOp",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 69
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 169,
+            "end": 192,
+            "url": "https://t.co/dGaT38itOp",
+            "expanded_url": "https://x.com/_ku_bot/status/1216843186829582337",
+            "display_url": "x.com/_ku_bot/status…"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 111,
+            "end": 129,
+            "tag": "GameDevsForFiries"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 79,
+            "end": 83,
+            "probability": 0.4371,
+            "type": "Other",
+            "normalized_text": "haiku"
+          },
+          {
+            "start": 112,
+            "end": 128,
+            "probability": 0.5575,
+            "type": "Other",
+            "normalized_text": "GameDevsForFiries"
+          },
+          {
+            "start": 158,
+            "end": 166,
+            "probability": 0.9907,
+            "type": "Place",
+            "normalized_text": "Australia"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "factories rolling\ndifferences rarely speaking\nallowing insects",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 45
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "world falls and dusk speaks\nrobins wishfully laughing\nblowing underground",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 37
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 16,
+            "end": 19,
+            "probability": 0.5365,
+            "type": "Person",
+            "normalized_text": "dusk"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "the air laughs briefly\nbutterflies simply whistling\nspring again laughing",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 31
+      },
+      "entities": null,
+      "lang": "en"
+    },
+    {
+      "text": "the cloud smiles nowhere\nmagpies urgently wanting\nlibraries sighing",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "entities": null,
+      "lang": "en"
+    }
+  ]
+}

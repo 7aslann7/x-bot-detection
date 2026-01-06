@@ -1,0 +1,202 @@
+{
+  "saved_at": "2025-12-19T04:32:15.036545+00:00",
+  "user": {
+    "id": 22910295,
+    "username": "ChelseaFC",
+    "created_at": "2009-03-05 11:54:25+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 25187158,
+      "following_count": 265,
+      "tweet_count": 127279,
+      "listed_count": 28365,
+      "like_count": 18992,
+      "media_count": 43532
+    }
+  },
+  "tweets": [
+    {
+      "text": "https://t.co/97g5iadOql",
+      "public_metrics": {
+        "retweet_count": 136,
+        "reply_count": 13,
+        "like_count": 2251,
+        "quote_count": 1,
+        "bookmark_count": 5,
+        "impression_count": 50820
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/97g5iadOql",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693188051079473/photo/1",
+            "display_url": "pic.x.com/97g5iadOql",
+            "media_key": "3_2001693127459909638"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/97g5iadOql",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693188051079473/photo/1",
+            "display_url": "pic.x.com/97g5iadOql",
+            "media_key": "3_2001693127443132433"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/X6WPBxwaaw",
+      "public_metrics": {
+        "retweet_count": 158,
+        "reply_count": 18,
+        "like_count": 2380,
+        "quote_count": 0,
+        "bookmark_count": 5,
+        "impression_count": 53980
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/X6WPBxwaaw",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693183412179149/photo/1",
+            "display_url": "pic.x.com/X6WPBxwaaw",
+            "media_key": "3_2001693099576176646"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/X6WPBxwaaw",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693183412179149/photo/1",
+            "display_url": "pic.x.com/X6WPBxwaaw",
+            "media_key": "3_2001693099467124738"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/2IjXtwo4eQ",
+      "public_metrics": {
+        "retweet_count": 46,
+        "reply_count": 3,
+        "like_count": 603,
+        "quote_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 7748
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/2IjXtwo4eQ",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693178227839388/photo/1",
+            "display_url": "pic.x.com/2IjXtwo4eQ",
+            "media_key": "3_2001693047055101952"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/2IjXtwo4eQ",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693178227839388/photo/1",
+            "display_url": "pic.x.com/2IjXtwo4eQ",
+            "media_key": "3_2001693047063490565"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "https://t.co/isf5WoocvO",
+      "public_metrics": {
+        "retweet_count": 50,
+        "reply_count": 8,
+        "like_count": 668,
+        "quote_count": 3,
+        "bookmark_count": 1,
+        "impression_count": 8198
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/isf5WoocvO",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693174020878465/photo/1",
+            "display_url": "pic.x.com/isf5WoocvO",
+            "media_key": "3_2001692976947310592"
+          },
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/isf5WoocvO",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693174020878465/photo/1",
+            "display_url": "pic.x.com/isf5WoocvO",
+            "media_key": "3_2001692977018613760"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "Bringing people together at Christmas. 💙\n\nAlmost 500 people joined us for a festive lunch at Stamford Bridge which included guests from local charities that focus on tackling loneliness, as well as participants from @CFCFoundation &amp; #PLPFAPlayersFund programmes. https://t.co/BaJzeUvlGk",
+      "public_metrics": {
+        "retweet_count": 346,
+        "reply_count": 131,
+        "like_count": 4010,
+        "quote_count": 17,
+        "bookmark_count": 17,
+        "impression_count": 83058
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 267,
+            "end": 290,
+            "url": "https://t.co/BaJzeUvlGk",
+            "expanded_url": "https://x.com/ChelseaFC/status/2001693169084183042/photo/1",
+            "display_url": "pic.x.com/BaJzeUvlGk",
+            "media_key": "3_2001692885830250504"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 216,
+            "end": 230,
+            "username": "CFCFoundation",
+            "id": "831991970344091653"
+          }
+        ],
+        "hashtags": [
+          {
+            "start": 237,
+            "end": 254,
+            "tag": "PLPFAPlayersFund"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 93,
+            "end": 107,
+            "probability": 0.9901,
+            "type": "Place",
+            "normalized_text": "Stamford Bridge"
+          },
+          {
+            "start": 238,
+            "end": 253,
+            "probability": 0.4301,
+            "type": "Other",
+            "normalized_text": "PLPFAPlayersFund"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "saved_at": "2025-12-18T21:58:59.870912+00:00",
+  "user": {
+    "id": 138203134,
+    "username": "AOC",
+    "created_at": "2010-04-28 22:38:40+00:00",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 12708110,
+      "following_count": 4323,
+      "tweet_count": 15972,
+      "listed_count": 26295,
+      "like_count": 40263,
+      "media_count": 1022
+    }
+  },
+  "tweets": [
+    {
+      "text": "Like I said: view all political developments for the rest of the week in light of the fact that the Epstein Files are supposed to be released on Friday.\n\nHouse Republicans just suddenly cancelled Congressional session Friday and are sending everyone home Thursday evening. https://t.co/dIvx83s2DW",
+      "public_metrics": {
+        "retweet_count": 8464,
+        "reply_count": 856,
+        "like_count": 40783,
+        "quote_count": 240,
+        "bookmark_count": 1280,
+        "impression_count": 1792847
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 100,
+            "end": 112,
+            "probability": 0.5945,
+            "type": "Other",
+            "normalized_text": "Epstein Files"
+          }
+        ],
+        "urls": [
+          {
+            "start": 273,
+            "end": 296,
+            "url": "https://t.co/dIvx83s2DW",
+            "expanded_url": "https://twitter.com/andrewsolender/status/2001441497061675466",
+            "display_url": "x.com/andrewsolender…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Reminder that the Epstein Files are supposed to be released on Friday and every political development that you see between now until then should be viewed with that in mind.",
+      "public_metrics": {
+        "retweet_count": 24083,
+        "reply_count": 1709,
+        "like_count": 167641,
+        "quote_count": 519,
+        "bookmark_count": 3122,
+        "impression_count": 2867170
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 18,
+            "end": 30,
+            "probability": 0.8956,
+            "type": "Other",
+            "normalized_text": "Epstein Files"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "“I have not lost control of the House” sounds like a guy who has definitely lost control of the House https://t.co/TGsXBElvKt",
+      "public_metrics": {
+        "retweet_count": 3768,
+        "reply_count": 672,
+        "like_count": 34380,
+        "quote_count": 53,
+        "bookmark_count": 407,
+        "impression_count": 688301
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 102,
+            "end": 125,
+            "url": "https://t.co/TGsXBElvKt",
+            "expanded_url": "https://twitter.com/mkraju/status/2001335949553471537",
+            "display_url": "x.com/mkraju/status/…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Bloop! https://t.co/By2kl8LnWY",
+      "public_metrics": {
+        "retweet_count": 3479,
+        "reply_count": 11644,
+        "like_count": 92404,
+        "quote_count": 897,
+        "bookmark_count": 1593,
+        "impression_count": 6348935
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 0,
+            "end": 4,
+            "probability": 0.7821,
+            "type": "Other",
+            "normalized_text": "Bloop"
+          }
+        ],
+        "urls": [
+          {
+            "start": 7,
+            "end": 30,
+            "url": "https://t.co/By2kl8LnWY",
+            "expanded_url": "https://twitter.com/newswire_us/status/2001276175797150085",
+            "display_url": "x.com/newswire_us/st…"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Good! https://t.co/VvHoChKxOU",
+      "public_metrics": {
+        "retweet_count": 1087,
+        "reply_count": 413,
+        "like_count": 13858,
+        "quote_count": 35,
+        "bookmark_count": 123,
+        "impression_count": 747910
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 6,
+            "end": 29,
+            "url": "https://t.co/VvHoChKxOU",
+            "expanded_url": "https://twitter.com/brahmresnik/status/1999355963686682878",
+            "display_url": "x.com/brahmresnik/st…"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

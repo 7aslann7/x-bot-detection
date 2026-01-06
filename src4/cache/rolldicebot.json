@@ -1,0 +1,167 @@
+{
+  "saved_at": "2025-12-21T18:45:03.215993+00:00",
+  "user": {
+    "id": 911651904828116992,
+    "username": "RollDiceBot",
+    "created_at": "2017-09-23 18:02:06+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 886,
+      "following_count": 4,
+      "tweet_count": 40525,
+      "listed_count": 6,
+      "like_count": 607,
+      "media_count": 1
+    }
+  },
+  "tweets": [
+    {
+      "text": "https://t.co/8i8D2JaEjt",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1333
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/8i8D2JaEjt",
+            "expanded_url": "https://x.com/RollDiceBot/status/1621584989362995200?s=20",
+            "display_url": "x.com/RollDiceBot/st…"
+          }
+        ]
+      },
+      "lang": "zxx"
+    },
+    {
+      "text": "Twitter has changed things, and I can no longer roll dice for you. Since starting in 2017, I've tweeted 40,500+ times and rolled countless numbers for you all. Thanks for including me in your Twitter games these last 6 years.\n\nMay the odds be ever in your favor, friends. https://t.co/3Pbj0hix8I",
+      "public_metrics": {
+        "retweet_count": 7,
+        "reply_count": 3,
+        "like_count": 7,
+        "quote_count": 1,
+        "bookmark_count": 2,
+        "impression_count": 2893
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 272,
+            "end": 295,
+            "url": "https://t.co/3Pbj0hix8I",
+            "expanded_url": "https://x.com/RollDiceBot/status/1654137487034392578/photo/1",
+            "display_url": "pic.x.com/3Pbj0hix8I",
+            "media_key": "16_1654137480113713152"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 0,
+            "end": 6,
+            "probability": 0.9828,
+            "type": "Other",
+            "normalized_text": "Twitter"
+          },
+          {
+            "start": 192,
+            "end": 198,
+            "probability": 0.9737,
+            "type": "Other",
+            "normalized_text": "Twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "This was my last dice rolled before Twitter did me in. 😥 https://t.co/fsfjVJtoil",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 7,
+        "quote_count": 3,
+        "bookmark_count": 0,
+        "impression_count": 1632
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 57,
+            "end": 80,
+            "url": "https://t.co/fsfjVJtoil",
+            "expanded_url": "https://twitter.com/RollDiceBot/status/1643862661275467777",
+            "display_url": "x.com/RollDiceBot/st…"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 36,
+            "end": 42,
+            "probability": 0.9769,
+            "type": "Other",
+            "normalized_text": "Twitter"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Let me roll some dice for you! Test me out! \n#gamenight",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1048
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "start": 45,
+            "end": 55,
+            "tag": "gamenight"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 46,
+            "end": 54,
+            "probability": 0.7512,
+            "type": "Other",
+            "normalized_text": "gamenight"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "All dice are polyhedra (Greek for many-sided), but the D120 is a special variety called disdyakis triacontahedron. It features 120 scalene triangular faces and 62 vertices.",
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 680
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 55,
+            "end": 58,
+            "probability": 0.5735,
+            "type": "Other",
+            "normalized_text": "D120"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}

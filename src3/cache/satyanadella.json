@@ -1,0 +1,274 @@
+{
+  "saved_at": "2025-12-19T01:36:05.128636+00:00",
+  "user": {
+    "id": 20571756,
+    "username": "satyanadella",
+    "created_at": "2009-02-11 04:45:34+00:00",
+    "verified": false,
+    "public_metrics": {
+      "followers_count": 3469249,
+      "following_count": 301,
+      "tweet_count": 2185,
+      "listed_count": 11680,
+      "like_count": 530,
+      "media_count": 227
+    }
+  },
+  "tweets": [
+    {
+      "text": "Great meeting Chief Minister @Dev_Fadnavis today to discuss how AI can have real impact for people across Maharashtra. Our first collaboration, MahaCrimeOS AI, is helping to support victims of cybercrime and financial fraud. https://t.co/XyB0Ec2xw6",
+      "public_metrics": {
+        "retweet_count": 482,
+        "reply_count": 154,
+        "like_count": 3885,
+        "quote_count": 24,
+        "bookmark_count": 98,
+        "impression_count": 122070
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 225,
+            "end": 248,
+            "url": "https://t.co/XyB0Ec2xw6",
+            "expanded_url": "https://news.microsoft.com/source/asia/features/a-race-against-time-maharashtra-police-get-an-ai-copilot-to-fight-cybercrime/",
+            "display_url": "news.microsoft.com/source/asia/fe…",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/1999388549653889030/ZENIEhRB?format=jpg&name=orig",
+                "width": 2560,
+                "height": 1707
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/1999388549653889030/ZENIEhRB?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "A race against time: Maharashtra police get an AI copilot to fight cybercrime - Source Asia",
+            "description": "Maharashtra Police adopts MahaCrimeOS AI, a copilot developed by MARVEL, Microsoft and CyberEye to accelerate cybercrime investigations",
+            "unwound_url": "https://news.microsoft.com/source/asia/features/a-race-against-time-maharashtra-police-get-an-ai-copilot-to-fight-cybercrime/"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 64,
+            "end": 65,
+            "probability": 0.6009,
+            "type": "Organization",
+            "normalized_text": "AI"
+          },
+          {
+            "start": 106,
+            "end": 116,
+            "probability": 0.8972,
+            "type": "Place",
+            "normalized_text": "Maharashtra"
+          },
+          {
+            "start": 144,
+            "end": 154,
+            "probability": 0.5457,
+            "type": "Organization",
+            "normalized_text": "MahaCrimeOS"
+          },
+          {
+            "start": 156,
+            "end": 157,
+            "probability": 0.4085,
+            "type": "Organization",
+            "normalized_text": "AI"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 29,
+            "end": 42,
+            "username": "Dev_Fadnavis",
+            "id": "137780376"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "Chain of debate and march to Copilot continues in Mumbai today! https://t.co/Qu9VmuoCyv",
+      "public_metrics": {
+        "retweet_count": 23,
+        "reply_count": 14,
+        "like_count": 107,
+        "quote_count": 4,
+        "bookmark_count": 18,
+        "impression_count": 22578
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 64,
+            "end": 87,
+            "url": "https://t.co/Qu9VmuoCyv",
+            "expanded_url": "https://x.com/satyanadella/status/1999384095881884119/video/1",
+            "display_url": "pic.x.com/Qu9VmuoCyv",
+            "media_key": "13_1999383871687917568"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 29,
+            "end": 35,
+            "probability": 0.6146,
+            "type": "Place",
+            "normalized_text": "Copilot"
+          },
+          {
+            "start": 50,
+            "end": 55,
+            "probability": 0.9864,
+            "type": "Place",
+            "normalized_text": "Mumbai"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "3/ We’re also bringing GPT-5.2 models to Microsoft Foundry and Copilot Studio, and starting rollout in our Copilot consumer experience.\n\nUltimately, for us this is all about model choice for all of our customers and with auto, you can rely on Copilot to pick the right model for",
+      "public_metrics": {
+        "retweet_count": 13,
+        "reply_count": 13,
+        "like_count": 160,
+        "quote_count": 1,
+        "bookmark_count": 8,
+        "impression_count": 28462
+      },
+      "entities": {
+        "annotations": [
+          {
+            "start": 23,
+            "end": 27,
+            "probability": 0.7067,
+            "type": "Other",
+            "normalized_text": "GPT-5"
+          },
+          {
+            "start": 41,
+            "end": 57,
+            "probability": 0.8916,
+            "type": "Other",
+            "normalized_text": "Microsoft Foundry"
+          },
+          {
+            "start": 63,
+            "end": 76,
+            "probability": 0.9011,
+            "type": "Other",
+            "normalized_text": "Copilot Studio"
+          },
+          {
+            "start": 107,
+            "end": 113,
+            "probability": 0.777,
+            "type": "Other",
+            "normalized_text": "Copilot"
+          },
+          {
+            "start": 243,
+            "end": 249,
+            "probability": 0.9709,
+            "type": "Other",
+            "normalized_text": "Copilot"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "2/ In GitHub Copilot, GPT-5.2 is a fantastic multi-purpose model, especially when it comes to long-context and reasoning when coding or investigating a complex code base. Also available today. https://t.co/VMnJP1TXdp",
+      "public_metrics": {
+        "retweet_count": 31,
+        "reply_count": 17,
+        "like_count": 353,
+        "quote_count": 4,
+        "bookmark_count": 47,
+        "impression_count": 60296
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 193,
+            "end": 216,
+            "url": "https://t.co/VMnJP1TXdp",
+            "expanded_url": "https://x.com/satyanadella/status/1999183534053879967/video/1",
+            "display_url": "pic.x.com/VMnJP1TXdp",
+            "media_key": "13_1999183484313894912"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 6,
+            "end": 19,
+            "probability": 0.842,
+            "type": "Other",
+            "normalized_text": "GitHub Copilot"
+          },
+          {
+            "start": 22,
+            "end": 28,
+            "probability": 0.7431,
+            "type": "Other",
+            "normalized_text": "GPT-5.2"
+          }
+        ]
+      },
+      "lang": "en"
+    },
+    {
+      "text": "1/ GPT-5.2 with Work IQ is great for unlocking insights, market research, and strategic planning—reasoning across your meetings, emails, and docs. Starting today, you can select GPT-5.2 in the model picker in M365 Copilot. https://t.co/GKIyQNBaWR",
+      "public_metrics": {
+        "retweet_count": 20,
+        "reply_count": 15,
+        "like_count": 173,
+        "quote_count": 7,
+        "bookmark_count": 39,
+        "impression_count": 35491
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 223,
+            "end": 246,
+            "url": "https://t.co/GKIyQNBaWR",
+            "expanded_url": "https://x.com/satyanadella/status/1999183482048905583/video/1",
+            "display_url": "pic.x.com/GKIyQNBaWR",
+            "media_key": "13_1999183432531013632"
+          }
+        ],
+        "annotations": [
+          {
+            "start": 178,
+            "end": 180,
+            "probability": 0.5527,
+            "type": "Other",
+            "normalized_text": "GPT"
+          },
+          {
+            "start": 209,
+            "end": 212,
+            "probability": 0.7464,
+            "type": "Other",
+            "normalized_text": "M365"
+          },
+          {
+            "start": 214,
+            "end": 220,
+            "probability": 0.5649,
+            "type": "Other",
+            "normalized_text": "Copilot"
+          }
+        ]
+      },
+      "lang": "en"
+    }
+  ]
+}
