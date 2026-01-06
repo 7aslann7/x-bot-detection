@@ -39,12 +39,6 @@ SHOW_PROFILE_FACTORS=true
 - Batch cache (optional, in `src3`): `python batch_cache.py --input usernames_80.txt` rotates clients and writes JSONs into `src3/cache`.
 - Reports: `python dump_cache_reports.py` (in `src4`) dumps all cached users’ scores to `cache_reports.txt`.
 
-## Recommended GitHub repo fields
-- **Name:** x-bot-detection
-- **Description:** Hybrid Twitter/X bot detection with profile ML, NLP, heuristics, and cache-first analysis CLI.
-- **Git ignore:** Python
-- **License:** MIT (or choose your institution’s policy)
-
 ## Key components
 - `main.py` – interactive analyzer (hybrid scoring, graph summary, cache-first).
 - `profile_scoring.py` – heuristic signals (age, ratios, repetition/duplicates, promo/URL/hashtag, username/display-name bot hints).
@@ -56,3 +50,17 @@ SHOW_PROFILE_FACTORS=true
 - Network/API keys are not stored in the repo; populate `.env` locally.
 - Rate limits: With a single token, expect 15–20 min windows; multi-client rotation in `src3` alleviates this.
 - Cached JSONs live under `src4/cache`; delete a file to force a fresh fetch (when API is available).
+
+## References
+[1] S. Cresci, “A decade of social bot detection,” Communications of the
+ACM, vol. 63, no. 10, pp. 72–83, 2020.
+[2] S. Feng et al., “TwiBot 20: A comprehensive Twitter bot detection
+benchmark,” in Proc. CIKM, 2021.
+[3] Z. Babur et al., “Unmasking Twitter bots,” in Proc. ASYU, 2023.
+[4] T. Bui and K. Potika, “Twitter bot detection using social network
+analysis,” in Proc. TransAI, 2022.
+[5] G. Dutta, “Twitter bot detection using TinyBERT,” Kaggle Notebook, 2022. [Online]. Available:
+https://www.kaggle.com/code/gauravduttakiit/twitter-bot-detectiontinybert
+[6] F. Alarfaj et al., “Twitter bot detection using diverse content features,”
+Sustainability, vol. 15, no. 8, 2023.
+[7] O. Francesco, “Twitter bots list,” GitHub repository, 2021.
